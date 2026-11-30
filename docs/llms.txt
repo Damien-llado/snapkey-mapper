@@ -39,6 +39,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Clock](https://remapsnapkey.com/shortcuts/clock/): How to start a timer with the OPPO Snap Key?
 - [Settings](https://remapsnapkey.com/shortcuts/settings/): How to open Wi-Fi or Bluetooth settings with the OPPO Snap Key?
 - [Phone](https://remapsnapkey.com/shortcuts/phone/): How to dial a number with the OPPO Snap Key?
+- [Web](https://remapsnapkey.com/shortcuts/web/): How to open a website with the OPPO Snap Key?
 
 Compatibility:
 
