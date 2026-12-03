@@ -12,7 +12,7 @@ final class Lang {
             {"en", "EN", "English"}, {"fr", "FR", "Français"}, {"es", "ES", "Español"}, {"de", "DE", "Deutsch"},
             {"it", "IT", "Italiano"}, {"nl", "NL", "Nederlands"}, {"pt", "PT", "Português (Brasil)"},
             {"id", "ID", "Bahasa Indonesia"}, {"vi", "VI", "Tiếng Việt"}, {"hi", "HI", "हिन्दी"}, {"th", "TH", "ไทย"},
-            {"ja", "JA", "日本語"}, {"zh", "ZH", "中文"}};
+            {"ru", "RU", "Русский"}, {"ja", "JA", "日本語"}, {"zh", "ZH", "中文"}};
 
     static String current(Context c) {
         String saved = c.getSharedPreferences("settings", Context.MODE_PRIVATE).getString("lang", "");
