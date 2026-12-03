@@ -2,6 +2,17 @@
 
 All notable changes to SnapKey Mapper are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.15] - 2026-12-03
+
+### Added
+
+- **Russian**: the app is now in Russian. It follows the phone language, or pick RU in the language menu. The website and its shortcut guides are in Russian too, at remapsnapkey.com/ru/.
+
+### Changed
+
+- New app icon: a phone with its glowing key and two waves, the same drawing as the website.
+- Setup: the step for the hidden ColorOS switch now says to search "Disable" in the settings, and names both switches you may find: "Disable system optimisation" or "Disable permission monitoring".
+
 ## [1.0.14] - 2026-11-16
 
 ### Added
@@ -157,6 +168,7 @@ All notable changes to SnapKey Mapper are listed here, newest first. The format 
 
 - First public release.
 
+[1.0.15]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.15
 [1.0.14]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.14
 [1.0.13]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.13
 [1.0.12]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.12
