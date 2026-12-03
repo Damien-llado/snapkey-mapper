@@ -10,6 +10,7 @@ All notable changes to SnapKey Mapper are listed here, newest first. The format 
 - **Silent for a while**: silent for the minutes you choose (a meeting, a film), then back to the mode you had. A notification shows the time and brings the sound back at a tap. If you turn the sound back on yourself, nothing is changed afterwards.
 - **Only when unlocked**: put it first on a press and the actions after it run only when the phone is unlocked with the screen on. No more flashlight turned on in a pocket.
 - **Add to my key**: on the website, each shortcut of an app page has a button that opens the app on that shortcut. You choose the press, check the shortcut and confirm. The link only names a shortcut of the app's library, nothing else.
+- **Support the project**: a line at the bottom of the menu opens the GitHub Sponsors page. Nothing else: no pop-up, no reminder.
 
 ### Fixed
 

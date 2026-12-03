@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">配对码需要在应用的通知中输入。请开启它的通知，然后返回这里。</string>
     <string name="wiz_notif_btn">打开通知</string>
     <string name="menu_diag">复制诊断信息</string>
+    <string name="menu_support">支持本项目</string>
     <string name="diag_copied">诊断信息已复制：粘贴到 GitHub issue 中</string>
     <string name="report_entry">在我的手机上不起作用？</string>
     <string name="report_find">自己找到我的按键</string>

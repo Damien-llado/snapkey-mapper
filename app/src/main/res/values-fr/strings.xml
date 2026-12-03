@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">Le code d\'association se saisit dans une notification de l\'appli. Activez ses notifications, puis revenez ici.</string>
     <string name="wiz_notif_btn">Ouvrir les notifications</string>
     <string name="menu_diag">Copier le diagnostic</string>
+    <string name="menu_support">Soutenir le projet</string>
     <string name="diag_copied">Diagnostic copié : collez-le dans une issue GitHub</string>
     <string name="report_entry">Ça ne marche pas sur mon téléphone ?</string>
     <string name="report_find">Trouver ma touche moi-même</string>

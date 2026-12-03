@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">पेयरिंग कोड ऐप की एक सूचना में लिखा जाता है। इसकी सूचनाएं चालू करें, फिर यहां लौटें।</string>
     <string name="wiz_notif_btn">सूचनाएं खोलें</string>
     <string name="menu_diag">डायग्नोस्टिक कॉपी करें</string>
+    <string name="menu_support">प्रोजेक्ट को सपोर्ट करें</string>
     <string name="diag_copied">डायग्नोस्टिक कॉपी हो गया: इसे GitHub issue में चिपकाएं</string>
     <string name="report_entry">मेरे फ़ोन पर काम नहीं करता?</string>
     <string name="report_find">अपना बटन खुद ढूँढें</string>

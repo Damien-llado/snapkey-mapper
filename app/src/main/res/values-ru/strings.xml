@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">Код подключения вводится в уведомлении приложения. Включите его уведомления и вернитесь сюда.</string>
     <string name="wiz_notif_btn">Открыть уведомления</string>
     <string name="menu_diag">Скопировать диагностику</string>
+    <string name="menu_support">Поддержать проект</string>
     <string name="diag_copied">Диагностика скопирована: вставьте её в issue на GitHub</string>
     <string name="report_entry">Не работает на моём телефоне?</string>
     <string name="report_find">Найти клавишу самостоятельно</string>

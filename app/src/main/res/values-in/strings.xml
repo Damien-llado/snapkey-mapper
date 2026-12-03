@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">Kode penyambungan diketik di notifikasi aplikasi. Aktifkan notifikasinya, lalu kembali ke sini.</string>
     <string name="wiz_notif_btn">Buka notifikasi</string>
     <string name="menu_diag">Salin diagnostik</string>
+    <string name="menu_support">Dukung proyek ini</string>
     <string name="diag_copied">Diagnostik disalin: tempelkan di issue GitHub</string>
     <string name="report_entry">Tidak berfungsi di ponsel saya?</string>
     <string name="report_find">Cari tombol saya sendiri</string>

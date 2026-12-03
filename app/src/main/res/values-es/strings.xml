@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">El código de vinculación se escribe en una notificación de la app. Activa sus notificaciones y vuelve aquí.</string>
     <string name="wiz_notif_btn">Abrir notificaciones</string>
     <string name="menu_diag">Copiar el diagnóstico</string>
+    <string name="menu_support">Apoyar el proyecto</string>
     <string name="diag_copied">Diagnóstico copiado: pégalo en una issue de GitHub</string>
     <string name="report_entry">¿No funciona en mi móvil?</string>
     <string name="report_find">Encontrar mi tecla yo mismo</string>

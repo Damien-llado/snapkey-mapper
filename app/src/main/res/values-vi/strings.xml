@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">Mã ghép nối được nhập trong một thông báo của ứng dụng. Hãy bật thông báo của ứng dụng, rồi quay lại đây.</string>
     <string name="wiz_notif_btn">Mở thông báo</string>
     <string name="menu_diag">Sao chép thông tin chẩn đoán</string>
+    <string name="menu_support">Ủng hộ dự án</string>
     <string name="diag_copied">Đã sao chép chẩn đoán: dán vào một issue trên GitHub</string>
     <string name="report_entry">Không hoạt động trên điện thoại của tôi?</string>
     <string name="report_find">Tự tìm phím của tôi</string>
