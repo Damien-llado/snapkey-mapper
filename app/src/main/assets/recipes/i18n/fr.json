@@ -1090,6 +1090,10 @@
      "where": "Durée du silence, de 1 à 1440 (une journée)."
     }
    }
+  },
+  "actions-unlocked-only": {
+   "title": "Seulement déverrouillé",
+   "desc": "Placez-le en premier, puis ajoutez vos actions : elles ne se lancent que téléphone déverrouillé et écran allumé. Fini la torche allumée dans la poche. Seul, il ne fait rien."
   }
  }
 }

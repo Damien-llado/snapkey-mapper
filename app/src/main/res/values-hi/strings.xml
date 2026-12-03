@@ -225,4 +225,5 @@
     <string name="step_remove">यह कार्रवाई हटाएँ</string>
     <string name="timed_title">%1$s तक साइलेंट</string>
     <string name="timed_text">अभी आवाज़ वापस चालू करने के लिए टैप करें</string>
+    <string name="skip_locked">फ़ोन लॉक है: कुछ नहीं किया गया</string>
 </resources>

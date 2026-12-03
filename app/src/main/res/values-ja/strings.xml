@@ -225,4 +225,5 @@
     <string name="step_remove">このアクションを削除</string>
     <string name="timed_title">%1$s までサイレント</string>
     <string name="timed_text">タップすると今すぐ音を戻します</string>
+    <string name="skip_locked">端末がロック中のため、何もしませんでした</string>
 </resources>

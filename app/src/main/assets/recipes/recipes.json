@@ -135,6 +135,17 @@
           "level": "untested",
           "source": "https://developer.android.com/reference/android/media/AudioManager#dispatchMediaKeyEvent(android.view.KeyEvent)",
           "confidence": "documented"
+        },
+        {
+          "id": "actions-unlocked-only",
+          "title": "Only when unlocked",
+          "desc": "Put it first, then add your actions: they run only when the phone is unlocked with the screen on. No more flashlight turned on in your pocket. On its own it does nothing.",
+          "link": "snapkey:unlocked-only",
+          "vars": [],
+          "tested": "",
+          "level": "untested",
+          "source": "https://developer.android.com/reference/android/app/KeyguardManager#isKeyguardLocked()",
+          "confidence": "documented"
         }
       ]
     },

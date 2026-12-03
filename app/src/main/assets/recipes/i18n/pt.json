@@ -1090,6 +1090,10 @@
      "where": "Quanto tempo o celular fica no silencioso, de 1 a 1440 (um dia)."
     }
    }
+  },
+  "actions-unlocked-only": {
+   "title": "Só quando desbloqueado",
+   "desc": "Coloque em primeiro lugar e depois adicione suas ações: elas só rodam com o celular desbloqueado e a tela ligada. Chega de lanterna acesa no bolso. Sozinho, não faz nada."
   }
  }
 }

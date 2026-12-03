@@ -1090,6 +1090,10 @@
      "where": "Berapa lama ponsel tetap senyap, dari 1 sampai 1440 (sehari)."
     }
    }
+  },
+  "actions-unlocked-only": {
+   "title": "Hanya saat tidak terkunci",
+   "desc": "Letakkan paling awal, lalu tambahkan tindakanmu: tindakan itu hanya berjalan saat ponsel tidak terkunci dan layar menyala. Tidak ada lagi senter menyala di saku. Sendirian, pintasan ini tidak melakukan apa-apa."
   }
  }
 }

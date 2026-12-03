@@ -31,7 +31,9 @@ final class Actions {
     }
 
     private static final java.util.List<String> NAMES = java.util.Arrays.asList("torch", "ringer", "play-pause", "next", "previous",
-            "ring", "vibrate", "silent", "ring-vibrate");
+            "ring", "vibrate", "silent", "ring-vibrate", "unlocked-only");
+    /** Put first in a series: the actions after it run only when the phone is unlocked with the screen on (see History.run). */
+    static final String UNLOCKED_ONLY = SCHEME + "unlocked-only";
     private static final String TIMED = SCHEME + "silent?for=";
 
     /** Minutes of a "snapkey:silent?for=N" link: 0 when the link has no duration, -1 when N is not a number from 1 to 1440 (a day). */
@@ -45,6 +47,11 @@ final class Actions {
 
     /** True for a built-in action this version knows. */
     static boolean known(String link) { return link.startsWith(SCHEME) && (NAMES.contains(link.substring(SCHEME.length())) || minutes(link) > 0); }
+
+    /** True when the screen is off or the lock screen is showing: a press in a pocket. */
+    static boolean locked(Context c) {
+        return c.getSystemService(android.app.KeyguardManager.class).isKeyguardLocked() || !c.getSystemService(android.os.PowerManager.class).isInteractive();
+    }
 
     static void run(Context c, String link) {
         int minutes = minutes(link);
@@ -64,6 +71,7 @@ final class Actions {
             case "ring-vibrate":
                 fixed(c, c.getSystemService(AudioManager.class).getRingerMode() == AudioManager.RINGER_MODE_NORMAL ? AudioManager.RINGER_MODE_VIBRATE : AudioManager.RINGER_MODE_NORMAL);
                 break;
+            case "unlocked-only": break; // on its own it does nothing
             case "play-pause": media(c, KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE); break;
             case "next": media(c, KeyEvent.KEYCODE_MEDIA_NEXT); break;
             case "previous": media(c, KeyEvent.KEYCODE_MEDIA_PREVIOUS); break;

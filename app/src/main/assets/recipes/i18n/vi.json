@@ -1090,6 +1090,10 @@
      "where": "Điện thoại im lặng trong bao lâu, từ 1 đến 1440 (một ngày)."
     }
    }
+  },
+  "actions-unlocked-only": {
+   "title": "Chỉ khi đã mở khóa",
+   "desc": "Đặt nó đầu tiên, rồi thêm các hành động của bạn: chúng chỉ chạy khi điện thoại đã mở khóa và màn hình đang bật. Không còn đèn pin tự bật trong túi. Một mình nó không làm gì cả."
   }
  }
 }

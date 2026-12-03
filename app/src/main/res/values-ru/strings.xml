@@ -225,4 +225,5 @@
     <string name="step_remove">Убрать это действие</string>
     <string name="timed_title">Без звука до %1$s</string>
     <string name="timed_text">Нажмите, чтобы включить звук сейчас</string>
+    <string name="skip_locked">Телефон заблокирован: ничего не сделано</string>
 </resources>

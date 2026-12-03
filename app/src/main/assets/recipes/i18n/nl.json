@@ -1090,6 +1090,10 @@
      "where": "Hoe lang de telefoon stil blijft, van 1 tot 1440 (een dag)."
     }
    }
+  },
+  "actions-unlocked-only": {
+   "title": "Alleen als ontgrendeld",
+   "desc": "Zet deze vooraan en voeg daarna je acties toe: ze werken alleen als de telefoon ontgrendeld is en het scherm aan staat. Geen zaklamp meer die in je zak aangaat. Op zichzelf doet deze niets."
   }
  }
 }

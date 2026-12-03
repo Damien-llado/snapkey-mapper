@@ -1090,6 +1090,10 @@
      "where": "Cuánto tiempo sigue el teléfono en silencio, de 1 a 1440 (un día)."
     }
    }
+  },
+  "actions-unlocked-only": {
+   "title": "Solo desbloqueado",
+   "desc": "Ponlo primero y luego añade tus acciones: solo se ejecutan con el teléfono desbloqueado y la pantalla encendida. Se acabó la linterna encendida en el bolsillo. Por sí solo no hace nada."
   }
  }
 }

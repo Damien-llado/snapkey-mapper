@@ -225,4 +225,5 @@
     <string name="step_remove">Quitar esta acción</string>
     <string name="timed_title">En silencio hasta las %1$s</string>
     <string name="timed_text">Toca para volver a activar el sonido ahora</string>
+    <string name="skip_locked">Teléfono bloqueado: no se hizo nada</string>
 </resources>

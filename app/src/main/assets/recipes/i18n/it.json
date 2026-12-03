@@ -1090,6 +1090,10 @@
      "where": "Per quanto tempo il telefono resta in silenzioso, da 1 a 1440 (un giorno)."
     }
    }
+  },
+  "actions-unlocked-only": {
+   "title": "Solo se sbloccato",
+   "desc": "Mettila per prima, poi aggiungi le tue azioni: partono solo con il telefono sbloccato e lo schermo acceso. Basta torcia accesa in tasca. Da sola non fa nulla."
   }
  }
 }

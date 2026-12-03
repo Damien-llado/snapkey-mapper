@@ -226,4 +226,5 @@
     <string name="step_remove">Remove this action</string>
     <string name="timed_title">Silent until %1$s</string>
     <string name="timed_text">Tap to turn the sound back on now</string>
+    <string name="skip_locked">Phone locked: nothing done</string>
 </resources>

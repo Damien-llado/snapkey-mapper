@@ -1090,6 +1090,10 @@
      "where": "Wie lange das Handy lautlos bleibt, von 1 bis 1440 (ein Tag)."
     }
    }
+  },
+  "actions-unlocked-only": {
+   "title": "Nur wenn entsperrt",
+   "desc": "Setze sie an die erste Stelle und füge dann deine Aktionen hinzu: Sie laufen nur, wenn das Handy entsperrt und der Bildschirm an ist. Keine Taschenlampe mehr, die in der Tasche angeht. Allein bewirkt sie nichts."
   }
  }
 }

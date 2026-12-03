@@ -21,7 +21,7 @@ public class ActionsTest {
 
     @Test
     public void onlyActionsOfThisVersionAreKnown() {
-        for (String name : new String[]{"torch", "ringer", "play-pause", "next", "previous", "ring", "vibrate", "silent", "ring-vibrate", "silent?for=45"}) {
+        for (String name : new String[]{"torch", "ringer", "play-pause", "next", "previous", "ring", "vibrate", "silent", "ring-vibrate", "unlocked-only", "silent?for=45"}) {
             assertTrue(name, Actions.known("snapkey:" + name));
         }
         for (String link : new String[]{"snapkey:", "snapkey:menu", "snapkey:silent?for=0", "snapkey:vibrate?for=10", "snapkey:ring?for=10", "snapkey:silent?x", "https://example.com", "snapkeymapper://add?v=1&r=actions-torch"}) {

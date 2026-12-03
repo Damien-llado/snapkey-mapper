@@ -225,4 +225,5 @@
     <string name="step_remove">移除此操作</string>
     <string name="timed_title">静音至 %1$s</string>
     <string name="timed_text">点按即可立即恢复声音</string>
+    <string name="skip_locked">手机已锁定：未执行任何操作</string>
 </resources>
