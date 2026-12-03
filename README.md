@@ -43,7 +43,7 @@ Make the side key of your phone open what you want: the **Snap Key** of OPPO pho
 - **Recent presses**: the last 20 presses, what ran and, when it failed, why. A failed action also shows a notification that opens the right screen.
 - **Share a shortcut** as a short text (`SKM1 ...`), and paste one you received.
 - **Quick settings tile** to turn listening on or off.
-- 13 languages. Free, open source (MIT), no ads, no account, nothing collected.
+- 14 languages. Free, open source (MIT), no ads, no account, nothing collected.
 
 How it works: the app reads the system log, spots the line the system writes each time the side key is pressed, and opens what you chose. My own use: a double press opens a Claude Code session, so I can pick up a coding conversation from my pocket.
 

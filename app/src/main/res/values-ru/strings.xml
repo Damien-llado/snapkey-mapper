@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SnapKey Mapper</string>
+    <string name="state_setup">Настройка: выполнено шагов %1$d из %2$d</string>
+    <string name="toast_cannot_open">Не удалось открыть: %1$s</string>
+    <string name="toast_cannot_read">Не удалось прочитать журнал: %1$s</string>
+    <string name="toast_failed">Ошибка: %1$s</string>
+    <string name="notif_count">SnapKey Mapper отслеживает клавишу. Нажатий: %1$d</string>
+    <string name="setup_not_granted">Не выдано: %1$s</string>
+    <string name="state_listening">Отслеживание: нажмите клавишу</string>
+    <string name="state_ready">Готово</string>
+    <string name="state_choose">Выберите, что откроет клавиша</string>
+    <string name="btn_start">Начать отслеживание</string>
+    <string name="btn_stop">Остановить отслеживание</string>
+    <string name="perm_title">Разрешения</string>
+    <string name="perm_sub">Три переключателя, один раз. Самой клавише больше ничего не нужно.</string>
+    <string name="perm_auto_btn">Открыть «Отладка по Wi-Fi»</string>
+    <string name="perm_auto_help">Подключитесь к Wi-Fi, нажмите кнопку, затем в разделе «Возможности разработчика» включите «Отладка по Wi-Fi», нажмите «Подключить устройство с помощью кода подключения» и введите 6 цифр в уведомлении. В ColorOS сначала включите «Disable system optimisation».</string>
+    <string name="perm_log">Чтение журнала</string>
+    <string name="perm_overlay">Поверх других приложений</string>
+    <string name="perm_battery">Батарея без ограничений</string>
+    <string name="perm_allow">Разрешить</string>
+    <string name="perm_granted">Выдано</string>
+    <string name="perm_needed">Требуется</string>
+    <string name="perm_coloros">В ColorOS также выберите «Без ограничений» в разделе «Расход заряда» в настройках приложения и закрепите приложение в списке недавних.</string>
+    <string name="perm_app_settings">Открыть настройки приложения</string>
+    <string name="perm_by_hand">С компьютера, через adb:</string>
+    <string name="perm_copy">Скопировать команду</string>
+    <string name="toast_copied">Команда скопирована</string>
+    <string name="perm_by_hand_or">Или вручную:</string>
+    <string name="target_title">Что открывает это нажатие</string>
+    <string name="target_link">Ссылка</string>
+    <string name="target_app">Приложение</string>
+    <string name="target_link_help">Веб-адрес, глубокая ссылка или ссылка intent:</string>
+    <string name="app_choose">Выбрать приложение</string>
+    <string name="app_none">Приложение не выбрано</string>
+    <string name="dlg_choose_app">Выберите приложение</string>
+    <string name="target_test">Проверить запуск</string>
+    <string name="target_clear">Убрать</string>
+    <string name="listen_restart_help">Ярлыки раньше работали, а теперь нет? Нажмите эту кнопку.</string>
+    <string name="listen_restart">Перезапустить отслеживание</string>
+    <string name="native_long_used">ColorOS уже использует долгое нажатие клавиши Snap Key для своего действия. Если выбрать здесь что-то, сработают оба действия: сначала установите для клавиши действие «Нет» в настройках телефона.</string>
+    <string name="gesture_title">Жест</string>
+    <string name="gesture_help">Каждое нажатие может открывать своё: выберите нажатие, затем ниже укажите, что оно открывает. Если что-то назначено на двойное или тройное нажатие, более короткая серия срабатывает с задержкой в долю секунды, чтобы их различить.</string>
+    <string name="gesture_single">Одно</string>
+    <string name="gesture_double">Двойное</string>
+    <string name="gesture_triple">Тройное</string>
+    <string name="gesture_long">Долгое</string>
+    <string name="finder_title">Другой телефон? Найдите свою клавишу</string>
+    <string name="finder_help">Клавиша Find X9 уже известна. На другом телефоне: начните запись, нажмите боковую клавишу 2 или 3 раза, остановите запись, затем нажмите строку, которая появляется при каждом нажатии. Запись может содержать личные данные из других приложений: проверьте её, прежде чем кому-то отправлять.</string>
+    <string name="capture_start">Начать запись</string>
+    <string name="capture_stop">Остановить запись</string>
+    <string name="finder_all">Показать все строки</string>
+    <string name="finder_save">Сохранить запись в файл</string>
+    <string name="finder_pattern">Шаблон для распознавания (часть строки, без меняющихся чисел)</string>
+    <string name="toast_pattern_saved">Шаблон сохранён, можно начать отслеживание</string>
+    <string name="finder_tap_hint">👆 Нажмите строку, которая появляется при каждом нажатии</string>
+    <string name="toast_no_lines">Нет строк: отметьте «Показать все строки» или проверьте разрешение</string>
+    <string name="toast_saved">Запись сохранена</string>
+    <string name="toast_choose_pattern">Сначала выберите шаблон (меню › Другой телефон)</string>
+    <string name="notif_listening_title">SnapKey Mapper активен</string>
+    <string name="notif_listening_text">Нажмите боковую клавишу, чтобы открыть назначенное</string>
+    <string name="notif_stopped_title">SnapKey Mapper остановлен</string>
+    <string name="notif_stopped_text">Нажмите здесь, чтобы перезапустить отслеживание</string>
+    <string name="diag_blocked">Запуск заблокирован Android</string>
+    <string name="diag_requested">Запуск запрошен</string>
+    <string name="channel_listen">Отслеживание боковой клавиши</string>
+    <string name="setup_waiting_title">Настройка: ожидание экрана подключения</string>
+    <string name="setup_waiting_text">В разделе «Возможности разработчика» включите «Отладка по Wi-Fi» и нажмите «Подключить устройство с помощью кода подключения»</string>
+    <string name="setup_pairing">Подключение…</string>
+    <string name="setup_wait">Подождите</string>
+    <string name="setup_code_title">Введите здесь код подключения</string>
+    <string name="setup_code_text">Потяните уведомление вниз и введите 6 цифр, которые показывает Android</string>
+    <string name="setup_fail_connect">Не удалось подключиться к отладке по Wi-Fi</string>
+    <string name="setup_refused">Отклонено ColorOS: переключите телефон на английский, включите «Disable system optimisation» (поиск в приложении «Настройки») и повторите попытку</string>
+    <string name="setup_notif_title">Настройка SnapKey Mapper</string>
+    <string name="setup_channel">Настройка</string>
+    <string name="setup_enter_code">Ввести код</string>
+    <string name="setup_code_label">Код из 6 цифр</string>
+    <string name="setup_done">Чтение журнала настроено. Параметр «Отладка по Wi-Fi» можно выключить.</string>
+    <string name="err_invalid_intent">Неверная ссылка intent</string>
+    <string name="setup_fail_pair">Подключение не удалось. Снова нажмите кнопку настройки в приложении, затем «Подключить устройство с помощью кода подключения» и введите новый код. Если не получится и в этот раз, выключите и снова включите «Отладка по Wi-Fi».</string>
+    <string name="lang_title">Язык</string>
+    <string name="library_open">Открыть библиотеку ярлыков</string>
+    <string name="library_title">Библиотека ярлыков</string>
+    <string name="library_intro">Готовые ярлыки, сгруппированные по приложениям. Выберите ярлык, заполните свои значения, проверьте его и назначьте на клавишу Snap Key.</string>
+    <string name="library_search">Найти приложение или действие</string>
+    <string name="library_count">Ярлыков: %1$d</string>
+    <string name="library_not_installed">Не установлено</string>
+    <string name="library_empty">По вашему запросу ничего не найдено.</string>
+    <string name="recipe_fields">Ваши значения</string>
+    <string name="recipe_link">Итоговая ссылка</string>
+    <string name="recipe_use">Использовать ярлык</string>
+    <string name="recipe_fill_all">Сначала заполните все поля.</string>
+    <string name="recipe_saved">Назначено на это нажатие.</string>
+    <string name="recipe_missing">Ничего не открылось. Приложение установлено?</string>
+    <string name="recipe_source">Официальная документация</string>
+    <string name="menu">Меню</string>
+    <string name="menu_help">Справка и сайт</string>
+    <string name="help_url">https://remapsnapkey.com/ru/</string>
+    <string name="setup_title">Настройка</string>
+    <string name="setup_intro">Четыре шага, один раз. Каждый отмечается сам, когда выполнен.</string>
+    <string name="setup_continue">Продолжить настройку</string>
+    <string name="setup_other_way">Другой способ: с компьютера</string>
+    <string name="setup_open_setting">Открыть параметр</string>
+    <string name="setup_native_title">Отключите действие клавиши Snap Key в телефоне</string>
+    <string name="setup_open_phone_settings">Открыть настройки телефона</string>
+    <string name="setup_native_done">Готово: клавиша Snap Key сама ничего не делает</string>
+    <string name="finder_intro">На OPPO (Snap Key) и OnePlus (Plus Key) клавиша уже известна: здесь ничего делать не нужно. На другом телефоне приложению нужно узнать, какую строку Android записывает в журнал, когда вы нажимаете свою клавишу.</string>
+    <string name="finder_privacy">Запись может содержать личные данные из других приложений: проверьте файл, прежде чем кому-то отправлять.</string>
+    <string name="finder_need_log">Сначала настройте чтение журнала: завершите шаг 1 настройки.</string>
+    <string name="app_search">Найти приложение</string>
+    <string name="target_link_enter">Ввести ссылку</string>
+    <string name="target_none">Пока ничего не выбрано</string>
+    <string-array name="steps_log_auto">
+        <item>Подключите телефон к своей сети Wi-Fi.</item>
+        <item>Если раздел «Возможности разработчика» скрыт: Настройки › Об устройстве › Версия, нажмите на номер сборки 7 раз.</item>
+        <item>В разделе «Возможности разработчика» включите «Disable system optimisation» (ColorOS).</item>
+        <item>Нажмите ниже «Настроить чтение журнала автоматически».</item>
+        <item>Включите «Отладка по Wi-Fi», затем нажмите «Подключить устройство с помощью кода подключения».</item>
+        <item>Потяните шторку уведомлений вниз и введите 6 цифр в уведомлении SnapKey Mapper.</item>
+    </string-array>
+    <string-array name="steps_log_computer">
+        <item>Установите на компьютер Android platform-tools (adb).</item>
+        <item>В разделе «Возможности разработчика» включите «Отладка по USB» и «Disable system optimisation» (ColorOS), затем подключите телефон кабелем.</item>
+        <item>Выполните команду ниже на компьютере.</item>
+    </string-array>
+    <string-array name="steps_overlay">
+        <item>Нажмите «Открыть параметр» и включите переключатель.</item>
+        <item>Если переключатель серый или Android пишет, что доступ запрещён: нажмите «Открыть настройки приложения», затем ⋮ в правом верхнем углу › «Разрешить доступ к настройкам» и вернитесь сюда.</item>
+    </string-array>
+    <string-array name="steps_battery">
+        <item>Нажмите «Разрешить» и подтвердите.</item>
+        <item>В ColorOS также откройте настройки приложения › «Расход заряда» › «Без ограничений» и закрепите приложение в списке недавних.</item>
+    </string-array>
+    <string-array name="steps_native">
+        <item>Откройте настройки телефона и найдите «Snap Key».</item>
+        <item>Выберите «Нет», чтобы телефон не выполнял одновременно своё действие.</item>
+        <item>Установите флажок ниже.</item>
+    </string-array>
+    <string-array name="steps_finder">
+        <item>Нажмите «Начать запись».</item>
+        <item>Нажмите свою клавишу 3 раза с интервалом в несколько секунд.</item>
+        <item>Нажмите «Остановить запись».</item>
+        <item>В списке ниже нажмите строку, которая появлялась при каждом нажатии: она станет шаблоном.</item>
+        <item>Вернитесь на главный экран, начните отслеживание и нажмите клавишу для проверки.</item>
+    </string-array>
+    <string name="recipe_help">Не работает на вашем телефоне? На компьютере попросите Claude Code с плагином SnapKey Mapper: он подберёт рабочую ссылку и проверит её на телефоне, подключённом кабелем USB или через отладку по Wi-Fi.</string>
+    <string name="setup_progress">Шаг %1$d из %2$d</string>
+    <string name="wiz_wifi_title">Подключитесь к Wi-Fi</string>
+    <string name="wiz_wifi_text">Приложение выдаёт себе разрешение на чтение журнала через отладку по Wi-Fi на телефоне, а она работает только в сети Wi-Fi. Подключите телефон и вернитесь сюда.</string>
+    <string name="wiz_wifi_btn">Открыть Wi-Fi</string>
+    <string name="wiz_dev_title">Включите «Возможности разработчика»</string>
+    <string name="wiz_dev_text">Нажмите кнопку, затем 7 раз нажмите на номер сборки (в ColorOS: «Версия»). Android сообщит, что вы стали разработчиком. Вернитесь сюда.</string>
+    <string name="wiz_dev_btn">Открыть «О телефоне»</string>
+    <string name="wiz_pair_title">Подключите приложение к телефону</string>
+    <string name="wiz_pair_text">1. Нажмите кнопку: откроется «Отладка по Wi-Fi» (если вместо этого откроется список «Возможности разработчика», нажмите на текст «Отладка по Wi-Fi», а не на переключатель).\n2. Включите параметр и разрешите свою сеть.\n3. Нажмите «Подключить устройство с помощью кода подключения».\n4. Появится уведомление SnapKey Mapper: нажмите на стрелку, чтобы развернуть его, затем нажмите «Ввести код» и введите 6 цифр. Вот и всё, остальное приложение сделает само.</string>
+    <string name="wiz_sysopt_title">Сначала один скрытый переключатель ColorOS</string>
+    <string name="wiz_sysopt_text">ColorOS блокирует разрешение, пока не включён скрытый переключатель, а он виден, только когда телефон на английском.\n1. Переключите язык телефона на English (раздел «Язык и регион»).\n2. В приложении «Настройки» найдите «Disable» и включите «Disable system optimisation» или «Disable permission monitoring» (Turn on anyway).\n3. Вернитесь сюда. После настройки можно вернуть свой язык.</string>
+    <string name="wiz_sysopt_btn">Открыть «Язык и регион»</string>
+    <string name="wiz_sysopt_btn2">Открыть «Настройки»</string>
+    <string name="wiz_sysopt_done">Готово, продолжить</string>
+    <string name="wiz_last">Последняя попытка: %1$s</string>
+    <string name="wiz_computer_text">У версии lite нет доступа к сети, поэтому разрешение выдаётся с компьютера, один раз: включите «Отладка по USB» в разделе «Возможности разработчика», подключите телефон кабелем и выполните эту команду.</string>
+    <string name="wiz_overlay_text">Позволяет клавише открывать назначенное, даже когда экран выключен или открыто другое приложение. Нажмите кнопку, затем SnapKey Mapper в списке и включите переключатель.</string>
+    <string name="wiz_restricted">Переключатель неактивен или «доступ запрещён»? Android блокирует его для приложений, установленных не из Play Маркета: откройте настройки приложения, нажмите ⋮ в правом верхнем углу, затем «Разрешить доступ к настройкам» и вернитесь.</string>
+    <string name="wiz_battery_text">Чтобы Android не останавливал приложение в фоне. Нажмите кнопку и подтвердите. В ColorOS также закрепите приложение в списке недавних.</string>
+    <string name="wiz_native_text">Чтобы телефон одновременно не выполнял своё действие Snap Key: в настройках телефона найдите «Snap Key» и выберите «Нет».</string>
+    <string name="wiz_done_title">Всё готово</string>
+    <string name="wiz_done_text">Всё готово. Теперь приложение само отслеживает клавишу. Параметр «Отладка по Wi-Fi» можно выключить. Выберите, что откроет клавиша.</string>
+    <string name="wiz_done_btn">Продолжить</string>
+    <string name="home_setup_title">Настроить SnapKey Mapper</string>
+    <string name="home_setup_text">Несколько шагов, один раз. Приложение само откроет каждый параметр и проверит его.</string>
+    <string name="wiz_skip">Уже сделано, продолжить</string>
+    <string name="wiz_notif_title">Включите уведомления</string>
+    <string name="wiz_notif_text">Код подключения вводится в уведомлении приложения. Включите его уведомления и вернитесь сюда.</string>
+    <string name="wiz_notif_btn">Открыть уведомления</string>
+    <string name="menu_diag">Скопировать диагностику</string>
+    <string name="diag_copied">Диагностика скопирована: вставьте её в issue на GitHub</string>
+    <string name="report_entry">Не работает на моём телефоне?</string>
+    <string name="report_find">Найти клавишу самостоятельно</string>
+    <string name="report_find_text">Ваш телефон записывает при нажатии клавиши что-то другое. Запишите это и выберите строку: приложение запомнит вашу клавишу.</string>
+    <string name="report_fix">Попросить нас исправить</string>
+    <string name="report_fix_text">Открывает issue на GitHub (бесплатный аккаунт) с моделью телефона, версией системы и диагностикой, но без того, что открывает клавиша. Перед публикацией вы сможете прочитать текст.</string>
+    <string name="report_share">Поделиться клавишей, чтобы она работала у всех</string>
+    <string name="report_share_text">Открывает issue на GitHub только с моделью телефона и этим шаблоном, без остальной записи.</string>
+    <string name="report_copied">Браузер не найден: текст скопирован, вставьте его в issue на GitHub</string>
+    <string name="report_quick_text">Раньше работало? Сначала перезапустите отслеживание: одно нажатие решает большинство проблем, сообщать ни о чём не нужно.</string>
+    <string name="report_reset_text">Шаблон клавиши был изменён (%1$s). На OPPO и OnePlus правильный именно исходный шаблон.</string>
+    <string name="report_reset">Вернуть исходный шаблон</string>
+    <string name="report_restarted">Отслеживание перезапущено: попробуйте клавишу.</string>
+    <string name="report_fix_first">Всё ещё не работает после перезапуска отслеживания?</string>
+    <string name="finder_replace_title">Заменить шаблон?</string>
+    <string name="finder_replace_text">Текущий шаблон: %1$s\nНовый: %2$s\n\nЕсли клавиша раньше работала, оставьте текущий.</string>
+    <string name="finder_replace">Заменить</string>
+    <string name="tile_on">Вкл.</string>
+    <string name="tile_off">Выкл.</string>
+    <string name="state_paused">Отслеживание выключено</string>
+    <string name="history_title">Последние нажатия</string>
+    <string name="history_intro">20 последних нажатий, хранятся только на этом телефоне.</string>
+    <string name="history_empty">Нажатий пока нет.</string>
+    <string name="history_clear">Очистить список</string>
+    <string name="channel_failed">Неудачные действия</string>
+    <string name="fail_title">Действие не выполнено</string>
+    <string name="fail_app_missing">Приложение не установлено</string>
+    <string name="fail_no_handler">Нет приложения для этой ссылки</string>
+    <string name="fail_denied">Android запретил открытие</string>
+    <string name="fail_other">Что-то пошло не так (%1$s)</string>
+    <string name="fail_no_flash">На этом телефоне нет фонарика</string>
+    <string name="fail_dnd">Для режима «Без звука» нужен доступ к режиму «Не беспокоить»: нажмите, чтобы его выдать</string>
+    <string name="share_title">Поделиться ярлыком</string>
+    <string name="share_help">Скопируйте действие этого нажатия в виде короткого текста для сообщения или комментария либо вставьте полученный ярлык.</string>
+    <string name="share_copy">Скопировать ярлык</string>
+    <string name="share_copied">Ярлык скопирован: вставьте его в сообщение или комментарий</string>
+    <string name="share_paste">Вставить ярлык</string>
+    <string name="share_paste_help">Вставьте сюда текст ярлыка.</string>
+    <string name="share_invalid">Это не ярлык SnapKey Mapper.</string>
+    <string name="share_newer">Этот ярлык создан в более новой версии приложения. Обновите приложение и повторите попытку.</string>
+    <string name="share_confirm">Заменить действия для нажатия «%1$s» на:</string>
+    <string name="share_trust">Сохраняйте ярлыки только от тех, кому доверяете.</string>
+    <string name="share_use">Использовать</string>
+    <string name="share_nothing">Это нажатие пока ничего не делает: сначала выберите действие.</string>
+    <string name="step_add">Затем ещё одно действие</string>
+    <string name="step_add_help">Встроенные действия (фонарик, режим звука, музыка) можно выполнять одно за другим, до 3 подряд. Открытие приложения или ссылки завершает серию.</string>
+    <string name="step_remove">Убрать это действие</string>
+</resources>
