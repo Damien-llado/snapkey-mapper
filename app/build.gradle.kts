@@ -55,4 +55,5 @@ dependencies {
     "fullImplementation"("com.github.MuntashirAkon:libadb-android:3.1.1")
     "fullImplementation"("org.conscrypt:conscrypt-android:2.7.0")
     "fullImplementation"("com.github.MuntashirAkon:sun-security-android:1.1")
+    testImplementation("junit:junit:4.13.2")
 }
