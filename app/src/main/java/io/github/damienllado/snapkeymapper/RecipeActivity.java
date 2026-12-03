@@ -96,7 +96,8 @@ public class RecipeActivity extends Activity {
         Ui.add(linkCard, box, 10);
         Ui.add(top, linkCard, 14);
 
-        Ui.add(top, Ui.button(this, getString(R.string.target_test), false, v -> test()), 16);
+        // "Only when unlocked" does nothing on its own: no test button that would look broken
+        if (!Actions.UNLOCKED_ONLY.equals(recipe.link)) Ui.add(top, Ui.button(this, getString(R.string.target_test), false, v -> test()), 16);
         Ui.add(top, Ui.button(this, getString(R.string.recipe_use), true, v -> use()), 10);
         if (!recipe.note.isEmpty()) Ui.add(top, Ui.body(this, recipe.note), 16);
         if (!recipe.source.isEmpty()) {
@@ -152,6 +153,13 @@ public class RecipeActivity extends Activity {
             Toast.makeText(this, getString(R.string.recipe_missing), Toast.LENGTH_LONG).show();
         } catch (Actions.Failed e) {
             Toast.makeText(this, getString(e.reason), Toast.LENGTH_LONG).show();
+            if (e.screen != null) {
+                try {
+                    startActivity(new Intent(e.screen)); // the message says "tap to give it" and a toast cannot be tapped: the screen opens by itself
+                } catch (ActivityNotFoundException none) {
+                    // a phone without that settings screen: the message stays
+                }
+            }
         } catch (RuntimeException e) {
             Toast.makeText(this, getString(R.string.toast_cannot_open, e.getMessage()), Toast.LENGTH_LONG).show();
         }
