@@ -2,6 +2,20 @@
 
 All notable changes to SnapKey Mapper are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.16] - 2026-12-03
+
+### Added
+
+- **Ring mode on one press**: four new built-in actions, Sound on, Vibrate, Silent, and Ring or vibrate, which switches between the two and never goes to silent. "Ring, vibrate, silent" stays as it is.
+- **Silent for a while**: silent for the minutes you choose (a meeting, a film), then back to the mode you had. A notification shows the time and brings the sound back at a tap. If you turn the sound back on yourself, nothing is changed afterwards.
+- **Only when unlocked**: put it first on a press and the actions after it run only when the phone is unlocked with the screen on. No more flashlight turned on in a pocket.
+- **Add to my key**: on the website, each shortcut of an app page has a button that opens the app on that shortcut. You choose the press, check the shortcut and confirm. The link only names a shortcut of the app's library, nothing else.
+
+### Fixed
+
+- Leaving silent without the Do Not Disturb access now says so and opens the right screen, instead of "Android refused to open it".
+- A built-in action typed by hand with a mistake is refused when you save it, instead of failing at every press.
+
 ## [1.0.15] - 2026-12-03
 
 ### Added
@@ -168,6 +182,7 @@ All notable changes to SnapKey Mapper are listed here, newest first. The format 
 
 - First public release.
 
+[1.0.16]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.16
 [1.0.15]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.15
 [1.0.14]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.14
 [1.0.13]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.13
