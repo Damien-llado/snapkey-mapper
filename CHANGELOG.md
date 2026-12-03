@@ -13,6 +13,7 @@ All notable changes to SnapKey Mapper are listed here, newest first. The format 
 
 ### Fixed
 
+- After an update of the app the key no longer stays silent until the next reboot: the "SnapKey Mapper is stopped, tap here to restart listening" notification now shows right after the update, as it does after a reboot.
 - Leaving silent without the Do Not Disturb access now says so and opens the right screen, instead of "Android refused to open it".
 - A built-in action typed by hand with a mistake is refused when you save it, instead of failing at every press.
 
