@@ -41,7 +41,7 @@
 <link rel="stylesheet" href="/assets/style.css?v=12">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://remapsnapkey.com/#app","name":"SnapKey Mapper","description":"Клавиша OPPO Snap Key открывает любое приложение или ссылку, без root.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android 11 or later","softwareVersion":"1.0.14","dateModified":"2026-11-16","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"license":"https://opensource.org/licenses/MIT","url":"https://remapsnapkey.com/ru/","downloadUrl":"https://github.com/Damien-llado/snapkey-mapper/releases/latest","image":"https://remapsnapkey.com/apple-touch-icon.png","screenshot":["https://remapsnapkey.com/img/main-screen.png","https://remapsnapkey.com/img/library.png","https://remapsnapkey.com/img/recipe.png"],"author":{"@id":"https://remapsnapkey.com/#author"},"sameAs":["https://github.com/Damien-llado/snapkey-mapper","https://www.youtube.com/@snapkeymapper"],"fileSize":"12 MB"},{"@type":"WebSite","@id":"https://remapsnapkey.com/#website","name":"SnapKey Mapper","url":"https://remapsnapkey.com/","publisher":{"@id":"https://remapsnapkey.com/#author"},"sameAs":["https://github.com/Damien-llado/snapkey-mapper","https://www.youtube.com/@snapkeymapper"]},{"@type":"Person","@id":"https://remapsnapkey.com/#author","name":"Damien Llado","url":"https://github.com/Damien-llado","sameAs":["https://github.com/Damien-llado"]},{"@type":"WebPage","@id":"https://remapsnapkey.com/ru/#webpage","url":"https://remapsnapkey.com/ru/","name":"Как настроить OPPO Snap Key на любое приложение | SnapKey Mapper","description":"SnapKey Mapper: скачайте бесплатно, и OPPO Snap Key откроет любое приложение или ссылку одним, двойным, тройным или долгим нажатием. Find X9, Reno 16. Без root.","inLanguage":"ru","isPartOf":{"@id":"https://remapsnapkey.com/#website"},"about":{"@id":"https://remapsnapkey.com/#app"},"dateModified":"2026-11-14","primaryImageOfPage":{"@type":"ImageObject","url":"https://remapsnapkey.com/assets/og.png","width":1200,"height":630}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://remapsnapkey.com/#app","name":"SnapKey Mapper","description":"Клавиша OPPO Snap Key открывает любое приложение или ссылку, без root.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android 11 or later","softwareVersion":"1.0.15","dateModified":"2026-11-16","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"license":"https://opensource.org/licenses/MIT","url":"https://remapsnapkey.com/ru/","downloadUrl":"https://github.com/Damien-llado/snapkey-mapper/releases/latest","image":"https://remapsnapkey.com/apple-touch-icon.png","screenshot":["https://remapsnapkey.com/img/main-screen.png","https://remapsnapkey.com/img/library.png","https://remapsnapkey.com/img/recipe.png"],"author":{"@id":"https://remapsnapkey.com/#author"},"sameAs":["https://github.com/Damien-llado/snapkey-mapper","https://www.youtube.com/@snapkeymapper"]},{"@type":"WebSite","@id":"https://remapsnapkey.com/#website","name":"SnapKey Mapper","url":"https://remapsnapkey.com/","publisher":{"@id":"https://remapsnapkey.com/#author"},"sameAs":["https://github.com/Damien-llado/snapkey-mapper","https://www.youtube.com/@snapkeymapper"]},{"@type":"Person","@id":"https://remapsnapkey.com/#author","name":"Damien Llado","url":"https://github.com/Damien-llado","sameAs":["https://github.com/Damien-llado"]},{"@type":"WebPage","@id":"https://remapsnapkey.com/ru/#webpage","url":"https://remapsnapkey.com/ru/","name":"Как настроить OPPO Snap Key на любое приложение | SnapKey Mapper","description":"SnapKey Mapper: скачайте бесплатно, и OPPO Snap Key откроет любое приложение или ссылку одним, двойным, тройным или долгим нажатием. Find X9, Reno 16. Без root.","inLanguage":"ru","isPartOf":{"@id":"https://remapsnapkey.com/#website"},"about":{"@id":"https://remapsnapkey.com/#app"},"dateModified":"2026-11-14","primaryImageOfPage":{"@type":"ImageObject","url":"https://remapsnapkey.com/assets/og.png","width":1200,"height":630}}]}
 </script>
 </head>
 <body data-copy-label="Копировать">
@@ -314,10 +314,10 @@
     <div class="split">
       <div class="split-copy">
         <p class="kicker">С Claude Code</p>
-        <h2 id="cc-h">Если это можно запустить, Claude Code привяжет это к клавише</h2>
+        <h2 id="cc-h">Всё, что можно запустить, Claude Code привяжет к клавише</h2>
         <p>Большинство приложений открывается по ссылке, но эти ссылки никто не знает наизусть. Скажите <a href="https://docs.anthropic.com/en/docs/claude-code">Claude Code</a>, что должна делать клавиша Snap Key. Он найдёт глубокую ссылку, проверит её на вашем телефоне через ADB и даст строку, которую нужно вставить в SnapKey Mapper.</p>
         <ul class="ticks">
-          <li>Находит нужную ссылку для приложения и нужного экрана</li>
+          <li>Находит правильную ссылку для нужного приложения и экрана</li>
           <li>Проверяет её до того, как вы тронете настройки телефона</li>
           <li>Пишет вебхук или ярлык, если готовой ссылки пока нет</li>
           <li>Может даже установить SnapKey Mapper и выдать ему разрешение за вас</li>
@@ -327,7 +327,7 @@
         <p class="plug-note">Claude Code работает на вашем компьютере. Чтобы проверить ссылку на телефоне, подключите его кабелем USB (с включённой отладкой по USB) или через отладку по Wi-Fi в той же сети Wi-Fi. Без этого Claude всё равно найдёт ссылку, а вы проверите её кнопкой «Проверить запуск» в приложении.</p>
         <p class="muted small">С чего всё началось: автор запускает Claude Code на домашнем сервере и общается с ним с телефона через Remote Control. Настройки OPPO не могли открыть этот разговор, а Key Mapper мог только при включённом Wi-Fi. Так появилось это приложение, и с октября 2026 года оно работает каждый день.</p>
       </div>
-      <div class="console" aria-label="Пример разговора с Claude Code">
+      <div class="console" aria-label="Пример диалога с Claude Code">
         <div class="console-bar"><i></i><i></i><i></i><span>claude</span></div>
         <div class="console-body">
           <p class="you">Хочу, чтобы клавиша Snap Key запускала велонавигацию до скалодрома.</p>
@@ -353,7 +353,7 @@
           <li>Итоговая ссылка видна сразу, с кнопками копирования и проверки</li>
           <li>Каждый ярлык проверен на эмуляторе Android и ведёт на официальную страницу, где он описан</li>
         </ul>
-        <p class="muted small">Проверено на эмуляторе не значит проверено на каждом телефоне: приложения «Часы», «Камера» и «Настройки» на ColorOS отличаются, а некоторым приложениям нужен аккаунт. Кнопка проверки в каждом ярлыке покажет это одним нажатием.</p>
+        <p class="muted small">Если ярлык проверен на эмуляторе, это ещё не значит, что он работает на каждом телефоне: приложения «Часы», «Камера» и «Настройки» на ColorOS отличаются, а некоторым приложениям нужен аккаунт. Кнопка проверки в каждом ярлыке покажет это одним нажатием.</p>
       </div>
       <div class="appshots">
         <img src="/img/library.png" width="540" height="1200" alt="Библиотека ярлыков SnapKey Mapper: приложения с логотипами и числом ярлыков" loading="lazy">
@@ -424,7 +424,7 @@
         <details class="more"><summary>С компьютером или с версией lite</summary><p>У версии lite нет разрешения на доступ к интернету, и она не настраивается сама: выполните эту команду с компьютера или с телефона через <a href="https://github.com/keymapperorg/KeyMapper">Key Mapper</a> (режим Expert, действие <em>Shell command</em>, ADB, затем <em>Test</em>). Потом <em>Disable system optimisation</em> можно снова выключить: разрешение останется.</p><pre data-copy=""><code>adb shell pm grant io.github.damienllado.snapkeymapper android.permission.READ_LOGS</code></pre></details>
       </li>
       <li>
-        <h3>Разрешите показ поверх других приложений и снимите ограничения батареи</h3>
+        <h3>Разрешите показ поверх других приложений и снимите ограничения расхода заряда</h3>
         <p>В SnapKey Mapper нажмите <strong>Поверх других приложений</strong> (именно это позволяет Android открывать ваше приложение из фона) и <strong>Батарея без ограничений</strong>. На ColorOS также выберите для расхода заряда приложения вариант <em>Без ограничений</em> и закрепите SnapKey Mapper в недавних приложениях.</p>
       </li>
       <li>
@@ -487,7 +487,7 @@
 
     <details><summary>Может ли оно сразу открыть разговор в Claude Code, ChatGPT или WhatsApp?</summary><div><p>Да, если приложение принимает ссылку на этот разговор. Вставьте ссылку как назначение: Android откроет её в подходящем приложении, если оно это поддерживает, а иначе в браузере.</p></div></details>
 
-    <details><summary>Как найти ссылку для приложения?</summary><div><p>Многие приложения описывают свои ссылки (Google Карты, Spotify, Home Assistant). Иначе спросите Claude Code или другого помощника, а затем проверьте ссылку с помощью <code>adb shell am start -a android.intent.action.VIEW -d "&lt;link&gt;"</code> или кнопкой <em>Проверить запуск</em> в SnapKey Mapper.</p></div></details>
+    <details><summary>Как найти ссылку для приложения?</summary><div><p>Многие приложения описывают свои ссылки (Google Карты, Spotify, Home Assistant). Иначе спросите Claude Code или другого ассистента, а затем проверьте ссылку с помощью <code>adb shell am start -a android.intent.action.VIEW -d "&lt;link&gt;"</code> или кнопки <em>Проверить запуск</em> в SnapKey Mapper.</p></div></details>
 
     <details><summary>Появится ли оно в Google Play?</summary><div><p>Нет: устанавливайте APK из релизов на GitHub. Кроме того, Google вводит проверку разработчиков для приложений, устанавливаемых не из Google Play (в 2026 году в некоторых странах, по всему миру в 2027 году); на этой странице будет рассказано обо всех изменениях для SnapKey Mapper.</p></div></details>
 
@@ -499,7 +499,7 @@
 
     <details><summary>Как узнать, работает ли ярлык на моём телефоне?</summary><div><p>Ярлыки проверены на эмуляторе Android, а не на каждом телефоне. Приложения «Часы», «Камера» и «Настройки» на ColorOS отличаются, а некоторым приложениям нужен аккаунт. Кнопка проверки в каждом ярлыке покажет это одним нажатием. Если какой-то ярлык не работает на вашем телефоне, сообщите нам на GitHub, чтобы мы его исправили или убрали.</p></div></details>
 
-    <details id="privacy"><summary>Следит ли за мной этот сайт?</summary><div><p>Сайт измеряет посещаемость с помощью Microsoft Clarity (клики, прокрутка, записи посещений), но только если вы согласитесь в баннере. Если откажетесь, Clarity не загружается и не ставит cookie. Передумать можно в любой момент через «Настройки cookie» внизу страницы. Страница также запрашивает у api.github.com число звёзд и скачиваний, из-за чего ваш IP-адрес передаётся GitHub, и хранит эти числа час в вашем браузере. Страница настройки и страница Find X9 Pro встраивают видео YouTube (youtube-nocookie.com), которое загружается при открытии страницы. Само приложение ничего не собирает: ни аккаунта, ни трекеров, ни рекламы.</p></div></details>
+    <details id="privacy"><summary>Следит ли за мной этот сайт?</summary><div><p>Сайт измеряет посещаемость с помощью Microsoft Clarity (клики, прокрутка, записи посещений), но только если вы согласитесь в баннере. Если откажетесь, Clarity не загружается и не ставит cookie. Передумать можно в любой момент через «Настройки cookie» внизу страницы. Страница также запрашивает у api.github.com число звёзд и скачиваний, из-за чего ваш IP-адрес передаётся GitHub, и хранит эти числа в вашем браузере в течение часа. Страница настройки и страница Find X9 Pro встраивают видео YouTube (youtube-nocookie.com), которое загружается при открытии страницы. Само приложение ничего не собирает: без аккаунта, без трекеров, без рекламы.</p></div></details>
   </section>
 
   <section id="stories" class="narrow" aria-labelledby="stories-h">
