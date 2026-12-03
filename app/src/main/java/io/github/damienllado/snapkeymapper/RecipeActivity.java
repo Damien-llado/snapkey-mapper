@@ -53,7 +53,10 @@ public class RecipeActivity extends Activity {
         LinearLayout.LayoutParams np = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1);
         np.leftMargin = Ui.dp(this, 10);
         app.addView(appName, np);
-        top.addView(app);
+        boolean replace = getIntent().getBooleanExtra("replace", false);
+        // came by an "Add to my key" link: says first which press it will replace
+        if (replace) top.addView(Ui.body(this, getString(R.string.share_confirm, Prefs.gestureLabel(this, Prefs.gesture(this)))));
+        Ui.add(top, app, replace ? 16 : 0);
         TextView title = Ui.text(this, recipe.title, 26, Ui.ink);
         title.setTypeface(Ui.display);
         Ui.add(top, title, 14);
@@ -115,6 +118,7 @@ public class RecipeActivity extends Activity {
         setContentView(root);
         Ui.barsAppearance(this);
         updatePreview();
+        if (replace && !recipe.app.installed(this)) Toast.makeText(this, getString(R.string.fail_app_missing), Toast.LENGTH_LONG).show();
     }
 
     private List<String> values() {
@@ -160,8 +164,12 @@ public class RecipeActivity extends Activity {
             Toast.makeText(this, getString(R.string.err_invalid_intent), Toast.LENGTH_LONG).show();
             return;
         }
-        Prefs.targetType(this, "link");
-        Prefs.save(this, link, Prefs.pattern(this));
+        if (getIntent().getBooleanExtra("replace", false)) { // came by an "Add to my key" link: it becomes all this press does
+            Prefs.setChain(this, Prefs.gesture(this), java.util.Collections.singletonList(new Prefs.Step(false, link)));
+        } else {
+            Prefs.targetType(this, "link");
+            Prefs.save(this, link, Prefs.pattern(this));
+        }
         Toast.makeText(this, getString(R.string.recipe_saved), Toast.LENGTH_SHORT).show();
         setResult(RESULT_OK);
         finish();

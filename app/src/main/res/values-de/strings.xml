@@ -226,4 +226,5 @@
     <string name="timed_title">Lautlos bis %1$s</string>
     <string name="timed_text">Tippe, um den Ton jetzt wieder einzuschalten</string>
     <string name="skip_locked">Handy gesperrt: nichts ausgeführt</string>
+    <string name="import_title">Auf meine Taste legen</string>
 </resources>

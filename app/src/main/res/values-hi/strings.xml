@@ -226,4 +226,5 @@
     <string name="timed_title">%1$s तक साइलेंट</string>
     <string name="timed_text">अभी आवाज़ वापस चालू करने के लिए टैप करें</string>
     <string name="skip_locked">फ़ोन लॉक है: कुछ नहीं किया गया</string>
+    <string name="import_title">मेरे बटन में जोड़ें</string>
 </resources>

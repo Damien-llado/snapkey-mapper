@@ -226,4 +226,5 @@
     <string name="timed_title">Silenzioso fino alle %1$s</string>
     <string name="timed_text">Tocca per riattivare subito l\'audio</string>
     <string name="skip_locked">Telefono bloccato: nessuna azione</string>
+    <string name="import_title">Aggiungi al mio tasto</string>
 </resources>

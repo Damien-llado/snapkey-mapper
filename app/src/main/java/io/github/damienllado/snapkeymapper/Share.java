@@ -18,7 +18,16 @@ final class Share {
     // the text may sit inside a sentence or between quotes: take the first "SKM<n>" and the steps right after it
     private static final Pattern CODE = Pattern.compile("SKM(\\d+)((?:\\s+[al]:[^\\s`\"'<>]+)*)");
 
+    private static final Pattern LINK = Pattern.compile("snapkeymapper://add\\?v=(\\d{1,3})&r=([a-z0-9-]{1,80})");
+
     private Share() {}
+
+    /** The id of the library shortcut an "Add to my key" link asks for: "" when the link comes from a newer version, null when it is not such a link. The link carries nothing else. */
+    static String linkRecipe(String link) {
+        Matcher m = LINK.matcher(link == null ? "" : link);
+        if (!m.matches()) return null;
+        return Integer.parseInt(m.group(1)) > VERSION ? "" : m.group(2);
+    }
 
     static String export(List<Prefs.Step> steps) {
         StringBuilder sb = new StringBuilder("SKM" + VERSION);

@@ -226,4 +226,5 @@
     <string name="timed_title">ปิดเสียงจนถึง %1$s</string>
     <string name="timed_text">แตะเพื่อเปิดเสียงกลับทันที</string>
     <string name="skip_locked">โทรศัพท์ล็อกอยู่: ไม่ได้ทำอะไร</string>
+    <string name="import_title">เพิ่มไปยังปุ่มของฉัน</string>
 </resources>

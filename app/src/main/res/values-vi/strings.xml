@@ -226,4 +226,5 @@
     <string name="timed_title">Im lặng đến %1$s</string>
     <string name="timed_text">Chạm để bật lại âm thanh ngay</string>
     <string name="skip_locked">Điện thoại đang khóa: không làm gì</string>
+    <string name="import_title">Thêm vào phím của tôi</string>
 </resources>

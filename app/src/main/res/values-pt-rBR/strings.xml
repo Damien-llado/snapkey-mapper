@@ -226,4 +226,5 @@
     <string name="timed_title">Silencioso até %1$s</string>
     <string name="timed_text">Toque para reativar o som agora</string>
     <string name="skip_locked">Celular bloqueado: nada foi feito</string>
+    <string name="import_title">Adicionar à minha tecla</string>
 </resources>

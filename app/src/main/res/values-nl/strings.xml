@@ -226,4 +226,5 @@
     <string name="timed_title">Stil tot %1$s</string>
     <string name="timed_text">Tik om het geluid nu weer aan te zetten</string>
     <string name="skip_locked">Telefoon vergrendeld: niets gedaan</string>
+    <string name="import_title">Op mijn knop zetten</string>
 </resources>

@@ -226,4 +226,5 @@
     <string name="timed_title">Senyap sampai %1$s</string>
     <string name="timed_text">Ketuk untuk menyalakan suara lagi sekarang</string>
     <string name="skip_locked">Ponsel terkunci: tidak ada yang dilakukan</string>
+    <string name="import_title">Tambahkan ke tombol saya</string>
 </resources>

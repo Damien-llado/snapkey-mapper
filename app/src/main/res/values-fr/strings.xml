@@ -226,4 +226,5 @@
     <string name="timed_title">Silence jusqu\'à %1$s</string>
     <string name="timed_text">Touchez pour remettre le son tout de suite</string>
     <string name="skip_locked">Téléphone verrouillé : rien de fait</string>
+    <string name="import_title">Ajouter à ma touche</string>
 </resources>
