@@ -146,6 +146,8 @@ public class RecipeActivity extends Activity {
             Prefs.open(this, link);
         } catch (ActivityNotFoundException e) {
             Toast.makeText(this, getString(R.string.recipe_missing), Toast.LENGTH_LONG).show();
+        } catch (Actions.Failed e) {
+            Toast.makeText(this, getString(e.reason), Toast.LENGTH_LONG).show();
         } catch (RuntimeException e) {
             Toast.makeText(this, getString(R.string.toast_cannot_open, e.getMessage()), Toast.LENGTH_LONG).show();
         }
@@ -154,6 +156,10 @@ public class RecipeActivity extends Activity {
     private void use() {
         String link = filled();
         if (link == null) return;
+        if (link.startsWith(Actions.SCHEME) && !Actions.known(link)) { // minutes out of range
+            Toast.makeText(this, getString(R.string.err_invalid_intent), Toast.LENGTH_LONG).show();
+            return;
+        }
         Prefs.targetType(this, "link");
         Prefs.save(this, link, Prefs.pattern(this));
         Toast.makeText(this, getString(R.string.recipe_saved), Toast.LENGTH_SHORT).show();

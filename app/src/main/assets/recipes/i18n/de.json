@@ -1064,6 +1064,32 @@
   "recorder-open": {
    "title": "Sprachrekorder öffnen",
    "desc": "Öffnet den Sprachrekorder des Telefons, bereit für eine Sprachnotiz."
+  },
+  "actions-ring-vibrate": {
+   "title": "Klingeln oder Vibrieren",
+   "desc": "Jeder Druck wechselt zwischen Klingeln und Vibrieren, nie Lautlos."
+  },
+  "actions-ring": {
+   "title": "Ton an",
+   "desc": "Stellt das Handy auf Klingeln, egal in welchem Modus es war."
+  },
+  "actions-vibrate": {
+   "title": "Vibrieren",
+   "desc": "Stellt das Handy auf Vibrieren, egal in welchem Modus es war."
+  },
+  "actions-silent": {
+   "title": "Lautlos",
+   "desc": "Stellt das Handy auf Lautlos, egal in welchem Modus es war. Braucht den Zugriff aus „Lautlos-Modus erlauben“."
+  },
+  "actions-silent-for": {
+   "title": "Eine Weile lautlos",
+   "desc": "Sofort lautlos, nach Ablauf der Zeit zurück zum vorherigen Modus: ein Meeting, ein Film. Braucht den Zugriff aus „Lautlos-Modus erlauben“. Schränkt Android den Akkuverbrauch der App ein, kann der Ton etwas später zurückkommen.",
+   "vars": {
+    "MINUTES": {
+     "label": "Minuten",
+     "where": "Wie lange das Handy lautlos bleibt, von 1 bis 1440 (ein Tag)."
+    }
+   }
   }
  }
 }

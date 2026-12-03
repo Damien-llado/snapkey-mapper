@@ -223,4 +223,6 @@
     <string name="step_add">Luego hacer otra acción</string>
     <string name="step_add_help">Las acciones integradas (linterna, modo de sonido, música) se pueden encadenar, hasta 3 seguidas. Abrir una app o un enlace termina la serie.</string>
     <string name="step_remove">Quitar esta acción</string>
+    <string name="timed_title">En silencio hasta las %1$s</string>
+    <string name="timed_text">Toca para volver a activar el sonido ahora</string>
 </resources>

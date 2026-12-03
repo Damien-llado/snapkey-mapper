@@ -1064,6 +1064,32 @@
   "recorder-open": {
    "title": "Ouvrir le dictaphone",
    "desc": "Ouvre le dictaphone du téléphone, prêt pour une note vocale."
+  },
+  "actions-ring-vibrate": {
+   "title": "Sonnerie ou vibreur",
+   "desc": "Chaque appui bascule entre sonnerie et vibreur, jamais de silence."
+  },
+  "actions-ring": {
+   "title": "Activer la sonnerie",
+   "desc": "Met le téléphone en sonnerie, quel que soit le mode en cours."
+  },
+  "actions-vibrate": {
+   "title": "Vibreur",
+   "desc": "Met le téléphone en vibreur, quel que soit le mode en cours."
+  },
+  "actions-silent": {
+   "title": "Silence",
+   "desc": "Met le téléphone en silence, quel que soit le mode en cours. Demande l'accès donné avec « Autoriser le mode silence »."
+  },
+  "actions-silent-for": {
+   "title": "Silence pour un moment",
+   "desc": "Silence tout de suite, puis retour au mode d'avant une fois le temps écoulé : une réunion, un film. Demande l'accès donné avec « Autoriser le mode silence ». Si Android limite la batterie de l'appli, le son peut revenir un peu en retard.",
+   "vars": {
+    "MINUTES": {
+     "label": "Minutes",
+     "where": "Durée du silence, de 1 à 1440 (une journée)."
+    }
+   }
   }
  }
 }

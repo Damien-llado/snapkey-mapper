@@ -224,4 +224,6 @@
     <string name="step_add">Then do another action</string>
     <string name="step_add_help">Built-in actions (flashlight, ring mode, music) can follow one another, up to 3 in a row. Opening an app or a link ends the series.</string>
     <string name="step_remove">Remove this action</string>
+    <string name="timed_title">Silent until %1$s</string>
+    <string name="timed_text">Tap to turn the sound back on now</string>
 </resources>

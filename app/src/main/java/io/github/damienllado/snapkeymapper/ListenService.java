@@ -62,6 +62,7 @@ public class ListenService extends Service {
     public int onStartCommand(Intent intent, int flags, int startId) {
         startForeground(1, notification(this, getString(R.string.notif_listening_title), getString(R.string.notif_listening_text), 0),
                 ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
+        Timed.check(this, false);
         if (log == null) {
             try {
                 log = Prefs.readLog(l -> {

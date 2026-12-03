@@ -223,4 +223,6 @@
     <string name="step_add">Danach eine weitere Aktion</string>
     <string name="step_add_help">Integrierte Aktionen (Taschenlampe, Klingelmodus, Musik) lassen sich verketten, bis zu 3 hintereinander. Das Öffnen einer App oder eines Links beendet die Reihe.</string>
     <string name="step_remove">Diese Aktion entfernen</string>
+    <string name="timed_title">Lautlos bis %1$s</string>
+    <string name="timed_text">Tippe, um den Ton jetzt wieder einzuschalten</string>
 </resources>

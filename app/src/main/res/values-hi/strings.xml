@@ -223,4 +223,6 @@
     <string name="step_add">फिर एक और कार्रवाई करें</string>
     <string name="step_add_help">बिल्ट-इन कार्रवाइयाँ (टॉर्च, रिंग मोड, संगीत) एक के बाद एक चल सकती हैं, ज़्यादा से ज़्यादा 3। ऐप या लिंक खोलने पर क्रम खत्म हो जाता है।</string>
     <string name="step_remove">यह कार्रवाई हटाएँ</string>
+    <string name="timed_title">%1$s तक साइलेंट</string>
+    <string name="timed_text">अभी आवाज़ वापस चालू करने के लिए टैप करें</string>
 </resources>

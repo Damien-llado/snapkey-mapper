@@ -223,4 +223,6 @@
     <string name="step_add">Sau đó làm thêm một hành động</string>
     <string name="step_add_help">Các hành động tích hợp (đèn pin, chế độ chuông, nhạc) có thể nối tiếp nhau, tối đa 3 hành động. Mở một ứng dụng hoặc liên kết sẽ kết thúc chuỗi.</string>
     <string name="step_remove">Gỡ hành động này</string>
+    <string name="timed_title">Im lặng đến %1$s</string>
+    <string name="timed_text">Chạm để bật lại âm thanh ngay</string>
 </resources>

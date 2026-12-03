@@ -42,6 +42,9 @@ final class History {
         return first;
     }
 
+    /** A failure outside a press (the return to sound when "silent for a while" is over): the same notification. */
+    static void failed(Context c, Prefs.Step s, RuntimeException e) { notifyFailure(c, Prefs.gesture(c), s, e, reason(c, s, e)); }
+
     private static String reason(Context c, Prefs.Step s, RuntimeException e) {
         if (e instanceof Actions.Failed) return c.getString(((Actions.Failed) e).reason);
         if (e instanceof ActivityNotFoundException) return s.app ? c.getString(R.string.fail_app_missing) : c.getString(R.string.fail_no_handler);

@@ -1064,6 +1064,32 @@
   "recorder-open": {
    "title": "Abrir o gravador de voz",
    "desc": "Abre o gravador de voz do celular, pronto para uma nota de voz."
+  },
+  "actions-ring-vibrate": {
+   "title": "Toque ou vibrar",
+   "desc": "Cada toque alterna entre toque e vibrar, nunca silencioso."
+  },
+  "actions-ring": {
+   "title": "Ativar o som",
+   "desc": "Coloca o celular no modo toque, seja qual for o modo em que estava."
+  },
+  "actions-vibrate": {
+   "title": "Vibrar",
+   "desc": "Coloca o celular no modo vibrar, seja qual for o modo em que estava."
+  },
+  "actions-silent": {
+   "title": "Silencioso",
+   "desc": "Coloca o celular no silencioso, seja qual for o modo em que estava. Precisa do acesso dado com \"Permitir o modo silencioso\"."
+  },
+  "actions-silent-for": {
+   "title": "Silencioso por um tempo",
+   "desc": "Silencioso agora e, quando o tempo acabar, volta ao modo em que estava: uma reunião, um filme. Precisa do acesso dado com \"Permitir o modo silencioso\". Se o Android restringir a bateria do app, o som pode voltar um pouco atrasado.",
+   "vars": {
+    "MINUTES": {
+     "label": "Minutos",
+     "where": "Quanto tempo o celular fica no silencioso, de 1 a 1440 (um dia)."
+    }
+   }
   }
  }
 }

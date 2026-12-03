@@ -223,4 +223,6 @@
     <string name="step_add">Puis faire une autre action</string>
     <string name="step_add_help">Les actions intégrées (torche, sonnerie, musique) peuvent s\'enchaîner, 3 au maximum. Ouvrir une appli ou un lien termine la série.</string>
     <string name="step_remove">Retirer cette action</string>
+    <string name="timed_title">Silence jusqu\'à %1$s</string>
+    <string name="timed_text">Touchez pour remettre le son tout de suite</string>
 </resources>

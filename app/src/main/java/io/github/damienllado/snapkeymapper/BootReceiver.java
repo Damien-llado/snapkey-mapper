@@ -8,8 +8,8 @@ import android.content.Intent;
 public class BootReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context c, Intent intent) {
-        if (Intent.ACTION_BOOT_COMPLETED.equals(intent.getAction()) && Prefs.active(c)) {
-            ListenService.warnStopped(c);
-        }
+        if (!Intent.ACTION_BOOT_COMPLETED.equals(intent.getAction())) return;
+        Timed.check(c, false); // a reboot drops the alarm of "silent for a while"
+        if (Prefs.active(c)) ListenService.warnStopped(c);
     }
 }

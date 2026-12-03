@@ -223,4 +223,6 @@
     <string name="step_add">Depois, fazer outra ação</string>
     <string name="step_add_help">As ações integradas (lanterna, modo de toque, música) podem ser encadeadas, até 3 seguidas. Abrir um app ou um link encerra a série.</string>
     <string name="step_remove">Remover esta ação</string>
+    <string name="timed_title">Silencioso até %1$s</string>
+    <string name="timed_text">Toque para reativar o som agora</string>
 </resources>

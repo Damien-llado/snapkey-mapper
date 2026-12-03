@@ -41,6 +41,69 @@
           "confidence": "documented"
         },
         {
+          "id": "actions-ring-vibrate",
+          "title": "Ring or vibrate",
+          "desc": "Each press switches between ring and vibrate, never silent.",
+          "link": "snapkey:ring-vibrate",
+          "vars": [],
+          "tested": "",
+          "level": "untested",
+          "source": "https://developer.android.com/reference/android/media/AudioManager#setRingerMode(int)",
+          "confidence": "documented"
+        },
+        {
+          "id": "actions-ring",
+          "title": "Sound on",
+          "desc": "Puts the phone on ring, whatever mode it was in.",
+          "link": "snapkey:ring",
+          "vars": [],
+          "tested": "",
+          "level": "untested",
+          "source": "https://developer.android.com/reference/android/media/AudioManager#setRingerMode(int)",
+          "confidence": "documented"
+        },
+        {
+          "id": "actions-vibrate",
+          "title": "Vibrate",
+          "desc": "Puts the phone on vibrate, whatever mode it was in.",
+          "link": "snapkey:vibrate",
+          "vars": [],
+          "tested": "",
+          "level": "untested",
+          "source": "https://developer.android.com/reference/android/media/AudioManager#setRingerMode(int)",
+          "confidence": "documented"
+        },
+        {
+          "id": "actions-silent",
+          "title": "Silent",
+          "desc": "Puts the phone on silent, whatever mode it was in. Needs the access given with \"Allow silent mode\".",
+          "link": "snapkey:silent",
+          "vars": [],
+          "tested": "",
+          "level": "untested",
+          "source": "https://developer.android.com/reference/android/media/AudioManager#setRingerMode(int)",
+          "confidence": "documented"
+        },
+        {
+          "id": "actions-silent-for",
+          "title": "Silent for a while",
+          "desc": "Silent now, then back to the mode you had once the time is up: a meeting, a film. Needs the access given with \"Allow silent mode\". If Android restricts the app's battery use, the sound can come back a little late.",
+          "link": "snapkey:silent?for=[MINUTES]",
+          "vars": [
+            {
+              "name": "MINUTES",
+              "label": "Minutes",
+              "where": "How long the phone stays silent, from 1 to 1440 (a day).",
+              "example": "60",
+              "kind": "digits"
+            }
+          ],
+          "tested": "",
+          "level": "untested",
+          "source": "https://developer.android.com/reference/android/media/AudioManager#setRingerMode(int)",
+          "confidence": "documented"
+        },
+        {
           "id": "actions-play-pause",
           "title": "Play or pause",
           "desc": "Plays or pauses what is playing: Spotify, YouTube Music, a podcast.",

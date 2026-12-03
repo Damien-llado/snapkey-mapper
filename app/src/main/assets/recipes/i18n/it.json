@@ -1064,6 +1064,32 @@
   "recorder-open": {
    "title": "Apri il registratore vocale",
    "desc": "Apre il registratore vocale del telefono, pronto per una nota vocale."
+  },
+  "actions-ring-vibrate": {
+   "title": "Suoneria o vibrazione",
+   "desc": "Ogni pressione alterna tra suoneria e vibrazione, mai silenzioso."
+  },
+  "actions-ring": {
+   "title": "Attiva la suoneria",
+   "desc": "Mette il telefono in suoneria, qualunque fosse la modalità."
+  },
+  "actions-vibrate": {
+   "title": "Vibrazione",
+   "desc": "Mette il telefono in vibrazione, qualunque fosse la modalità."
+  },
+  "actions-silent": {
+   "title": "Silenzioso",
+   "desc": "Mette il telefono in silenzioso, qualunque fosse la modalità. Richiede l'accesso dato con «Consenti la modalità silenziosa»."
+  },
+  "actions-silent-for": {
+   "title": "Silenzioso per un po'",
+   "desc": "Silenzioso subito, poi ritorno alla modalità di prima allo scadere del tempo: una riunione, un film. Richiede l'accesso dato con «Consenti la modalità silenziosa». Se Android limita la batteria dell'app, l'audio può tornare con un po' di ritardo.",
+   "vars": {
+    "MINUTES": {
+     "label": "Minuti",
+     "where": "Per quanto tempo il telefono resta in silenzioso, da 1 a 1440 (un giorno)."
+    }
+   }
   }
  }
 }

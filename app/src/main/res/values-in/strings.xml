@@ -223,4 +223,6 @@
     <string name="step_add">Lalu lakukan tindakan lain</string>
     <string name="step_add_help">Tindakan bawaan (senter, mode dering, musik) bisa dirangkai, hingga 3 berturut-turut. Membuka aplikasi atau tautan mengakhiri rangkaian.</string>
     <string name="step_remove">Hapus tindakan ini</string>
+    <string name="timed_title">Senyap sampai %1$s</string>
+    <string name="timed_text">Ketuk untuk menyalakan suara lagi sekarang</string>
 </resources>

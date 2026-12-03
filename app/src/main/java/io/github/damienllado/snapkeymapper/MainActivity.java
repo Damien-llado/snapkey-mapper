@@ -305,6 +305,7 @@ public class MainActivity extends Activity {
             getSystemService(android.app.NotificationManager.class).cancel(2);
         }
         Prefs.slot = 1;
+        Timed.check(this, false);
         listenIfReady();
         refresh();
     }
@@ -374,7 +375,12 @@ public class MainActivity extends Activity {
         box.addView(field);
         new AlertDialog.Builder(this).setTitle(R.string.target_link_enter).setMessage(R.string.target_link_help).setView(box)
                 .setPositiveButton(android.R.string.ok, (d, w) -> {
-                    Prefs.save(this, field.getText().toString().trim(), Prefs.pattern(this));
+                    String link = field.getText().toString().trim();
+                    if (link.startsWith(Actions.SCHEME) && !Actions.known(link)) { // a built-in action this version does not have
+                        Toast.makeText(this, R.string.err_invalid_intent, Toast.LENGTH_LONG).show();
+                        return;
+                    }
+                    Prefs.save(this, link, Prefs.pattern(this));
                     Prefs.targetType(this, "link");
                     trimChain();
                     listenIfReady();

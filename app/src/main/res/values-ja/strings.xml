@@ -223,4 +223,6 @@
     <string name="step_add">続けてもう 1 つアクションを実行</string>
     <string name="step_add_help">内蔵アクション (ライト、着信音モード、音楽) は続けて実行でき、最大 3 つまでです。アプリやリンクを開くとそこで終わります。</string>
     <string name="step_remove">このアクションを削除</string>
+    <string name="timed_title">%1$s までサイレント</string>
+    <string name="timed_text">タップすると今すぐ音を戻します</string>
 </resources>

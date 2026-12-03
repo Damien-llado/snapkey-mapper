@@ -223,4 +223,6 @@
     <string name="step_add">Poi fai un\'altra azione</string>
     <string name="step_add_help">Le azioni integrate (torcia, modalità suoneria, musica) si possono concatenare, fino a 3 di fila. Aprire un\'app o un link chiude la serie.</string>
     <string name="step_remove">Rimuovi questa azione</string>
+    <string name="timed_title">Silenzioso fino alle %1$s</string>
+    <string name="timed_text">Tocca per riattivare subito l\'audio</string>
 </resources>

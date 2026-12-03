@@ -223,4 +223,6 @@
     <string name="step_add">แล้วทำอีกหนึ่งการทำงาน</string>
     <string name="step_add_help">การทำงานในตัว (ไฟฉาย โหมดเสียงเรียกเข้า เพลง) ต่อกันได้สูงสุด 3 อย่าง การเปิดแอปหรือลิงก์จะจบชุดนี้</string>
     <string name="step_remove">ลบการทำงานนี้</string>
+    <string name="timed_title">ปิดเสียงจนถึง %1$s</string>
+    <string name="timed_text">แตะเพื่อเปิดเสียงกลับทันที</string>
 </resources>

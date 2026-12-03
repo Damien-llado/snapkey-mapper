@@ -223,4 +223,6 @@
     <string name="step_add">然后再执行一个操作</string>
     <string name="step_add_help">内置操作（手电筒、响铃模式、音乐）可以连续执行，最多 3 个。打开应用或链接后，序列即结束。</string>
     <string name="step_remove">移除此操作</string>
+    <string name="timed_title">静音至 %1$s</string>
+    <string name="timed_text">点按即可立即恢复声音</string>
 </resources>
