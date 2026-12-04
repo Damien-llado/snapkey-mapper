@@ -1,4 +1,4 @@
-# Cloudflare Pages project of remapsnapkey.com: static site in docs/, download links in functions/ (lib/clic.js).
+# Cloudflare Pages project of remapsnapkey.com: static site in docs/, download links (lib/clic.js) and event collector (lib/events.js) in functions/.
 # Deploy from the repository root: wrangler pages deploy --branch main
 name = "remapsnapkey"
 pages_build_output_dir = "docs"
@@ -8,3 +8,9 @@ compatibility_date = "2026-11-01"
 binding = "snapkey_clics"
 database_name = "snapkey-clics"
 database_id = "c002cb43-3b5e-4bd7-bec0-a7cf715d3eae"
+
+# Cookieless events sent by Cloudflare Zaraz to functions/api/event.js (lib/events.js, schema lib/events.sql)
+[[d1_databases]]
+binding = "events"
+database_name = "snapkey-evenements"
+database_id = "e9ff4a7e-511c-4fb1-b7ee-4c03f9e72ada"
