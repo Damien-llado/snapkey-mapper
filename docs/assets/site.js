@@ -13,6 +13,7 @@
 // Audience without cookie: page view, clicks on the main links, scroll depth and seen sections, sent to /api/event
 // (functions/api/event.js). Nothing is kept in the browser and the server stores no IP address. Settings in C.
 (function () {
+  if (location.protocol !== 'https:') return; // local copies served over http have no /api/event
   var C = {
     clicks: [['download', 'a[href^="/download"]'], ['get', 'a[href^="/get/"]'], ['add', 'a[href^="/add/"]'],
       ['github', 'a[href^="https://github.com/"][href*="/snapkey-mapper"]']],
