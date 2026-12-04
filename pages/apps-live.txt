@@ -6,3 +6,4 @@ web 2026-11-30
 contacts 2026-12-01
 assistant 2026-12-02
 google-maps 2026-12-03
+whatsapp 2026-12-04

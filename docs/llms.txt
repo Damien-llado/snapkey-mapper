@@ -43,6 +43,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Contacts](https://remapsnapkey.com/shortcuts/contacts/): How to add a contact with the OPPO Snap Key?
 - [Assistant](https://remapsnapkey.com/shortcuts/assistant/): How to open the voice assistant with the OPPO Snap Key?
 - [Google Maps](https://remapsnapkey.com/shortcuts/google-maps/): How to start Google Maps navigation with the OPPO Snap Key?
+- [WhatsApp](https://remapsnapkey.com/shortcuts/whatsapp/): How to open a WhatsApp chat with the OPPO Snap Key?
 
 Compatibility:
 
