@@ -8,8 +8,10 @@ import android.content.Intent;
 public class BootReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context c, Intent intent) {
-        if (Intent.ACTION_BOOT_COMPLETED.equals(intent.getAction()) && Prefs.active(c)) {
-            ListenService.warnStopped(c);
-        }
+        // after a reboot or an update of the app the listener is gone, and Android only gives the log access back with a screen on display
+        String action = intent.getAction();
+        if (!Intent.ACTION_BOOT_COMPLETED.equals(action) && !Intent.ACTION_MY_PACKAGE_REPLACED.equals(action)) return;
+        Timed.check(c, false); // a reboot drops the alarm of "silent for a while"
+        if (Prefs.active(c)) ListenService.warnStopped(c);
     }
 }

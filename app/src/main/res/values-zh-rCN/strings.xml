@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">配对码需要在应用的通知中输入。请开启它的通知，然后返回这里。</string>
     <string name="wiz_notif_btn">打开通知</string>
     <string name="menu_diag">复制诊断信息</string>
+    <string name="menu_support">支持本项目</string>
     <string name="diag_copied">诊断信息已复制：粘贴到 GitHub issue 中</string>
     <string name="report_entry">在我的手机上不起作用？</string>
     <string name="report_find">自己找到我的按键</string>
@@ -223,4 +224,8 @@
     <string name="step_add">然后再执行一个操作</string>
     <string name="step_add_help">内置操作（手电筒、响铃模式、音乐）可以连续执行，最多 3 个。打开应用或链接后，序列即结束。</string>
     <string name="step_remove">移除此操作</string>
+    <string name="timed_title">静音至 %1$s</string>
+    <string name="timed_text">点按即可立即恢复声音</string>
+    <string name="skip_locked">手机已锁定：未执行任何操作</string>
+    <string name="import_title">添加到我的按键</string>
 </resources>

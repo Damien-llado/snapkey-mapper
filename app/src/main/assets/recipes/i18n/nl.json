@@ -1064,6 +1064,36 @@
   "recorder-open": {
    "title": "Spraakrecorder openen",
    "desc": "Opent de spraakrecorder van de telefoon, klaar voor een spraakmemo."
+  },
+  "actions-ring-vibrate": {
+   "title": "Bellen of trillen",
+   "desc": "Elke druk wisselt tussen bellen en trillen, nooit stil."
+  },
+  "actions-ring": {
+   "title": "Geluid aan",
+   "desc": "Zet de telefoon op bellen, in welke modus hij ook stond."
+  },
+  "actions-vibrate": {
+   "title": "Trillen",
+   "desc": "Zet de telefoon op trillen, in welke modus hij ook stond."
+  },
+  "actions-silent": {
+   "title": "Stil",
+   "desc": "Zet de telefoon op stil, in welke modus hij ook stond. Heeft de toegang nodig die je geeft met \"Stille modus toestaan\"."
+  },
+  "actions-silent-for": {
+   "title": "Even stil",
+   "desc": "Nu stil en na afloop van de tijd terug naar de modus van daarvoor: een vergadering, een film. Heeft de toegang nodig die je geeft met \"Stille modus toestaan\". Als Android het batterijgebruik van de app beperkt, kan het geluid iets later terugkomen.",
+   "vars": {
+    "MINUTES": {
+     "label": "Minuten",
+     "where": "Hoe lang de telefoon stil blijft, van 1 tot 1440 (een dag)."
+    }
+   }
+  },
+  "actions-unlocked-only": {
+   "title": "Alleen als ontgrendeld",
+   "desc": "Zet deze vooraan en voeg daarna je acties toe: ze werken alleen als de telefoon ontgrendeld is en het scherm aan staat. Geen zaklamp meer die in je zak aangaat. Op zichzelf doet deze niets."
   }
  }
 }

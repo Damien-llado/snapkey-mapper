@@ -4,6 +4,7 @@
   {"name": "gradle", "kind": "gradle", "pinned": "8.14.6", "major": "8", "use": "build tool"},
   {"name": "MuntashirAkon/libadb-android", "kind": "github-tags", "pinned": "3.1.1", "use": "ADB client for the in-app setup (full edition)"},
   {"name": "MuntashirAkon/sun-security-android", "kind": "github-tags", "pinned": "1.1", "use": "certificate generation for libadb-android (full edition)"},
+  {"name": "junit:junit", "kind": "maven", "pinned": "4.13.2", "major": "4", "use": "unit tests (not in the APK)"},
   {"name": "simple-icons", "kind": "npm", "pinned": "16.35.0", "use": "brand logos (CC0)"},
   {"name": "lucide-static", "kind": "npm", "pinned": "1.60.0", "use": "generic icons (ISC)"},
   {"name": "playwright", "kind": "npm", "pinned": "1.64.1", "use": "page checks (Docker image mcr.microsoft.com/playwright:v1.64.1-noble)"}

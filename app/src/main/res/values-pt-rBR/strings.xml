@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">O código de pareamento é digitado em uma notificação do app. Ative as notificações e volte aqui.</string>
     <string name="wiz_notif_btn">Abrir notificações</string>
     <string name="menu_diag">Copiar o diagnóstico</string>
+    <string name="menu_support">Apoiar o projeto</string>
     <string name="diag_copied">Diagnóstico copiado: cole numa issue do GitHub</string>
     <string name="report_entry">Não funciona no meu celular?</string>
     <string name="report_find">Encontrar minha tecla sozinho</string>
@@ -223,4 +224,8 @@
     <string name="step_add">Depois, fazer outra ação</string>
     <string name="step_add_help">As ações integradas (lanterna, modo de toque, música) podem ser encadeadas, até 3 seguidas. Abrir um app ou um link encerra a série.</string>
     <string name="step_remove">Remover esta ação</string>
+    <string name="timed_title">Silencioso até %1$s</string>
+    <string name="timed_text">Toque para reativar o som agora</string>
+    <string name="skip_locked">Celular bloqueado: nada foi feito</string>
+    <string name="import_title">Adicionar à minha tecla</string>
 </resources>

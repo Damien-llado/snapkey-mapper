@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">Il codice di accoppiamento si inserisce in una notifica dell\'app. Attiva le sue notifiche, poi torna qui.</string>
     <string name="wiz_notif_btn">Apri le notifiche</string>
     <string name="menu_diag">Copia la diagnostica</string>
+    <string name="menu_support">Sostieni il progetto</string>
     <string name="diag_copied">Diagnostica copiata: incollala in una issue su GitHub</string>
     <string name="report_entry">Non funziona sul mio telefono?</string>
     <string name="report_find">Trovo il mio tasto da solo</string>
@@ -223,4 +224,8 @@
     <string name="step_add">Poi fai un\'altra azione</string>
     <string name="step_add_help">Le azioni integrate (torcia, modalità suoneria, musica) si possono concatenare, fino a 3 di fila. Aprire un\'app o un link chiude la serie.</string>
     <string name="step_remove">Rimuovi questa azione</string>
+    <string name="timed_title">Silenzioso fino alle %1$s</string>
+    <string name="timed_text">Tocca per riattivare subito l\'audio</string>
+    <string name="skip_locked">Telefono bloccato: nessuna azione</string>
+    <string name="import_title">Aggiungi al mio tasto</string>
 </resources>

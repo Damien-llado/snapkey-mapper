@@ -1,0 +1,6 @@
+/* "Add to my key": the button under each shortcut of an app page, and the page those buttons lead to (/add/) */
+.recipes .add { display: inline-block; margin-top: .45rem; padding: .4rem .95rem; border-radius: 999px; border: 1px solid var(--line); background: var(--glass); color: var(--ink); font-size: .9rem; font-weight: 600; text-decoration: none; }
+.recipes .add:hover { border-color: var(--accent); }
+.ad-missing { margin: 1.2rem auto 1.4rem; max-width: 34rem; padding: .8rem 1rem; border-radius: 14px; border: 1px solid var(--accent); background: var(--surface); }
+.ad-help { margin: 1rem 0 0; padding-left: 1.2rem; display: grid; gap: .7rem; }
+.ctas .btn[hidden], .ad-missing[hidden] { display: none; }

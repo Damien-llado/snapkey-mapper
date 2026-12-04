@@ -27,7 +27,7 @@ import android.widget.Toast;
 /** Home: start and stop, what the key opens, the gesture. Setup, library and key finder have their own screens (menu). */
 public class MainActivity extends Activity {
     private static final String[] GESTURES = Prefs.GESTURES;
-    private static final int PICKED = 3;
+    private static final int PICKED = 3, IMPORTED = 4;
 
     private TextView heroState;
     private LinearLayout stepsBox;
@@ -45,6 +45,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
+        if (Intent.ACTION_VIEW.equals(getIntent().getAction())) getIntent().replaceExtras((Bundle) null); // a web link gives no order to this screen
         requestWindowFeature(Window.FEATURE_NO_TITLE);
         if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
             requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1);
@@ -84,13 +85,38 @@ public class MainActivity extends Activity {
         // first launch, or setup not finished: the guided setup comes first
         if (SetupActivity.done(this) < SetupActivity.TOTAL) startActivity(new Intent(this, SetupActivity.class));
         else if (getIntent().getBooleanExtra("restart", false)) startListening();
+        if (b == null) importLink(getIntent()); // not again when Android rebuilds the screen
+    }
+
+    /** An "Add to my key" link of the website: asks which press gets the shortcut, showing what each one does now, then opens its library screen, where "Use this shortcut" replaces that press. */
+    private void importLink(Intent i) {
+        if (!Intent.ACTION_VIEW.equals(i.getAction()) || i.getData() == null) return;
+        String id = Share.linkRecipe(i.getDataString());
+        setIntent(new Intent(this, MainActivity.class)); // asked once, not again when the screen is recreated
+        Recipes.Recipe r = id == null || id.isEmpty() ? null : Recipes.find(this, id);
+        if (r == null) {
+            new AlertDialog.Builder(this).setMessage(id == null ? R.string.share_invalid : R.string.share_newer).setPositiveButton(android.R.string.ok, null).show();
+            return;
+        }
+        String[] rows = new String[GESTURES.length];
+        for (int n = 0; n < rows.length; n++) {
+            StringBuilder now = new StringBuilder();
+            for (Prefs.Step s : Prefs.chain(this, GESTURES[n])) now.append(now.length() > 0 ? ", " : "").append(s.label(this));
+            rows[n] = Prefs.gestureLabel(this, GESTURES[n]) + ": " + (now.length() > 0 ? now : getString(R.string.target_none));
+        }
+        new AlertDialog.Builder(this).setTitle(getString(R.string.import_title) + ": " + r.title).setItems(rows, (d, which) -> {
+            Prefs.gesture(this, GESTURES[which]);
+            startActivityForResult(new Intent(this, RecipeActivity.class).putExtra("recipe", r.id).putExtra("replace", true), IMPORTED);
+        }).setNegativeButton(android.R.string.cancel, null).show();
     }
 
     /** The app was already open (or in the recent apps): the quick settings tile asks to start listening, a failure notification to show a gesture. */
     @Override
     protected void onNewIntent(Intent i) {
         super.onNewIntent(i);
+        if (Intent.ACTION_VIEW.equals(i.getAction())) i.replaceExtras((Bundle) null);
         setIntent(i);
+        importLink(i);
         if (showGesture(i)) recreate();
         if (i.getBooleanExtra("restart", false) && SetupActivity.done(this) == SetupActivity.TOTAL) startListening();
     }
@@ -144,12 +170,14 @@ public class MainActivity extends Activity {
         items.add(0, 3, 2, R.string.finder_title);
         items.add(0, 4, 3, R.string.menu_help);
         items.add(0, 5, 4, R.string.menu_diag);
+        items.add(0, 6, 5, R.string.menu_support);
         m.setOnMenuItemClickListener(item -> {
             switch (item.getItemId()) {
                 case 1: startActivity(new Intent(this, SetupActivity.class)); break;
                 case 2: startActivityForResult(new Intent(this, LibraryActivity.class), PICKED); break;
                 case 3: startActivity(new Intent(this, FinderActivity.class)); break;
                 case 5: Diagnostic.copy(this); break;
+                case 6: startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/sponsors/Damien-llado"))); break;
                 default: startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.help_url))));
             }
             return true;
@@ -305,6 +333,7 @@ public class MainActivity extends Activity {
             getSystemService(android.app.NotificationManager.class).cancel(2);
         }
         Prefs.slot = 1;
+        Timed.check(this, false);
         listenIfReady();
         refresh();
     }
@@ -374,7 +403,12 @@ public class MainActivity extends Activity {
         box.addView(field);
         new AlertDialog.Builder(this).setTitle(R.string.target_link_enter).setMessage(R.string.target_link_help).setView(box)
                 .setPositiveButton(android.R.string.ok, (d, w) -> {
-                    Prefs.save(this, field.getText().toString().trim(), Prefs.pattern(this));
+                    String link = field.getText().toString().trim();
+                    if (link.startsWith(Actions.SCHEME) && !Actions.known(link)) { // a built-in action this version does not have
+                        Toast.makeText(this, R.string.err_invalid_intent, Toast.LENGTH_LONG).show();
+                        return;
+                    }
+                    Prefs.save(this, link, Prefs.pattern(this));
                     Prefs.targetType(this, "link");
                     trimChain();
                     listenIfReady();
@@ -398,6 +432,7 @@ public class MainActivity extends Activity {
             trimChain();
             refresh();
         }
+        if (code == IMPORTED) recreate(); // the press chosen for the link becomes the one shown
     }
 
     /** Set up and something chosen to open: listen, with nothing to press (the grant of the permission closes the app, which is then not listening). */

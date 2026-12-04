@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">El código de vinculación se escribe en una notificación de la app. Activa sus notificaciones y vuelve aquí.</string>
     <string name="wiz_notif_btn">Abrir notificaciones</string>
     <string name="menu_diag">Copiar el diagnóstico</string>
+    <string name="menu_support">Apoyar el proyecto</string>
     <string name="diag_copied">Diagnóstico copiado: pégalo en una issue de GitHub</string>
     <string name="report_entry">¿No funciona en mi móvil?</string>
     <string name="report_find">Encontrar mi tecla yo mismo</string>
@@ -223,4 +224,8 @@
     <string name="step_add">Luego hacer otra acción</string>
     <string name="step_add_help">Las acciones integradas (linterna, modo de sonido, música) se pueden encadenar, hasta 3 seguidas. Abrir una app o un enlace termina la serie.</string>
     <string name="step_remove">Quitar esta acción</string>
+    <string name="timed_title">En silencio hasta las %1$s</string>
+    <string name="timed_text">Toca para volver a activar el sonido ahora</string>
+    <string name="skip_locked">Teléfono bloqueado: no se hizo nada</string>
+    <string name="import_title">Añadir a mi tecla</string>
 </resources>

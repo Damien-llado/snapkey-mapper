@@ -1064,6 +1064,36 @@
   "recorder-open": {
    "title": "Buka perekam suara",
    "desc": "Membuka perekam suara ponsel, siap untuk catatan suara."
+  },
+  "actions-ring-vibrate": {
+   "title": "Dering atau getar",
+   "desc": "Setiap tekanan beralih antara dering dan getar, tidak pernah senyap."
+  },
+  "actions-ring": {
+   "title": "Suara aktif",
+   "desc": "Mengubah ponsel ke dering, apa pun mode sebelumnya."
+  },
+  "actions-vibrate": {
+   "title": "Getar",
+   "desc": "Mengubah ponsel ke getar, apa pun mode sebelumnya."
+  },
+  "actions-silent": {
+   "title": "Senyap",
+   "desc": "Mengubah ponsel ke senyap, apa pun mode sebelumnya. Memerlukan akses yang diberikan lewat \"Izinkan mode senyap\"."
+  },
+  "actions-silent-for": {
+   "title": "Senyap sementara",
+   "desc": "Senyap sekarang, lalu kembali ke mode sebelumnya setelah waktunya habis: rapat, film. Memerlukan akses yang diberikan lewat \"Izinkan mode senyap\". Jika Android membatasi baterai aplikasi, suara bisa kembali sedikit terlambat.",
+   "vars": {
+    "MINUTES": {
+     "label": "Menit",
+     "where": "Berapa lama ponsel tetap senyap, dari 1 sampai 1440 (sehari)."
+    }
+   }
+  },
+  "actions-unlocked-only": {
+   "title": "Hanya saat tidak terkunci",
+   "desc": "Letakkan paling awal, lalu tambahkan tindakanmu: tindakan itu hanya berjalan saat ponsel tidak terkunci dan layar menyala. Tidak ada lagi senter menyala di saku. Sendirian, pintasan ini tidak melakukan apa-apa."
   }
  }
 }

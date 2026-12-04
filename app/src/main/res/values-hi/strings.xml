@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">पेयरिंग कोड ऐप की एक सूचना में लिखा जाता है। इसकी सूचनाएं चालू करें, फिर यहां लौटें।</string>
     <string name="wiz_notif_btn">सूचनाएं खोलें</string>
     <string name="menu_diag">डायग्नोस्टिक कॉपी करें</string>
+    <string name="menu_support">प्रोजेक्ट को सपोर्ट करें</string>
     <string name="diag_copied">डायग्नोस्टिक कॉपी हो गया: इसे GitHub issue में चिपकाएं</string>
     <string name="report_entry">मेरे फ़ोन पर काम नहीं करता?</string>
     <string name="report_find">अपना बटन खुद ढूँढें</string>
@@ -223,4 +224,8 @@
     <string name="step_add">फिर एक और कार्रवाई करें</string>
     <string name="step_add_help">बिल्ट-इन कार्रवाइयाँ (टॉर्च, रिंग मोड, संगीत) एक के बाद एक चल सकती हैं, ज़्यादा से ज़्यादा 3। ऐप या लिंक खोलने पर क्रम खत्म हो जाता है।</string>
     <string name="step_remove">यह कार्रवाई हटाएँ</string>
+    <string name="timed_title">%1$s तक साइलेंट</string>
+    <string name="timed_text">अभी आवाज़ वापस चालू करने के लिए टैप करें</string>
+    <string name="skip_locked">फ़ोन लॉक है: कुछ नहीं किया गया</string>
+    <string name="import_title">मेरे बटन में जोड़ें</string>
 </resources>

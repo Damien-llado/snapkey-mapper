@@ -27,6 +27,13 @@ final class History {
     static String run(Context c, String gesture, boolean press) {
         String first = null;
         for (Prefs.Step s : Prefs.chain(c, gesture)) {
+            if (!s.app && s.value.equals(Actions.UNLOCKED_ONLY)) {
+                if (!Actions.locked(c)) continue;
+                // screen off or locked: the series stops here, and the history says why (no notification: nothing failed)
+                String why = c.getString(R.string.skip_locked);
+                if (press) add(c, gesture, s, why);
+                return first != null ? first : why;
+            }
             String why = null;
             try {
                 Prefs.run(c, s);
@@ -41,6 +48,9 @@ final class History {
         }
         return first;
     }
+
+    /** A failure outside a press (the return to sound when "silent for a while" is over): the same notification. */
+    static void failed(Context c, Prefs.Step s, RuntimeException e) { notifyFailure(c, Prefs.gesture(c), s, e, reason(c, s, e)); }
 
     private static String reason(Context c, Prefs.Step s, RuntimeException e) {
         if (e instanceof Actions.Failed) return c.getString(((Actions.Failed) e).reason);

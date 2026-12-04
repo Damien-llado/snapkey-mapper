@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">Der Kopplungscode wird in einer Benachrichtigung der App eingegeben. Schalte ihre Benachrichtigungen ein und komm dann hierher zurück.</string>
     <string name="wiz_notif_btn">Benachrichtigungen öffnen</string>
     <string name="menu_diag">Diagnose kopieren</string>
+    <string name="menu_support">Projekt unterstützen</string>
     <string name="diag_copied">Diagnose kopiert: füge sie in ein GitHub-Issue ein</string>
     <string name="report_entry">Funktioniert nicht auf meinem Handy?</string>
     <string name="report_find">Meine Taste selbst finden</string>
@@ -223,4 +224,8 @@
     <string name="step_add">Danach eine weitere Aktion</string>
     <string name="step_add_help">Integrierte Aktionen (Taschenlampe, Klingelmodus, Musik) lassen sich verketten, bis zu 3 hintereinander. Das Öffnen einer App oder eines Links beendet die Reihe.</string>
     <string name="step_remove">Diese Aktion entfernen</string>
+    <string name="timed_title">Lautlos bis %1$s</string>
+    <string name="timed_text">Tippe, um den Ton jetzt wieder einzuschalten</string>
+    <string name="skip_locked">Handy gesperrt: nichts ausgeführt</string>
+    <string name="import_title">Auf meine Taste legen</string>
 </resources>

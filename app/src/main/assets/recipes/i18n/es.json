@@ -1064,6 +1064,36 @@
   "recorder-open": {
    "title": "Abrir la grabadora de voz",
    "desc": "Abre la grabadora de voz del teléfono, lista para una nota de voz."
+  },
+  "actions-ring-vibrate": {
+   "title": "Sonido o vibración",
+   "desc": "Cada pulsación alterna entre sonido y vibración, nunca silencio."
+  },
+  "actions-ring": {
+   "title": "Activar el sonido",
+   "desc": "Pone el teléfono en sonido, esté en el modo que esté."
+  },
+  "actions-vibrate": {
+   "title": "Vibración",
+   "desc": "Pone el teléfono en vibración, esté en el modo que esté."
+  },
+  "actions-silent": {
+   "title": "Silencio",
+   "desc": "Pone el teléfono en silencio, esté en el modo que esté. Necesita el acceso que da «Permitir el modo silencio»."
+  },
+  "actions-silent-for": {
+   "title": "Silencio por un rato",
+   "desc": "Silencio ahora y, cuando pasa el tiempo, vuelta al modo que tenías: una reunión, una película. Necesita el acceso que da «Permitir el modo silencio». Si Android limita la batería de la app, el sonido puede volver un poco tarde.",
+   "vars": {
+    "MINUTES": {
+     "label": "Minutos",
+     "where": "Cuánto tiempo sigue el teléfono en silencio, de 1 a 1440 (un día)."
+    }
+   }
+  },
+  "actions-unlocked-only": {
+   "title": "Solo desbloqueado",
+   "desc": "Ponlo primero y luego añade tus acciones: solo se ejecutan con el teléfono desbloqueado y la pantalla encendida. Se acabó la linterna encendida en el bolsillo. Por sí solo no hace nada."
   }
  }
 }

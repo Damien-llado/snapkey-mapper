@@ -59,6 +59,13 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <!-- "Add to my key" links of the website: they carry the id of a library shortcut and nothing else -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="snapkeymapper" android:host="add" />
+            </intent-filter>
         </activity>
 
         <activity android:name=".LibraryActivity" android:exported="false" />
@@ -90,9 +97,13 @@
             </intent-filter>
         </service>
 
+        <receiver android:name=".Timed" android:exported="false" />
+
         <receiver android:name=".BootReceiver" android:exported="false">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <!-- an update stops the listener like a reboot does -->
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
             </intent-filter>
         </receiver>
     </application>

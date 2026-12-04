@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">Kode penyambungan diketik di notifikasi aplikasi. Aktifkan notifikasinya, lalu kembali ke sini.</string>
     <string name="wiz_notif_btn">Buka notifikasi</string>
     <string name="menu_diag">Salin diagnostik</string>
+    <string name="menu_support">Dukung proyek ini</string>
     <string name="diag_copied">Diagnostik disalin: tempelkan di issue GitHub</string>
     <string name="report_entry">Tidak berfungsi di ponsel saya?</string>
     <string name="report_find">Cari tombol saya sendiri</string>
@@ -223,4 +224,8 @@
     <string name="step_add">Lalu lakukan tindakan lain</string>
     <string name="step_add_help">Tindakan bawaan (senter, mode dering, musik) bisa dirangkai, hingga 3 berturut-turut. Membuka aplikasi atau tautan mengakhiri rangkaian.</string>
     <string name="step_remove">Hapus tindakan ini</string>
+    <string name="timed_title">Senyap sampai %1$s</string>
+    <string name="timed_text">Ketuk untuk menyalakan suara lagi sekarang</string>
+    <string name="skip_locked">Ponsel terkunci: tidak ada yang dilakukan</string>
+    <string name="import_title">Tambahkan ke tombol saya</string>
 </resources>

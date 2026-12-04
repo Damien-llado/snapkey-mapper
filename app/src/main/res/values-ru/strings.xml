@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">Код подключения вводится в уведомлении приложения. Включите его уведомления и вернитесь сюда.</string>
     <string name="wiz_notif_btn">Открыть уведомления</string>
     <string name="menu_diag">Скопировать диагностику</string>
+    <string name="menu_support">Поддержать проект</string>
     <string name="diag_copied">Диагностика скопирована: вставьте её в issue на GitHub</string>
     <string name="report_entry">Не работает на моём телефоне?</string>
     <string name="report_find">Найти клавишу самостоятельно</string>
@@ -223,4 +224,8 @@
     <string name="step_add">Затем ещё одно действие</string>
     <string name="step_add_help">Встроенные действия (фонарик, режим звука, музыка) можно выполнять одно за другим, до 3 подряд. Открытие приложения или ссылки завершает серию.</string>
     <string name="step_remove">Убрать это действие</string>
+    <string name="timed_title">Без звука до %1$s</string>
+    <string name="timed_text">Нажмите, чтобы включить звук сейчас</string>
+    <string name="skip_locked">Телефон заблокирован: ничего не сделано</string>
+    <string name="import_title">Добавить на мою клавишу</string>
 </resources>

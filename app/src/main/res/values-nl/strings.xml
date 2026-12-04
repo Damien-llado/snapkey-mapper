@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">De koppelcode typ je in een melding van de app. Zet de meldingen aan en kom dan hier terug.</string>
     <string name="wiz_notif_btn">Meldingen openen</string>
     <string name="menu_diag">Diagnose kopiëren</string>
+    <string name="menu_support">Steun het project</string>
     <string name="diag_copied">Diagnose gekopieerd: plak hem in een GitHub-issue</string>
     <string name="report_entry">Werkt het niet op mijn telefoon?</string>
     <string name="report_find">Zelf mijn toets vinden</string>
@@ -223,4 +224,8 @@
     <string name="step_add">Daarna nog een actie</string>
     <string name="step_add_help">Ingebouwde acties (zaklamp, beltoonmodus, muziek) kun je aan elkaar koppelen, maximaal 3 achter elkaar. Een app of link openen beëindigt de reeks.</string>
     <string name="step_remove">Deze actie verwijderen</string>
+    <string name="timed_title">Stil tot %1$s</string>
+    <string name="timed_text">Tik om het geluid nu weer aan te zetten</string>
+    <string name="skip_locked">Telefoon vergrendeld: niets gedaan</string>
+    <string name="import_title">Op mijn knop zetten</string>
 </resources>

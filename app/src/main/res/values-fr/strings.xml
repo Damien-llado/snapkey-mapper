@@ -176,6 +176,7 @@
     <string name="wiz_notif_text">Le code d\'association se saisit dans une notification de l\'appli. Activez ses notifications, puis revenez ici.</string>
     <string name="wiz_notif_btn">Ouvrir les notifications</string>
     <string name="menu_diag">Copier le diagnostic</string>
+    <string name="menu_support">Soutenir le projet</string>
     <string name="diag_copied">Diagnostic copié : collez-le dans une issue GitHub</string>
     <string name="report_entry">Ça ne marche pas sur mon téléphone ?</string>
     <string name="report_find">Trouver ma touche moi-même</string>
@@ -223,4 +224,8 @@
     <string name="step_add">Puis faire une autre action</string>
     <string name="step_add_help">Les actions intégrées (torche, sonnerie, musique) peuvent s\'enchaîner, 3 au maximum. Ouvrir une appli ou un lien termine la série.</string>
     <string name="step_remove">Retirer cette action</string>
+    <string name="timed_title">Silence jusqu\'à %1$s</string>
+    <string name="timed_text">Touchez pour remettre le son tout de suite</string>
+    <string name="skip_locked">Téléphone verrouillé : rien de fait</string>
+    <string name="import_title">Ajouter à ma touche</string>
 </resources>

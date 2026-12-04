@@ -53,7 +53,10 @@ public class RecipeActivity extends Activity {
         LinearLayout.LayoutParams np = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1);
         np.leftMargin = Ui.dp(this, 10);
         app.addView(appName, np);
-        top.addView(app);
+        boolean replace = getIntent().getBooleanExtra("replace", false);
+        // came by an "Add to my key" link: says first which press it will replace
+        if (replace) top.addView(Ui.body(this, getString(R.string.share_confirm, Prefs.gestureLabel(this, Prefs.gesture(this)))));
+        Ui.add(top, app, replace ? 16 : 0);
         TextView title = Ui.text(this, recipe.title, 26, Ui.ink);
         title.setTypeface(Ui.display);
         Ui.add(top, title, 14);
@@ -93,7 +96,8 @@ public class RecipeActivity extends Activity {
         Ui.add(linkCard, box, 10);
         Ui.add(top, linkCard, 14);
 
-        Ui.add(top, Ui.button(this, getString(R.string.target_test), false, v -> test()), 16);
+        // "Only when unlocked" does nothing on its own: no test button that would look broken
+        if (!Actions.UNLOCKED_ONLY.equals(recipe.link)) Ui.add(top, Ui.button(this, getString(R.string.target_test), false, v -> test()), 16);
         Ui.add(top, Ui.button(this, getString(R.string.recipe_use), true, v -> use()), 10);
         if (!recipe.note.isEmpty()) Ui.add(top, Ui.body(this, recipe.note), 16);
         if (!recipe.source.isEmpty()) {
@@ -115,6 +119,7 @@ public class RecipeActivity extends Activity {
         setContentView(root);
         Ui.barsAppearance(this);
         updatePreview();
+        if (replace && !recipe.app.installed(this)) Toast.makeText(this, getString(R.string.fail_app_missing), Toast.LENGTH_LONG).show();
     }
 
     private List<String> values() {
@@ -146,6 +151,15 @@ public class RecipeActivity extends Activity {
             Prefs.open(this, link);
         } catch (ActivityNotFoundException e) {
             Toast.makeText(this, getString(R.string.recipe_missing), Toast.LENGTH_LONG).show();
+        } catch (Actions.Failed e) {
+            Toast.makeText(this, getString(e.reason), Toast.LENGTH_LONG).show();
+            if (e.screen != null) {
+                try {
+                    startActivity(new Intent(e.screen)); // the message says "tap to give it" and a toast cannot be tapped: the screen opens by itself
+                } catch (ActivityNotFoundException none) {
+                    // a phone without that settings screen: the message stays
+                }
+            }
         } catch (RuntimeException e) {
             Toast.makeText(this, getString(R.string.toast_cannot_open, e.getMessage()), Toast.LENGTH_LONG).show();
         }
@@ -154,8 +168,16 @@ public class RecipeActivity extends Activity {
     private void use() {
         String link = filled();
         if (link == null) return;
-        Prefs.targetType(this, "link");
-        Prefs.save(this, link, Prefs.pattern(this));
+        if (link.startsWith(Actions.SCHEME) && !Actions.known(link)) { // minutes out of range
+            Toast.makeText(this, getString(R.string.err_invalid_intent), Toast.LENGTH_LONG).show();
+            return;
+        }
+        if (getIntent().getBooleanExtra("replace", false)) { // came by an "Add to my key" link: it becomes all this press does
+            Prefs.setChain(this, Prefs.gesture(this), java.util.Collections.singletonList(new Prefs.Step(false, link)));
+        } else {
+            Prefs.targetType(this, "link");
+            Prefs.save(this, link, Prefs.pattern(this));
+        }
         Toast.makeText(this, getString(R.string.recipe_saved), Toast.LENGTH_SHORT).show();
         setResult(RESULT_OK);
         finish();
