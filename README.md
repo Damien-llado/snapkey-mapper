@@ -39,9 +39,10 @@ Make the side key of your phone open what you want: the **Snap Key** of OPPO pho
 - **One shortcut per gesture**: single, double, triple and long press each open something different.
 - **Anything as a target**: an installed app, a web link, a deep link, or an Android `intent:` link (timer, alarm, camera...).
 - **Shortcut library**: ready-made shortcuts grouped by app, with the real icons of your phone. Pick one, test it, keep it.
-- **Phone actions** without opening anything: flashlight, ring / vibrate / silent, play or pause, next and previous track, voice recorder. Up to 3 actions on one press.
+- **Phone actions** without opening anything: flashlight, ring modes (sound on, vibrate, silent, ring or vibrate), silent for a while with a return to the previous mode, play or pause, next and previous track, voice recorder. Up to 3 actions on one press, with **Only when unlocked** to keep them out of your pocket.
 - **Recent presses**: the last 20 presses, what ran and, when it failed, why. A failed action also shows a notification that opens the right screen.
 - **Share a shortcut** as a short text (`SKM1 ...`), and paste one you received.
+- **Add to my key** buttons on the website: each shortcut of an app page opens the app on that shortcut; you choose the press and confirm.
 - **Quick settings tile** to turn listening on or off.
 - 14 languages. Free, open source (MIT), no ads, no account, nothing collected.
 
@@ -117,9 +118,10 @@ Listening starts by itself as soon as the app is set up and something is chosen 
 - **Gesture**: pick single, double, triple or long press (500 ms and more) on the home screen, then choose what it opens. A change applies at once. **Remove** clears a gesture.
 - **Target**: an installed app picked from a list, a link (web address or deep link, opened by whichever app handles it) or an `intent:` link (any Android intent). **Test the launch** checks it right away.
 - **Shortcut library**: **Browse the shortcut library** lists ready-made shortcuts grouped by app (Claude, Maps, Spotify, the clock, the camera...). Pick one, fill in your values, test it, keep it.
-- **Several actions**: a press can run up to 3 built-in actions in a row (flashlight, ring mode, music keys); opening an app or a link ends the series. **Then do another action** adds the next one. Silent mode needs the Do Not Disturb access once; the app opens the right screen.
+- **Several actions**: a press can run up to 3 built-in actions in a row (flashlight, ring mode, music keys); opening an app or a link ends the series. **Then do another action** adds the next one. **Silent for a while** goes back to the previous mode after the minutes you choose. **Only when unlocked**, put first, runs the next actions only with the phone unlocked and the screen on. Silent mode needs the Do Not Disturb access once; the app opens the right screen.
 - **Share a shortcut**: **Copy this shortcut** turns what a press does into a short text (`SKM1 ...`) for a message or a comment; **Paste a shortcut** reads one back, shows what it does and refuses it if it is invalid or aims at an app you do not have.
 - **Recent presses**: the last 20 presses with their time, gesture, target and, when it failed, why. Everything stays on the phone.
+- **Add to my key**: on remapsnapkey.com, the button under a shortcut opens the app on it (`snapkeymapper://add`); you choose the press, check the shortcut and confirm. The link only names a shortcut of the library.
 - **Quick settings tile**: SnapKey turns listening on or off. On opens the app, which starts listening (Android grants the log access only with the app on screen).
 - **Restart listening**, at the bottom of the home screen: if shortcuts worked before and stopped, one tap brings the key back.
 
