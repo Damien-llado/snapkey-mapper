@@ -11,7 +11,7 @@ CREATE TABLE IF NOT EXISTS evenements (
   page TEXT,                   -- path of the page, without parameters
   referent TEXT,               -- host of the referring site (empty when internal or direct)
   utm_source TEXT, utm_medium TEXT, utm_campaign TEXT,
-  pays TEXT,                   -- country code of the visitor, when Zaraz knows it
+  pays TEXT,                   -- country code from Cloudflare
   mobile INTEGER,              -- 1 when the user agent says mobile
   test INTEGER NOT NULL DEFAULT 0  -- 1 = our own automated tests
 );

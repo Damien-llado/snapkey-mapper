@@ -9,7 +9,7 @@ binding = "snapkey_clics"
 database_name = "snapkey-clics"
 database_id = "c002cb43-3b5e-4bd7-bec0-a7cf715d3eae"
 
-# Cookieless events sent by Cloudflare Zaraz to functions/api/event.js (lib/events.js, schema lib/events.sql)
+# Cookieless audience events sent by docs/assets/site.js to functions/api/event.js (lib/events.js, schema lib/events.sql)
 [[d1_databases]]
 binding = "events"
 database_name = "snapkey-evenements"

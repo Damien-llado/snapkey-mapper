@@ -10,6 +10,37 @@
   if (story) story.addEventListener('submit', function () { track('story'); });
 })();
 
+// Audience without cookie: page view, clicks on the main links, scroll depth and seen sections, sent to /api/event
+// (functions/api/event.js). Nothing is kept in the browser and the server stores no IP address. Settings in C.
+(function () {
+  var C = {
+    clicks: [['download', 'a[href^="/download"]'], ['get', 'a[href^="/get/"]'], ['add', 'a[href^="/add/"]'],
+      ['github', 'a[href^="https://github.com/"][href*="/snapkey-mapper"]']],
+    depths: [25, 50, 75, 100],
+    seen: ['#examples', '#setup', '#faq']
+  };
+  function send(name, target) {
+    var b = JSON.stringify({ name: name, target: target || '', url: location.href, referrer: document.referrer });
+    try { if (navigator.sendBeacon && navigator.sendBeacon('/api/event', b)) return; } catch (e) {}
+    fetch('/api/event', { method: 'POST', body: b, keepalive: true }).catch(function () {});
+  }
+  send('pageview');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a'); if (!a) return;
+    for (var i = 0; i < C.clicks.length; i++) if (a.matches(C.clicks[i][1])) return send('click', C.clicks[i][0]);
+  }, true);
+  var done = {};
+  addEventListener('scroll', function () {
+    var h = document.documentElement.scrollHeight - innerHeight, p = h > 0 ? (scrollY + 1) / h * 100 : 100;
+    C.depths.forEach(function (d) { if (p >= d && !done[d]) { done[d] = 1; send('scroll', String(d)); } });
+  }, { passive: true });
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (x) { if (x.isIntersecting) { io.unobserve(x.target); send('seen', x.target.id); } });
+  }, { threshold: 0.3 });
+  C.seen.forEach(function (s) { var el = document.querySelector(s); if (el) io.observe(el); });
+})();
+
 // Étoiles et téléchargements GitHub en direct (affichés même à 0), en cache une heure pour rester sous la limite de l'API
 (function () {
   var key = 'skm-counts', now = Date.now(), api = 'https://api.github.com/repos/Damien-llado/snapkey-mapper';
