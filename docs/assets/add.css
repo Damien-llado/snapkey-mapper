@@ -4,3 +4,11 @@
 .ad-missing { margin: 1.2rem auto 1.4rem; max-width: 34rem; padding: .8rem 1rem; border-radius: 14px; border: 1px solid var(--accent); background: var(--surface); }
 .ad-help { margin: 1rem 0 0; padding-left: 1.2rem; display: grid; gap: .7rem; }
 .ctas .btn[hidden], .ad-missing[hidden] { display: none; }
+.ad-missing p { margin: 0 0 .4rem; }
+.ad-missing ol { margin: 0; padding-left: 1.3rem; text-align: left; display: grid; gap: .3rem; }
+/* QR code on a computer: white quiet zone kept in dark mode too, so phone cameras read it */
+.ad-qr { margin: 1.4rem auto .6rem; max-width: 22rem; }
+.ad-qr[hidden] { display: none; }
+.ad-qr-img { width: 220px; margin: .8rem auto; border-radius: 12px; overflow: hidden; background: #fff; }
+.ad-qr-img svg { display: block; width: 100%; height: auto; stroke: none; }
+.ad-qr-url { font-size: .8rem; color: var(--muted, inherit); overflow-wrap: anywhere; }

@@ -15,13 +15,16 @@
 (function () {
   if (location.protocol !== 'https:') return; // local copies served over http have no /api/event
   var C = {
-    clicks: [['download', 'a[href^="/download"]'], ['get', 'a[href^="/get/"]'], ['add', 'a[href^="/add/"]'],
+    clicks: [['download', 'a[href^="/download"]'], ['get', 'a[href^="/get/"]'], ['add', 'a.add'],
       ['sponsors', 'a[href^="https://github.com/sponsors/"]'], ['github', 'a[href^="https://github.com/"][href*="/snapkey-mapper"]']],
     depths: [25, 50, 75, 100],
     seen: ['#examples', '#setup', '#faq']
   };
+  // A text fragment (#:~:text=, put by Google on some result links) is hidden from location: Chromium keeps it in the navigation entry
+  var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
+  var frag = String(nav.name || '').indexOf(':~:text=') > -1 ? 1 : 0;
   function send(name, target) {
-    var b = JSON.stringify({ name: name, target: target || '', url: location.href, referrer: document.referrer });
+    var b = JSON.stringify({ name: name, target: target || '', url: location.href, referrer: document.referrer, frag: name === 'pageview' ? frag : 0 });
     try { if (navigator.sendBeacon && navigator.sendBeacon('/api/event', b)) return; } catch (e) {}
     fetch('/api/event', { method: 'POST', body: b, keepalive: true }).catch(function () {});
   }
