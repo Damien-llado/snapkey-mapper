@@ -16,7 +16,7 @@
   if (location.protocol !== 'https:') return; // local copies served over http have no /api/event
   var C = {
     clicks: [['download', 'a[href^="/download"]'], ['get', 'a[href^="/get/"]'], ['add', 'a[href^="/add/"]'],
-      ['github', 'a[href^="https://github.com/"][href*="/snapkey-mapper"]']],
+      ['sponsors', 'a[href^="https://github.com/sponsors/"]'], ['github', 'a[href^="https://github.com/"][href*="/snapkey-mapper"]']],
     depths: [25, 50, 75, 100],
     seen: ['#examples', '#setup', '#faq']
   };
@@ -29,6 +29,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a'); if (!a) return;
     for (var i = 0; i < C.clicks.length; i++) if (a.matches(C.clicks[i][1])) return send('click', C.clicks[i][0]);
+    if (/^https?:$/.test(a.protocol) && a.hostname !== location.hostname) send('click', a.hostname); // any other site: its domain
   }, true);
   var done = {};
   addEventListener('scroll', function () {
