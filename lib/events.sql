@@ -6,7 +6,7 @@ CREATE TABLE IF NOT EXISTS evenements (
   jour TEXT NOT NULL,          -- YYYY-MM-DD (UTC)
   site TEXT NOT NULL,          -- host name of the site
   visite TEXT NOT NULL,        -- anonymous visit id, valid for one day
-  nom TEXT NOT NULL,           -- pageview, click, scroll, seen, add ("Add to my key": tap, opened, missing, qr, from_qr, install, page)
+  nom TEXT NOT NULL,           -- pageview, click, scroll, seen, add ("Add to my key": tap, missing, qr, from_qr, install, page)
   cible TEXT,                  -- clicked link (download, get, add, github, sponsors, or the domain of another site, e.g. www.youtube.com), scroll depth (25..100), seen element
   page TEXT,                   -- path of the page, without parameters
   referent TEXT,               -- host of the referring site (empty when internal or direct)
