@@ -45,6 +45,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Google Maps](https://remapsnapkey.com/shortcuts/google-maps/?ref=llms): How to start Google Maps navigation with the OPPO Snap Key?
 - [WhatsApp](https://remapsnapkey.com/shortcuts/whatsapp/?ref=llms): How to open a WhatsApp chat with the OPPO Snap Key?
 - [YouTube](https://remapsnapkey.com/shortcuts/youtube/?ref=llms): How to open YouTube with the OPPO Snap Key?
+- [YouTube Music](https://remapsnapkey.com/shortcuts/youtube-music/?ref=llms): How to open YouTube Music with the OPPO Snap Key?
 
 Compatibility:
 
