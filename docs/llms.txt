@@ -46,6 +46,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [WhatsApp](https://remapsnapkey.com/shortcuts/whatsapp/?ref=llms): How to open a WhatsApp chat with the OPPO Snap Key?
 - [YouTube](https://remapsnapkey.com/shortcuts/youtube/?ref=llms): How to open YouTube with the OPPO Snap Key?
 - [YouTube Music](https://remapsnapkey.com/shortcuts/youtube-music/?ref=llms): How to open YouTube Music with the OPPO Snap Key?
+- [Telegram](https://remapsnapkey.com/shortcuts/telegram/?ref=llms): How to open a Telegram chat with the OPPO Snap Key?
 
 Compatibility:
 
