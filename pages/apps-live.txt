@@ -10,3 +10,4 @@ whatsapp 2026-12-04
 youtube 2026-12-05
 youtube-music 2026-12-06
 telegram 2026-12-07
+gmail 2026-12-08
