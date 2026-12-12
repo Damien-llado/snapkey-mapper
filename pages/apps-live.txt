@@ -12,3 +12,4 @@ youtube-music 2026-12-06
 telegram 2026-12-07
 gmail 2026-12-08
 messages 2026-12-09
+calendar 2026-12-12
