@@ -160,6 +160,8 @@ public class SetupService extends Service {
                 // a tap brings the user back to the setup screen, where the step shows as done (or what to do next)
                 .setContentIntent(PendingIntent.getActivity(this, 1, new Intent(this, SetupActivity.class)
                         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK), PendingIntent.FLAG_IMMUTABLE)).setAutoCancel(!input);
+        // "Pairing, please wait" is never replaced when the grant kills the app: it goes away by itself
+        if (title.equals(getString(R.string.setup_pairing))) b.setTimeoutAfter(120_000);
         if (input) {
             PendingIntent pi = PendingIntent.getService(this, 0, new Intent(this, SetupService.class),
                     PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_MUTABLE);
