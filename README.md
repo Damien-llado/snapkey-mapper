@@ -58,6 +58,8 @@ How it works: the app reads the system log, spots the line the system writes eac
 | OPPO Reno 16, Reno 16 Pro, Reno 16 F | AI Snap Key |
 | OnePlus 15, 15R, 13s, 13T, Nord 5 | Plus Key |
 
+Android 17 (ColorOS 17, OxygenOS 17): the setup works the same way; if it stops, see the [FAQ](#faq).
+
 Not working on yours? [Tell us on GitHub](https://github.com/Damien-llado/snapkey-mapper/issues/new/choose).
 
 The app needs two things: Android 11 or later, and a key press that appears in the system log. On a phone that is not in the list, [find your key](#another-phone-find-your-key) to check.
@@ -83,7 +85,7 @@ The sections below give the details of each step, and what to do when something 
 
 The app needs `READ_LOGS`, which Android only lets an app receive from the shell. The full edition does it from the phone alone:
 
-1. On ColorOS 16, open Developer options and switch on **Disable system optimisation**. It is only visible when the phone language is English. Without it the grant fails with `GRANT_RUNTIME_PERMISSIONS` denied. Switching it off again afterwards does not remove the permission.
+1. On ColorOS and OxygenOS 16 and 17, open Developer options and switch on **Disable system optimisation** (on some versions: **Disable permission monitoring**). It is only visible when the phone language is English: search "Disable" in Settings. Without it the grant fails with `GRANT_RUNTIME_PERMISSIONS` denied. It is only needed for the grant itself: pairing works without it, and switching it off again afterwards does not remove the permission. On ColorOS 17, if you switched it off and on again, restart the phone before the next try: until then the grant is still refused.
 2. Join a Wi-Fi network. Tap **Set up log reading automatically** in the app.
 3. In Developer options, turn on **Wireless debugging**, then tap **Pair device with pairing code**.
 4. Pull the notification down and type the 6 digits in the reply field.
@@ -222,6 +224,12 @@ Report a vulnerability: see [SECURITY.md](SECURITY.md). Licences of the librarie
 **Is it safe?** Nothing is collected, the code is short and open, and the lite edition has no INTERNET permission at all. See [Security and privacy](#security-and-privacy).
 
 **Can I use it on a phone that is not in the list?** Maybe: [find your key](#another-phone-find-your-key) to check whether it reaches the log.
+
+**The setup ends with "Refused by ColorOS".** The pairing worked, but the system blocked the permission. Switch on **Disable system optimisation** (step 2 of the [setup](#2-grant-the-log-permission-once)) and pair again. Still refused with the switch on? Restart the phone, leave the switch on, and pair again.
+
+**The setup ends with "ADB pairing is required".** The phone accepted the code but refused the connection right after. Turn Wireless debugging off and on, remove the old "SnapKey Mapper" entries under Paired devices, and pair again; restarting the phone can help too. Or grant the permission [from a computer](#2-grant-the-log-permission-once).
+
+**I tapped "Already done, continue" on a step.** That button is for phones where a check is wrong. If the step was not really done, the setup cannot finish: the diagnostic then shows `Log permission: false`. Go back to the step and do it.
 
 **The key stopped reacting.** Tap **Restart listening** at the bottom of the home screen. Still nothing? Use **Doesn't work on my phone?** in the app, or [open an issue](https://github.com/Damien-llado/snapkey-mapper/issues/new/choose).
 
