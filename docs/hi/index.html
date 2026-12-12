@@ -471,7 +471,7 @@
 
     <details><summary>क्या हर समय Wi-Fi चाहिए?</summary><div><p>नहीं। Wi-Fi सिर्फ़ एक बार चाहिए, अनुमति देने वाली वॉयरलेस डीबगिंग के लिए। SnapKey Mapper मोबाइल डेटा पर और Wi-Fi बंद होने पर भी काम करता रहता है।</p></div></details>
 
-    <details><summary>"Disable system optimisation" क्यों ज़रूरी है?</summary><div><p>इसके बिना ColorOS <code>pm grant</code> कमांड को मना कर देता है ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS")। इसे चालू करें, अनुमति दें, फिर चाहें तो वापस बंद कर दें।</p></div></details>
+    <details><summary>"Disable system optimisation" क्यों ज़रूरी है?</summary><div><p>इसके बिना ColorOS <code>pm grant</code> कमांड को मना कर देता है ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS")। इसे चालू करें, अनुमति दें, फिर चाहें तो वापस बंद कर दें। आपकी सेटिंग्स में नहीं दिख रहा? <a href="/hi/disable-permission-monitoring/">ColorOS 17 और OxygenOS पर इसे कहाँ ढूँढें</a>।</p></div></details>
 
     <details><summary>क्या यह सुरक्षित है? ऐप क्या देख सकता है?</summary><div><p><code>READ_LOGS</code> से कोई ऐप सिस्टम लॉग पढ़ सकता है, जिसमें दूसरे ऐप की जानकारी भी हो सकती है। इसलिए हमारी बात पर भरोसा न करें, खुद जाँचें। ऐप कुछ भी इकट्ठा नहीं करता, न कोई ट्रैकर है न अकाउंट। lite एडिशन में इंटरनेट की अनुमति नहीं है: Android सारा नेटवर्क इस्तेमाल रोक देता है, और आप इसे AppVerifier से जाँच सकते हैं। फ़ुल एडिशन यह अनुमति सिर्फ़ सेटअप के दौरान आपके अपने फ़ोन से बात करने के लिए माँगता है; नेटवर्क का सारा कोड एक छोटी फ़ाइल में है, और बाद में आप ऐप के लिए नेटवर्क ब्लॉक कर सकते हैं। सोर्स सार्वजनिक है, हर रिलीज़ में SHA-256 और साइनिंग फ़िंगरप्रिंट दिया होता है, और आप इसे खुद बिल्ड कर सकते हैं। देखें <a href="#safety">इंस्टॉल करना सुरक्षित</a>।</p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/hi/what-is-snap-key/">Snap Key क्या है?</a></li>
     <li><a href="/hi/shortcuts/">शॉर्टकट के आइडिया</a></li>
     <li><a href="/hi/setup/">वीडियो सेटअप गाइड</a></li>
+    <li><a href="/hi/disable-permission-monitoring/">Disable permission monitoring नहीं मिल रहा?</a></li>
     <li><a href="/hi/changelog/">चेंजलॉग</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">सभी वर्शन</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">प्रोजेक्ट को सपोर्ट करें</a></li>

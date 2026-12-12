@@ -471,7 +471,7 @@
 
     <details><summary>Does it need Wi-Fi all the time?</summary><div><p>No. Wi-Fi is only needed once, for the wireless debugging used to grant the permission. SnapKey Mapper keeps working on mobile data and with Wi-Fi off.</p></div></details>
 
-    <details><summary>Why is "Disable system optimisation" needed?</summary><div><p>Without it, ColorOS refuses the <code>pm grant</code> command ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS"). Turn it on, grant the permission, then turn it off again if you like.</p></div></details>
+    <details><summary>Why is "Disable system optimisation" needed?</summary><div><p>Without it, ColorOS refuses the <code>pm grant</code> command ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS"). Turn it on, grant the permission, then turn it off again if you like. Not in your settings? <a href="/disable-permission-monitoring/">Where to find it on ColorOS 17 and OxygenOS</a>.</p></div></details>
 
     <details><summary>Is it safe? What can the app see?</summary><div><p><code>READ_LOGS</code> lets an app read the system log, which can contain details from other apps. So do not take our word for it, check. The app collects nothing and has no tracker or account. The lite edition has no internet permission: Android blocks all network use, and you can check that with AppVerifier. The full edition declares it only to talk to your own phone during setup; the only network code is in one short file, and you can block the network for the app afterwards. The source is public, each release lists the SHA-256 and the signing fingerprint, and you can build it yourself. See <a href="#safety">Safe to install</a>.</p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/what-is-snap-key/">What is the Snap Key?</a></li>
     <li><a href="/shortcuts/">Shortcut ideas</a></li>
     <li><a href="/setup/">Video setup guide</a></li>
+    <li><a href="/disable-permission-monitoring/">Disable permission monitoring missing?</a></li>
     <li><a href="/changelog/">Changelog</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">All versions</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">Support the project</a></li>

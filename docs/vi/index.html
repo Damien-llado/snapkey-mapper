@@ -471,7 +471,7 @@
 
     <details><summary>Có cần Wi-Fi bật liên tục không?</summary><div><p>Không. Wi-Fi chỉ cần một lần, cho Gỡ lỗi qua Wi-Fi dùng để cấp quyền. SnapKey Mapper vẫn hoạt động bằng dữ liệu di động và khi tắt Wi-Fi.</p></div></details>
 
-    <details><summary>Vì sao cần "Disable system optimisation"?</summary><div><p>Nếu không bật, ColorOS từ chối lệnh <code>pm grant</code> ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS"). Bật lên, cấp quyền, rồi tắt lại nếu muốn.</p></div></details>
+    <details><summary>Vì sao cần "Disable system optimisation"?</summary><div><p>Nếu không bật, ColorOS từ chối lệnh <code>pm grant</code> ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS"). Bật lên, cấp quyền, rồi tắt lại nếu muốn. Không thấy trong cài đặt? <a href="/vi/disable-permission-monitoring/">Cách tìm trên ColorOS 17 và OxygenOS</a>.</p></div></details>
 
     <details><summary>Có an toàn không? Ứng dụng thấy được gì?</summary><div><p><code>READ_LOGS</code> cho phép một ứng dụng đọc nhật ký hệ thống, nơi có thể chứa thông tin từ các ứng dụng khác. Vậy nên đừng chỉ tin lời chúng tôi, hãy kiểm tra. Ứng dụng không thu thập gì và không có trình theo dõi hay tài khoản. Bản lite không có quyền internet: Android chặn mọi việc dùng mạng, và bạn có thể kiểm tra bằng AppVerifier. Bản đầy đủ khai báo quyền này chỉ để nói chuyện với chính điện thoại của bạn khi thiết lập; mã mạng duy nhất nằm trong một tệp ngắn, và sau đó bạn có thể chặn mạng cho ứng dụng. Mã nguồn công khai, mỗi bản phát hành ghi SHA-256 và dấu vân tay chữ ký, và bạn có thể tự build. Xem <a href="#safety">Cài đặt an toàn</a>.</p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/vi/what-is-snap-key/">Snap Key là gì?</a></li>
     <li><a href="/vi/shortcuts/">Ý tưởng phím tắt</a></li>
     <li><a href="/vi/setup/">Cài đặt bằng video</a></li>
+    <li><a href="/vi/disable-permission-monitoring/">Không thấy Disable permission monitoring?</a></li>
     <li><a href="/vi/changelog/">Cập nhật</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">Tất cả phiên bản</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">Ủng hộ dự án</a></li>

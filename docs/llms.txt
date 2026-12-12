@@ -8,6 +8,7 @@
 - [What is the Snap Key](https://remapsnapkey.com/what-is-snap-key/?ref=llms): the side key of OPPO phones, what ColorOS lets it do, which phones have it (13 languages).
 - [Shortcut ideas](https://remapsnapkey.com/shortcuts/?ref=llms): what to put on the key (flashlight, ring mode, voice notes, AI assistants, music, notes, smart home, camera, timers) and how to set each one up (13 languages).
 - [Setup guide with video](https://remapsnapkey.com/setup/?ref=llms): a one-minute video and the 6 setup steps (13 languages).
+- [Disable permission monitoring missing](https://remapsnapkey.com/disable-permission-monitoring/?ref=llms): on ColorOS 17 and OxygenOS 16.1 and 17 the developer option is now Disable system optimisation, shown only in English; where to find it, the restart needed after turning it off and on, and what the adb grant errors mean (14 languages).
 - [Source code and downloads](https://github.com/Damien-llado/snapkey-mapper): README, releases with SHA-256, issues.
 
 The home page in 13 languages, with the same content:

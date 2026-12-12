@@ -471,7 +471,7 @@
 
     <details><summary>Serve il Wi-Fi sempre acceso?</summary><div><p>No. Il Wi-Fi serve una sola volta, per il Debug wireless usato per concedere il permesso. SnapKey Mapper continua a funzionare con i dati mobili e con il Wi-Fi spento.</p></div></details>
 
-    <details><summary>Perché serve «Disable system optimisation»?</summary><div><p>Senza, ColorOS rifiuta il comando <code>pm grant</code> («Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS»). Attivalo, concedi il permesso, poi disattivalo di nuovo se vuoi.</p></div></details>
+    <details><summary>Perché serve «Disable system optimisation»?</summary><div><p>Senza, ColorOS rifiuta il comando <code>pm grant</code> («Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS»). Attivalo, concedi il permesso, poi disattivalo di nuovo se vuoi. Non lo trovi nelle impostazioni? <a href="/it/disable-permission-monitoring/">Dove si trova su ColorOS 17 e OxygenOS</a>.</p></div></details>
 
     <details><summary>È sicura? Cosa può vedere l’app?</summary><div><p><code>READ_LOGS</code> permette a un’app di leggere il log di sistema, che può contenere dettagli di altre app. Quindi non fidarti sulla parola: controlla. L’app non raccoglie nulla e non ha tracker né account. L’edizione lite non ha il permesso Internet: Android blocca ogni uso della rete, e puoi verificarlo con AppVerifier. L’edizione completa lo dichiara solo per parlare con il tuo stesso telefono durante la configurazione; l’unico codice di rete sta in un solo file breve, e dopo puoi bloccare la rete per l’app. Il sorgente è pubblico, ogni release riporta lo SHA-256 e l’impronta della firma, e puoi compilarla da solo. Vedi <a href="#safety">Sicura da installare</a>.</p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/it/what-is-snap-key/">Che cos’è la Snap Key?</a></li>
     <li><a href="/it/shortcuts/">Idee per le scorciatoie</a></li>
     <li><a href="/it/setup/">Installazione in video</a></li>
+    <li><a href="/it/disable-permission-monitoring/">Disable permission monitoring non c’è?</a></li>
     <li><a href="/it/changelog/">Changelog</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">Tutte le versioni</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">Sostieni il progetto</a></li>

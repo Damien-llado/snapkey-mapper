@@ -471,7 +471,7 @@
 
     <details><summary>ต้องเปิด Wi-Fi ตลอดเวลาไหม?</summary><div><p>ไม่ต้อง ใช้ Wi-Fi แค่ครั้งเดียว สำหรับการแก้ไขข้อบกพร่องผ่าน Wi-Fi ที่ใช้ให้สิทธิ์ SnapKey Mapper ยังทำงานได้ผ่านเน็ตมือถือและตอนปิด Wi-Fi</p></div></details>
 
-    <details><summary>ทำไมต้องใช้ "Disable system optimisation"?</summary><div><p>ถ้าไม่เปิด ColorOS จะปฏิเสธคำสั่ง <code>pm grant</code> ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS") เปิดไว้ ให้สิทธิ์ แล้วปิดกลับได้ถ้าต้องการ</p></div></details>
+    <details><summary>ทำไมต้องใช้ "Disable system optimisation"?</summary><div><p>ถ้าไม่เปิด ColorOS จะปฏิเสธคำสั่ง <code>pm grant</code> ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS") เปิดไว้ ให้สิทธิ์ แล้วปิดกลับได้ถ้าต้องการ หาในการตั้งค่าไม่เจอ? <a href="/th/disable-permission-monitoring/">ดูวิธีหาบน ColorOS 17 และ OxygenOS</a></p></div></details>
 
     <details><summary>ปลอดภัยไหม? แอปเห็นอะไรได้บ้าง?</summary><div><p><code>READ_LOGS</code> ทำให้แอปอ่านบันทึกของระบบได้ ซึ่งอาจมีรายละเอียดจากแอปอื่น ดังนั้นอย่าเชื่อแค่คำพูดของเรา ตรวจสอบเอง แอปไม่เก็บข้อมูลใดๆ ไม่มีตัวติดตามหรือบัญชี รุ่น lite ไม่มีสิทธิ์อินเทอร์เน็ต: Android บล็อกการใช้เครือข่ายทั้งหมด และคุณตรวจได้ด้วย AppVerifier รุ่นเต็มประกาศสิทธิ์นี้เพื่อคุยกับมือถือของคุณเองระหว่างตั้งค่าเท่านั้น โค้ดเครือข่ายมีอยู่ในไฟล์สั้นๆ ไฟล์เดียว และหลังจากนั้นคุณบล็อกเครือข่ายของแอปได้ ซอร์สโค้ดเปิดเผย ทุกรีลีสระบุ SHA-256 และลายนิ้วมือของการลงนาม และคุณ build เองได้ ดู <a href="#safety">ติดตั้งได้อย่างปลอดภัย</a></p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/th/what-is-snap-key/">Snap Key คืออะไร</a></li>
     <li><a href="/th/shortcuts/">ไอเดียทางลัด</a></li>
     <li><a href="/th/setup/">ติดตั้งด้วยวิดีโอ</a></li>
+    <li><a href="/th/disable-permission-monitoring/">ไม่เจอ Disable permission monitoring?</a></li>
     <li><a href="/th/changelog/">อัปเดต</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">ทุกเวอร์ชัน</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">สนับสนุนโปรเจกต์</a></li>
