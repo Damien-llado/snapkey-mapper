@@ -471,7 +471,7 @@
 
     <details><summary>ずっと Wi-Fi が必要ですか？</summary><div><p>いいえ。Wi-Fi が必要なのは、権限を付与するためのワイヤレス デバッグで一度だけです。SnapKey Mapper はモバイルデータでも、Wi-Fi オフでも動き続けます。</p></div></details>
 
-    <details><summary>なぜ「Disable system optimisation」が必要なのですか？</summary><div><p>これがないと、ColorOS は <code>pm grant</code> コマンドを拒否します（「Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS」）。オンにして権限を付与し、気になるならまたオフに戻してください。</p></div></details>
+    <details><summary>なぜ「Disable system optimisation」が必要なのですか？</summary><div><p>これがないと、ColorOS は <code>pm grant</code> コマンドを拒否します（「Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS」）。オンにして権限を付与し、気になるならまたオフに戻してください。設定に見当たらない場合は、<a href="/ja/disable-permission-monitoring/">ColorOS 17 と OxygenOS での場所</a>をご覧ください。</p></div></details>
 
     <details><summary>安全ですか？アプリには何が見えますか？</summary><div><p><code>READ_LOGS</code> を持つアプリはシステムログを読めます。ログにはほかのアプリの情報が含まれることがあります。だからこそ、私たちの言葉をうのみにせず、確かめてください。アプリは何も収集せず、トラッカーもアカウントもありません。lite 版にはインターネットの権限がなく、Android がネットワークの使用をすべてブロックします。これは AppVerifier で確認できます。通常版がこの権限を宣言しているのは、初期設定中にあなたのスマートフォン自身とやり取りするためだけです。ネットワークを扱うコードは短いファイル 1 つにまとまっていて、設定後にアプリのネットワークを遮断することもできます。ソースは公開され、各リリースに SHA-256 と署名のフィンガープリントが載っており、自分でビルドすることもできます。<a href="#safety">安心してインストール</a>を参照してください。</p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/ja/what-is-snap-key/">Snap Keyとは？</a></li>
     <li><a href="/ja/shortcuts/">ショートカットのアイデア</a></li>
     <li><a href="/ja/setup/">動画でセットアップ</a></li>
+    <li><a href="/ja/disable-permission-monitoring/">Disable permission monitoring がない？</a></li>
     <li><a href="/ja/changelog/">更新履歴</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">すべてのバージョン</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">プロジェクトを支援</a></li>

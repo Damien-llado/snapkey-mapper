@@ -471,7 +471,7 @@
 
     <details><summary>Нужен ли Wi-Fi всё время?</summary><div><p>Нет. Wi-Fi нужен только один раз, для отладки по Wi-Fi, через которую выдаётся разрешение. SnapKey Mapper продолжает работать по мобильной сети и с выключенным Wi-Fi.</p></div></details>
 
-    <details><summary>Зачем включать «Disable system optimisation»?</summary><div><p>Без этого ColorOS отклоняет команду <code>pm grant</code> («Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS»). Включите параметр, выдайте разрешение, а потом, если хотите, снова выключите.</p></div></details>
+    <details><summary>Зачем включать «Disable system optimisation»?</summary><div><p>Без этого ColorOS отклоняет команду <code>pm grant</code> («Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS»). Включите параметр, выдайте разрешение, а потом, если хотите, снова выключите. Нет в настройках? <a href="/ru/disable-permission-monitoring/">Где его найти в ColorOS 17 и OxygenOS</a>.</p></div></details>
 
     <details><summary>Это безопасно? Что видит приложение?</summary><div><p><code>READ_LOGS</code> позволяет приложению читать системный журнал, в котором могут быть данные других приложений. Поэтому не верьте нам на слово, проверьте. Приложение ничего не собирает, в нём нет трекеров и аккаунта. У версии lite нет разрешения на доступ к интернету: Android блокирует ей любую работу с сетью, и это можно проверить с помощью AppVerifier. Полная версия объявляет это разрешение только для связи с вашим же телефоном во время настройки; весь сетевой код находится в одном коротком файле, а после настройки можно запретить приложению доступ к сети. Исходный код открыт, в каждом релизе указаны SHA-256 и отпечаток подписи, и приложение можно собрать самому. См. <a href="#safety">Безопасная установка</a>.</p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/ru/what-is-snap-key/">Что такое Snap Key?</a></li>
     <li><a href="/ru/shortcuts/">Идеи ярлыков</a></li>
     <li><a href="/ru/setup/">Видеоинструкция по настройке</a></li>
+    <li><a href="/ru/disable-permission-monitoring/">Нет Disable permission monitoring?</a></li>
     <li><a href="/ru/changelog/">История изменений</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">Все версии</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">Поддержать проект</a></li>

@@ -225,7 +225,7 @@ Report a vulnerability: see [SECURITY.md](SECURITY.md). Licences of the librarie
 
 **Can I use it on a phone that is not in the list?** Maybe: [find your key](#another-phone-find-your-key) to check whether it reaches the log.
 
-**The setup ends with "Refused by ColorOS".** The pairing worked, but the system blocked the permission. Switch on **Disable system optimisation** (step 2 of the [setup](#2-grant-the-log-permission-once)) and pair again. Still refused with the switch on? Restart the phone, leave the switch on, and pair again.
+**The setup ends with "Refused by ColorOS".** The pairing worked, but the system blocked the permission. Switch on **Disable system optimisation** (step 2 of the [setup](#2-grant-the-log-permission-once)) and pair again. Still refused with the switch on? Restart the phone, leave the switch on, and pair again. Switch not in your settings, or named differently? See [Disable permission monitoring missing on ColorOS 17 and OxygenOS](https://remapsnapkey.com/disable-permission-monitoring/).
 
 **The setup ends with "ADB pairing is required".** The phone accepted the code but refused the connection right after. Turn Wireless debugging off and on, remove the old "SnapKey Mapper" entries under Paired devices, and pair again; restarting the phone can help too. Or grant the permission [from a computer](#2-grant-the-log-permission-once).
 

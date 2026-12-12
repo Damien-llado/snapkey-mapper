@@ -471,7 +471,7 @@
 
     <details><summary>Braucht sie dauerhaft WLAN?</summary><div><p>Nein. WLAN brauchst du nur einmal, für das Debugging über WLAN, mit dem die Berechtigung erteilt wird. SnapKey Mapper funktioniert danach auch mit mobilen Daten und ausgeschaltetem WLAN.</p></div></details>
 
-    <details><summary>Wozu braucht es „Disable system optimisation“?</summary><div><p>Ohne diese Option lehnt ColorOS den Befehl <code>pm grant</code> ab („Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS“). Schalte sie ein, erteile die Berechtigung und schalte sie danach wieder aus, wenn du willst.</p></div></details>
+    <details><summary>Wozu braucht es „Disable system optimisation“?</summary><div><p>Ohne diese Option lehnt ColorOS den Befehl <code>pm grant</code> ab („Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS“). Schalte sie ein, erteile die Berechtigung und schalte sie danach wieder aus, wenn du willst. Nicht in deinen Einstellungen? <a href="/de/disable-permission-monitoring/">So findest du sie unter ColorOS 17 und OxygenOS</a>.</p></div></details>
 
     <details><summary>Ist das sicher? Was kann die App sehen?</summary><div><p>Mit <code>READ_LOGS</code> kann eine App das Systemprotokoll lesen, und das kann Details aus anderen Apps enthalten. Verlass dich also nicht auf unser Wort, prüf es nach. Die App sammelt nichts, hat keinen Tracker und kein Konto. Die Lite-Version hat keine Internetberechtigung: Android blockiert jede Netzwerknutzung, und das kannst du mit AppVerifier prüfen. Die Vollversion fordert sie nur an, um bei der Einrichtung mit deinem eigenen Handy zu sprechen; der gesamte Netzwerkcode steckt in einer kurzen Datei, und du kannst der App den Netzwerkzugriff danach sperren. Der Quellcode ist öffentlich, jedes Release nennt die SHA-256-Prüfsumme und den Signatur-Fingerabdruck, und du kannst die App selbst bauen. Siehe <a href="#safety">Sicher installieren</a>.</p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/de/what-is-snap-key/">Was ist die Snap Key?</a></li>
     <li><a href="/de/shortcuts/">Ideen für Kurzbefehle</a></li>
     <li><a href="/de/setup/">Einrichtung per Video</a></li>
+    <li><a href="/de/disable-permission-monitoring/">Disable permission monitoring fehlt?</a></li>
     <li><a href="/de/changelog/">Changelog</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">Alle Versionen</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">Projekt unterstützen</a></li>

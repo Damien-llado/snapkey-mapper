@@ -471,7 +471,7 @@
 
     <details><summary>需要一直开着 Wi-Fi 吗？</summary><div><p>不需要。只在用无线调试授予权限时需要一次 Wi-Fi。之后用移动数据、关掉 Wi-Fi，SnapKey Mapper 都照常工作。</p></div></details>
 
-    <details><summary>为什么需要开启“Disable system optimisation”？</summary><div><p>不开的话，ColorOS 会拒绝 <code>pm grant</code> 命令（"Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS"）。开启它，授予权限，之后想关掉也可以。</p></div></details>
+    <details><summary>为什么需要开启“Disable system optimisation”？</summary><div><p>不开的话，ColorOS 会拒绝 <code>pm grant</code> 命令（"Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS"）。开启它，授予权限，之后想关掉也可以。设置里找不到？<a href="/zh/disable-permission-monitoring/">看看它在 ColorOS 17 和 OxygenOS 上的位置</a>。</p></div></details>
 
     <details><summary>安全吗？应用能看到什么？</summary><div><p><code>READ_LOGS</code> 让应用可以读取系统日志，其中可能包含其他应用的信息。所以别光听我们说，自己去核查。应用不收集任何数据，没有追踪，也没有账号。精简版没有联网权限：Android 会阻止它的一切网络访问，你可以用 AppVerifier 确认。完整版声明联网权限，只为在设置时和你自己的手机通信；全部联网代码都在一个很短的文件里，之后你也可以禁止该应用联网。源代码公开，每个版本都列出 SHA-256 和签名指纹，你也可以自己编译。详见<a href="#safety">放心安装</a>。</p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/zh/what-is-snap-key/">Snap Key 是什么？</a></li>
     <li><a href="/zh/shortcuts/">快捷方式创意</a></li>
     <li><a href="/zh/setup/">视频安装指南</a></li>
+    <li><a href="/zh/disable-permission-monitoring/">找不到 Disable permission monitoring？</a></li>
     <li><a href="/zh/changelog/">更新日志</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">所有版本</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">支持这个项目</a></li>

@@ -471,7 +471,7 @@
 
     <details><summary>Apakah Wi-Fi harus selalu menyala?</summary><div><p>Tidak. Wi-Fi hanya diperlukan sekali, untuk Proses debug nirkabel yang dipakai memberi izin. SnapKey Mapper tetap berfungsi dengan data seluler dan dengan Wi-Fi mati.</p></div></details>
 
-    <details><summary>Mengapa "Disable system optimisation" diperlukan?</summary><div><p>Tanpanya, ColorOS menolak perintah <code>pm grant</code> ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS"). Aktifkan, berikan izinnya, lalu matikan lagi jika mau.</p></div></details>
+    <details><summary>Mengapa "Disable system optimisation" diperlukan?</summary><div><p>Tanpanya, ColorOS menolak perintah <code>pm grant</code> ("Neither user 2000 nor current process has GRANT_RUNTIME_PERMISSIONS"). Aktifkan, berikan izinnya, lalu matikan lagi jika mau. Tidak ada di pengaturan Anda? <a href="/id/disable-permission-monitoring/">Cara menemukannya di ColorOS 17 dan OxygenOS</a>.</p></div></details>
 
     <details><summary>Apakah aman? Apa yang bisa dilihat aplikasi?</summary><div><p><code>READ_LOGS</code> memungkinkan aplikasi membaca log sistem, yang bisa berisi detail dari aplikasi lain. Jadi jangan hanya percaya kata kami, periksa sendiri. Aplikasi tidak mengumpulkan apa pun dan tidak punya pelacak atau akun. Edisi lite tidak punya izin internet: Android memblokir semua penggunaan jaringan, dan Anda bisa memeriksanya dengan AppVerifier. Edisi lengkap mendeklarasikannya hanya untuk berkomunikasi dengan ponsel Anda sendiri saat penyiapan; satu-satunya kode jaringan ada di satu file pendek, dan setelahnya Anda bisa memblokir jaringan untuk aplikasi ini. Kode sumbernya publik, setiap rilis mencantumkan SHA-256 dan sidik jari tanda tangan, dan Anda bisa membuild-nya sendiri. Lihat <a href="#safety">Aman dipasang</a>.</p></div></details>
 
@@ -550,6 +550,7 @@
     <li><a href="/id/what-is-snap-key/">Apa itu Snap Key?</a></li>
     <li><a href="/id/shortcuts/">Ide pintasan</a></li>
     <li><a href="/id/setup/">Pemasangan lewat video</a></li>
+    <li><a href="/id/disable-permission-monitoring/">Disable permission monitoring tidak ada?</a></li>
     <li><a href="/id/changelog/">Changelog</a></li>
     <li><a href="https://github.com/Damien-llado/snapkey-mapper/releases">Semua versi</a></li>
     <li><a href="https://github.com/sponsors/Damien-llado">Dukung proyek ini</a></li>
