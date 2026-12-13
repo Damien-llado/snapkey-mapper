@@ -211,6 +211,8 @@
     <string name="fail_dnd">Stil heeft toegang tot Niet storen nodig: tik om die te geven</string>
     <string name="share_title">Een snelkoppeling delen</string>
     <string name="share_help">Kopieer wat dit gebaar doet als korte tekst voor een bericht of reactie, of plak een ontvangen snelkoppeling.</string>
+    <string name="buzz_title">Trillen bij herkenning</string>
+    <string name="buzz_help">Een korte tril zodra deze druk is opgevangen, vóór de acties.</string>
     <string name="share_copy">Deze snelkoppeling kopiëren</string>
     <string name="share_copied">Snelkoppeling gekopieerd: plak hem in een bericht of reactie</string>
     <string name="share_paste">Een snelkoppeling plakken</string>

@@ -211,6 +211,8 @@
     <string name="fail_dnd">Il silenzioso richiede l\'accesso a «Non disturbare»: tocca per concederlo</string>
     <string name="share_title">Condividi una scorciatoia</string>
     <string name="share_help">Copia ciò che fa questa pressione come breve testo per un messaggio o un commento, oppure incolla una scorciatoia ricevuta.</string>
+    <string name="buzz_title">Vibra quando rilevata</string>
+    <string name="buzz_help">Una breve vibrazione quando questa pressione viene rilevata, prima delle sue azioni.</string>
     <string name="share_copy">Copia questa scorciatoia</string>
     <string name="share_copied">Scorciatoia copiata: incollala in un messaggio o in un commento</string>
     <string name="share_paste">Incolla una scorciatoia</string>

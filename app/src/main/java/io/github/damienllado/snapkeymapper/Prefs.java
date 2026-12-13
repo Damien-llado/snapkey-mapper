@@ -160,6 +160,9 @@ final class Prefs {
     /** The user confirmed that the native Snap Key action is set to nothing (cannot be checked from an app). */
     static boolean nativeKeyOff(Context c) { return p(c).getBoolean("native_off", false); }
     static void nativeKeyOff(Context c, boolean off) { p(c).edit().putBoolean("native_off", off).apply(); }
+    /** A short buzz when this gesture is caught, before its actions run; each gesture has its own (off by default: nothing changes for those who did not ask). */
+    static boolean buzz(Context c, String g) { return p(c).getBoolean("buzz_" + g, false); }
+    static void buzz(Context c, String g, boolean on) { p(c).edit().putBoolean("buzz_" + g, on).apply(); }
 
     /** Outcome of the last automatic setup, shown on the setup screen. */
     /** A setup check the user said is done although the phone says otherwise (kept: a wrong check must never block). */

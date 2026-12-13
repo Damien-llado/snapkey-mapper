@@ -211,6 +211,8 @@
     <string name="fail_dnd">El silencio necesita el acceso a «No molestar»: toca para concederlo</string>
     <string name="share_title">Compartir un atajo</string>
     <string name="share_help">Copia lo que hace esta pulsación como un texto corto para un mensaje o un comentario, o pega un atajo que hayas recibido.</string>
+    <string name="buzz_title">Vibrar al detectarla</string>
+    <string name="buzz_help">Una vibración corta cuando se detecta esta pulsación, antes de sus acciones.</string>
     <string name="share_copy">Copiar este atajo</string>
     <string name="share_copied">Atajo copiado: pégalo en un mensaje o en un comentario</string>
     <string name="share_paste">Pegar un atajo</string>

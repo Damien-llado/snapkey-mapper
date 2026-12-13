@@ -211,6 +211,8 @@
     <string name="fail_dnd">静音需要“勿扰”权限：点按以授权</string>
     <string name="share_title">分享快捷方式</string>
     <string name="share_help">把这次按键的操作复制成一小段文字，用于消息或评论；也可以粘贴收到的快捷方式。</string>
+    <string name="buzz_title">识别时振动</string>
+    <string name="buzz_help">识别到这种按法时、在动作执行前短振一次。</string>
     <string name="share_copy">复制此快捷方式</string>
     <string name="share_copied">已复制快捷方式：粘贴到消息或评论里</string>
     <string name="share_paste">粘贴快捷方式</string>
