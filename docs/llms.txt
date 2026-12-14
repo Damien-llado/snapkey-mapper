@@ -52,6 +52,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Messages](https://remapsnapkey.com/shortcuts/messages/?ref=llms): How to write a text message with the OPPO Snap Key?
 - [Calendar](https://remapsnapkey.com/shortcuts/calendar/?ref=llms): How to create a calendar event with the OPPO Snap Key?
 - [Email](https://remapsnapkey.com/shortcuts/email/?ref=llms): How to write an email with the OPPO Snap Key?
+- [Obsidian](https://remapsnapkey.com/shortcuts/obsidian/?ref=llms): How to open your Obsidian daily note with the OPPO Snap Key?
 
 Compatibility:
 
