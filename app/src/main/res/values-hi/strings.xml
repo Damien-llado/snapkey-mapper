@@ -211,6 +211,8 @@
     <string name="fail_dnd">साइलेंट के लिए \"परेशान न करें\" की अनुमति चाहिए: अनुमति देने के लिए टैप करें</string>
     <string name="share_title">शॉर्टकट साझा करें</string>
     <string name="share_help">इस प्रेस की कार्रवाई को छोटे टेक्स्ट के रूप में कॉपी करें और संदेश या टिप्पणी में चिपकाएँ, या मिला हुआ शॉर्टकट चिपकाएँ।</string>
+    <string name="buzz_title">पकड़े जाने पर वाइब्रेट करें</string>
+    <string name="buzz_help">यह प्रेस पकड़े जाने पर, इसकी कार्रवाइयों से पहले एक छोटा वाइब्रेशन।</string>
     <string name="share_copy">यह शॉर्टकट कॉपी करें</string>
     <string name="share_copied">शॉर्टकट कॉपी हो गया: इसे संदेश या टिप्पणी में चिपकाएँ</string>
     <string name="share_paste">शॉर्टकट चिपकाएँ</string>

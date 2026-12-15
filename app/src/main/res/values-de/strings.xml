@@ -211,6 +211,8 @@
     <string name="fail_dnd">Lautlos braucht den Zugriff auf „Bitte nicht stören“: tippe, um ihn zu erlauben</string>
     <string name="share_title">Verknüpfung teilen</string>
     <string name="share_help">Kopiere, was dieser Tastendruck tut, als kurzen Text für eine Nachricht oder einen Kommentar, oder füge eine erhaltene Verknüpfung ein.</string>
+    <string name="buzz_title">Vibrieren, wenn erkannt</string>
+    <string name="buzz_help">Ein kurzes Vibrieren, sobald dieser Druck erkannt wird, bevor seine Aktionen starten.</string>
     <string name="share_copy">Diese Verknüpfung kopieren</string>
     <string name="share_copied">Verknüpfung kopiert: füge sie in eine Nachricht oder einen Kommentar ein</string>
     <string name="share_paste">Verknüpfung einfügen</string>

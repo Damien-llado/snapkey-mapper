@@ -31,6 +31,7 @@ public class MainActivity extends Activity {
 
     private TextView heroState;
     private LinearLayout stepsBox;
+    private android.widget.Switch buzzBox;
     private View addStep, addStepHelp;
     private View setupCard, heroCard, targetCard, gestureCard, shareCard, historyLink, finderLink;
     private TextView nativeWarning;
@@ -240,6 +241,25 @@ public class MainActivity extends Activity {
             Prefs.clearTarget(this);
             refresh();
         }), 8);
+        // a short buzz when this press is caught: on or off for each press, shown for the one selected above
+        LinearLayout buzzRow = new LinearLayout(this);
+        buzzRow.setGravity(Gravity.CENTER_VERTICAL);
+        LinearLayout buzzText = new LinearLayout(this);
+        buzzText.setOrientation(LinearLayout.VERTICAL);
+        buzzText.addView(Ui.text(this, getString(R.string.buzz_title), 15, Ui.ink));
+        Ui.add(buzzText, Ui.body(this, getString(R.string.buzz_help)), 2);
+        buzzRow.addView(buzzText, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
+        buzzBox = new android.widget.Switch(this);
+        android.content.res.ColorStateList on = new android.content.res.ColorStateList(
+                new int[][]{{android.R.attr.state_checked}, {}}, new int[]{Ui.accent, 0xFFBDBDBD});
+        buzzBox.setThumbTintList(on);
+        buzzBox.setTrackTintList(on);
+        buzzBox.setContentDescription(getString(R.string.buzz_title));
+        LinearLayout.LayoutParams sp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        sp.leftMargin = Ui.dp(this, 12);
+        buzzRow.addView(buzzBox, sp);
+        buzzText.setOnClickListener(v -> buzzBox.toggle());
+        Ui.add(card, buzzRow, 18);
         targetCard = Ui.add(top, card, 14);
     }
 
@@ -347,6 +367,10 @@ public class MainActivity extends Activity {
         setupCard.setVisibility(ready ? View.GONE : View.VISIBLE);
         for (View v : new View[]{heroCard, targetCard, gestureCard, shareCard, historyLink, finderLink, restartHelp, restartButton}) v.setVisibility(ready ? View.VISIBLE : View.GONE);
         nativeWarning.setVisibility(Prefs.gesture(this).equals("long") && Prefs.nativeLongPress(this) ? View.VISIBLE : View.GONE);
+        String g = Prefs.gesture(this);
+        buzzBox.setOnCheckedChangeListener(null); // showing another press is not a change
+        buzzBox.setChecked(Prefs.buzz(this, g));
+        buzzBox.setOnCheckedChangeListener((b, checked) -> Prefs.buzz(this, g, checked));
         steps();
     }
 

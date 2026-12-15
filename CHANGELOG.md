@@ -2,6 +2,12 @@
 
 All notable changes to SnapKey Mapper are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- **Vibrate when caught**: a switch on each press (single, double, triple, long) for a short buzz when the key is caught, before its actions run. Off by default.
+
 ## [1.0.16] - 2026-12-04
 
 ### Added

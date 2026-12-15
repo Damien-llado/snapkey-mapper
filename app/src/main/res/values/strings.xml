@@ -212,6 +212,8 @@
     <string name="fail_dnd">Silent needs Do Not Disturb access: tap to give it</string>
     <string name="share_title">Share a shortcut</string>
     <string name="share_help">Copy what this press does as a short text for a message or a comment, or paste one you received.</string>
+    <string name="buzz_title">Vibrate when caught</string>
+    <string name="buzz_help">A short buzz when this press is caught, before its actions run.</string>
     <string name="share_copy">Copy this shortcut</string>
     <string name="share_copied">Shortcut copied: paste it in a message or a comment</string>
     <string name="share_paste">Paste a shortcut</string>

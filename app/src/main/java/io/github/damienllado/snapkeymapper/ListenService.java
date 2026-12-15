@@ -44,6 +44,7 @@ public class ListenService extends Service {
     private void fire(String gesture) {
         if (!Prefs.hasTarget(this, gesture)) return;
         presses++;
+        if (Prefs.buzz(this, gesture)) buzz();
         String failed;
         try {
             failed = History.run(this, gesture, true);
@@ -51,6 +52,21 @@ public class ListenService extends Service {
             failed = getString(R.string.fail_other, e.getClass().getSimpleName()); // the listener must survive anything a step does
         }
         diagnostic(failed != null ? failed : getString(R.string.diag_requested));
+    }
+
+    /** How long the buzz lasts: felt in a hand or a pocket, too short to be taken for a call. */
+    static final long BUZZ_MS = 60;
+
+    /** The press was caught: one short buzz, whatever the ring mode. A phone without a vibrator just stays still. */
+    private void buzz() {
+        try {
+            android.os.Vibrator v = android.os.Build.VERSION.SDK_INT >= 31
+                    ? getSystemService(android.os.VibratorManager.class).getDefaultVibrator()
+                    : getSystemService(android.os.Vibrator.class);
+            if (v != null && v.hasVibrator()) v.vibrate(android.os.VibrationEffect.createOneShot(BUZZ_MS, android.os.VibrationEffect.DEFAULT_AMPLITUDE));
+        } catch (RuntimeException ignored) {
+            // the buzz is only a confirmation: the press still runs
+        }
     }
 
     @Override
