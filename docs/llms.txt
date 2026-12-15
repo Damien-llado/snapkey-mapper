@@ -36,7 +36,7 @@ The four guides above in the other 12 languages (same address, with the language
 
 App guides, one page per app, with its library shortcuts, setup steps and FAQ (13 languages, same address with the language folder in front, for example https://remapsnapkey.com/fr/shortcuts/camera/):
 
-- [Camera](https://remapsnapkey.com/shortcuts/camera/?ref=llms): How to open the camera with the OPPO Snap Key?
+- [Camera](https://remapsnapkey.com/shortcuts/camera/?ref=llms): How to open the OPPO Snap Key camera in photo or video mode?
 - [Clock](https://remapsnapkey.com/shortcuts/clock/?ref=llms): How to start a timer with the OPPO Snap Key?
 - [Settings](https://remapsnapkey.com/shortcuts/settings/?ref=llms): How to open Wi-Fi or Bluetooth settings with the OPPO Snap Key?
 - [Phone](https://remapsnapkey.com/shortcuts/phone/?ref=llms): How to dial a number with the OPPO Snap Key?
