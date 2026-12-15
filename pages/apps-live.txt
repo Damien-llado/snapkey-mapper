@@ -15,3 +15,4 @@ messages 2026-12-09
 calendar 2026-12-12
 email 2026-12-13
 obsidian 2026-12-14
+home-assistant 2026-12-15
