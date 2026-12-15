@@ -19,57 +19,55 @@ import android.sun.security.x509.X509CertImpl;
 import android.sun.security.x509.X509CertInfo;
 
 import java.io.File;
-import java.io.FileInputStream;
-import java.nio.file.Files;
-import java.security.KeyFactory;
 import java.security.KeyPair;
 import java.security.KeyPairGenerator;
 import java.security.PrivateKey;
 import java.security.SecureRandom;
 import java.security.cert.Certificate;
-import java.security.cert.CertificateFactory;
-import java.security.spec.PKCS8EncodedKeySpec;
 import java.util.Date;
 
 import io.github.muntashirakon.adb.AbsAdbConnectionManager;
 
-/** ADB identity of the app (a key pair made on the phone, kept only until the setup ends). */
+/**
+ * ADB identity of the app: a key pair made on the phone, kept in memory only, one per process.
+ * One per process because libadb builds its TLS context once, with the first key it sees, and keeps it: a new key
+ * for a second try in the same process was paired, then refused at the connection ("ADB pairing is required").
+ */
 final class Adb extends AbsAdbConnectionManager {
-    private final PrivateKey key;
-    private final Certificate cert;
+    private static PrivateKey key;
+    private static Certificate cert;
 
     Adb(Context c) throws Exception {
         setApi(Build.VERSION.SDK_INT);
-        File k = new File(c.getFilesDir(), "adbkey.pk8"), crt = new File(c.getFilesDir(), "adbkey.crt");
-        if (!k.exists() || !crt.exists()) {
-            KeyPair pair = KeyPairGenerator.getInstance("RSA").generateKeyPair();
-            String algo = "SHA512withRSA";
-            Date from = new Date(), to = new Date(from.getTime() + 86400000L * 365);
-            X500Name name = new X500Name("CN=SnapKey Mapper");
-            CertificateExtensions ext = new CertificateExtensions();
-            ext.set("SubjectKeyIdentifier", new SubjectKeyIdentifierExtension(new KeyIdentifier(pair.getPublic()).getIdentifier()));
-            ext.set("PrivateKeyUsage", new PrivateKeyUsageExtension(from, to));
-            X509CertInfo info = new X509CertInfo();
-            info.set("version", new CertificateVersion(2));
-            info.set("serialNumber", new CertificateSerialNumber(new SecureRandom().nextInt() & Integer.MAX_VALUE));
-            info.set("algorithmID", new CertificateAlgorithmId(AlgorithmId.get(algo)));
-            info.set("subject", new CertificateSubjectName(name));
-            info.set("issuer", new CertificateIssuerName(name));
-            info.set("key", new CertificateX509Key(pair.getPublic()));
-            info.set("validity", new CertificateValidity(from, to));
-            info.set("extensions", ext);
-            X509CertImpl made = new X509CertImpl(info);
-            made.sign(pair.getPrivate(), algo);
-            Files.write(k.toPath(), pair.getPrivate().getEncoded());
-            Files.write(crt.toPath(), made.getEncoded());
-        }
-        key = KeyFactory.getInstance("RSA").generatePrivate(new PKCS8EncodedKeySpec(Files.readAllBytes(k.toPath())));
-        try (FileInputStream in = new FileInputStream(crt)) {
-            cert = CertificateFactory.getInstance("X.509").generateCertificate(in);
+        synchronized (Adb.class) {
+            if (key == null) make();
         }
     }
 
-    /** Forgets the identity: the phone keeps a stale entry in its paired devices that nobody can use any more. */
+    private static void make() throws Exception {
+        KeyPair pair = KeyPairGenerator.getInstance("RSA").generateKeyPair();
+        String algo = "SHA512withRSA";
+        Date from = new Date(), to = new Date(from.getTime() + 86400000L * 365);
+        X500Name name = new X500Name("CN=SnapKey Mapper");
+        CertificateExtensions ext = new CertificateExtensions();
+        ext.set("SubjectKeyIdentifier", new SubjectKeyIdentifierExtension(new KeyIdentifier(pair.getPublic()).getIdentifier()));
+        ext.set("PrivateKeyUsage", new PrivateKeyUsageExtension(from, to));
+        X509CertInfo info = new X509CertInfo();
+        info.set("version", new CertificateVersion(2));
+        info.set("serialNumber", new CertificateSerialNumber(new SecureRandom().nextInt() & Integer.MAX_VALUE));
+        info.set("algorithmID", new CertificateAlgorithmId(AlgorithmId.get(algo)));
+        info.set("subject", new CertificateSubjectName(name));
+        info.set("issuer", new CertificateIssuerName(name));
+        info.set("key", new CertificateX509Key(pair.getPublic()));
+        info.set("validity", new CertificateValidity(from, to));
+        info.set("extensions", ext);
+        X509CertImpl made = new X509CertImpl(info);
+        made.sign(pair.getPrivate(), algo);
+        key = pair.getPrivate();
+        cert = made;
+    }
+
+    /** Deletes the key files that versions up to 1.0.16 wrote (the key now lives in memory only, and dies with the process). */
     static void forget(Context c) {
         new File(c.getFilesDir(), "adbkey.pk8").delete();
         new File(c.getFilesDir(), "adbkey.crt").delete();

@@ -47,7 +47,7 @@ public class SetupService extends Service {
             new Thread(() -> pairAndGrant(code)).start();
             return START_NOT_STICKY;
         }
-        Adb.forget(this); // leftovers of an interrupted run: the key never outlives one setup
+        Adb.forget(this); // key files left by versions up to 1.0.16
         startForeground(2, build(getString(R.string.setup_waiting_title),
                 getString(R.string.setup_waiting_text), false),
                 ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
@@ -105,9 +105,6 @@ public class SetupService extends Service {
                     Thread.sleep(2000);
                 }
             }
-            // The key is only needed to open the connection: forget it now, because Android kills this app
-            // as soon as the permission is granted (the shell posts the final message itself).
-            Adb.forget(this);
             StringBuilder out = new StringBuilder();
             // Android kills this app as soon as the permission is granted, and adbd then closes the shell: anything written after
             // "pm grant" never runs. So the final message comes from a detached process (setsid) started BEFORE the grant, which
@@ -136,7 +133,8 @@ public class SetupService extends Service {
         } catch (Exception e) {
             android.util.Log.w("SnapKeySetup", "setup failed", e);
             result = e.getMessage() != null ? e.getMessage() : e.toString(); // never show a bare "null"
-            Adb.forget(this);
+            Throwable cause = e.getCause(); // the real reason (a TLS alert…) for the diagnostic
+            if (cause != null && cause.getMessage() != null && !result.contains(cause.getMessage())) result += " (" + cause.getMessage() + ")";
             Prefs.clearSkips(this);
         }
         Prefs.setupResult(this, result); // shown by the setup screen too
