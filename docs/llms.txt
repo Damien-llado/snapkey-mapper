@@ -54,6 +54,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Email](https://remapsnapkey.com/shortcuts/email/?ref=llms): How to write an email with the OPPO Snap Key?
 - [Obsidian](https://remapsnapkey.com/shortcuts/obsidian/?ref=llms): How to open your Obsidian daily note with the OPPO Snap Key?
 - [Home Assistant](https://remapsnapkey.com/shortcuts/home-assistant/?ref=llms): How to open a Home Assistant dashboard with the OPPO Snap Key?
+- [Signal](https://remapsnapkey.com/shortcuts/signal/?ref=llms): How to open a Signal chat with the OPPO Snap Key?
 
 Compatibility:
 
