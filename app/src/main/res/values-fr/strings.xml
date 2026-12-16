@@ -213,6 +213,8 @@
     <string name="share_help">Copiez ce que fait cet appui sous forme de texte court pour un message ou un commentaire, ou collez un raccourci reçu.</string>
     <string name="buzz_title">Vibrer quand c\'est pris</string>
     <string name="buzz_help">Une courte vibration quand cet appui est pris, avant ses actions.</string>
+    <string name="unlock_title">Déverrouiller avant d\'ouvrir</string>
+    <string name="unlock_help">Téléphone verrouillé, l\'écran s\'allume et demande le déverrouillage, puis l\'appli s\'ouvre. Désactivé : l\'appli s\'ouvre derrière l\'écran de verrouillage.</string>
     <string name="share_copy">Copier ce raccourci</string>
     <string name="share_copied">Raccourci copié : collez-le dans un message ou un commentaire</string>
     <string name="share_paste">Coller un raccourci</string>

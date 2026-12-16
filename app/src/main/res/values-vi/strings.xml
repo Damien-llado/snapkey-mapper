@@ -213,6 +213,8 @@
     <string name="share_help">Sao chép việc lần bấm này làm thành một đoạn văn bản ngắn để dán vào tin nhắn hoặc bình luận, hoặc dán một lối tắt bạn nhận được.</string>
     <string name="buzz_title">Rung khi nhận</string>
     <string name="buzz_help">Rung ngắn khi lần nhấn này được nhận, trước các hành động.</string>
+    <string name="unlock_title">Mở khóa trước khi mở</string>
+    <string name="unlock_help">Khi điện thoại khóa, màn hình bật và yêu cầu mở khóa, rồi mở ứng dụng. Tắt: ứng dụng mở phía sau màn hình khóa.</string>
     <string name="share_copy">Sao chép lối tắt này</string>
     <string name="share_copied">Đã sao chép lối tắt: hãy dán vào tin nhắn hoặc bình luận</string>
     <string name="share_paste">Dán lối tắt</string>

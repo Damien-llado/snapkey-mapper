@@ -213,6 +213,8 @@
     <string name="share_help">Kopieer wat dit gebaar doet als korte tekst voor een bericht of reactie, of plak een ontvangen snelkoppeling.</string>
     <string name="buzz_title">Trillen bij herkenning</string>
     <string name="buzz_help">Een korte tril zodra deze druk is opgevangen, vóór de acties.</string>
+    <string name="unlock_title">Ontgrendelen vóór openen</string>
+    <string name="unlock_help">Met de telefoon vergrendeld gaat het scherm aan en vraagt het om te ontgrendelen, daarna opent de app. Uit: de app opent achter het vergrendelscherm.</string>
     <string name="share_copy">Deze snelkoppeling kopiëren</string>
     <string name="share_copied">Snelkoppeling gekopieerd: plak hem in een bericht of reactie</string>
     <string name="share_paste">Een snelkoppeling plakken</string>

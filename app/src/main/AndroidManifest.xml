@@ -78,6 +78,9 @@
         <activity android:name=".ReportActivity" android:exported="false" />
         <activity android:name=".HistoryActivity" android:exported="false" />
         <activity android:name=".AppPickerActivity" android:exported="false" />
+        <!-- An app pressed with the phone locked: turns the screen on and asks to unlock before opening it (invisible) -->
+        <activity android:name=".UnlockActivity" android:exported="false" android:excludeFromRecents="true" android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
 
         <service
             android:name=".ListenService"

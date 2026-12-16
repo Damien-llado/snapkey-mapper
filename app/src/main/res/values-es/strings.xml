@@ -213,6 +213,8 @@
     <string name="share_help">Copia lo que hace esta pulsación como un texto corto para un mensaje o un comentario, o pega un atajo que hayas recibido.</string>
     <string name="buzz_title">Vibrar al detectarla</string>
     <string name="buzz_help">Una vibración corta cuando se detecta esta pulsación, antes de sus acciones.</string>
+    <string name="unlock_title">Desbloquear antes de abrir</string>
+    <string name="unlock_help">Con el teléfono bloqueado, enciende la pantalla y pide desbloquear, luego abre la app. Apagado: la app se abre detrás de la pantalla de bloqueo.</string>
     <string name="share_copy">Copiar este atajo</string>
     <string name="share_copied">Atajo copiado: pégalo en un mensaje o en un comentario</string>
     <string name="share_paste">Pegar un atajo</string>

@@ -36,7 +36,7 @@ final class History {
             }
             String why = null;
             try {
-                Prefs.run(c, s);
+                Prefs.run(c, s, Prefs.unlockFirst(c, gesture));
             } catch (RuntimeException e) {
                 why = reason(c, s, e);
                 if (first == null) {

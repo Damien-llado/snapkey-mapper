@@ -213,6 +213,8 @@
     <string name="share_help">Copie o que este toque faz como um texto curto para uma mensagem ou um comentário, ou cole um atalho que você recebeu.</string>
     <string name="buzz_title">Vibrar ao captar</string>
     <string name="buzz_help">Uma vibração curta quando este toque é captado, antes das ações.</string>
+    <string name="unlock_title">Desbloquear antes de abrir</string>
+    <string name="unlock_help">Com o celular bloqueado, a tela acende e pede o desbloqueio, depois abre o app. Desligado: o app abre atrás da tela de bloqueio.</string>
     <string name="share_copy">Copiar este atalho</string>
     <string name="share_copied">Atalho copiado: cole em uma mensagem ou em um comentário</string>
     <string name="share_paste">Colar um atalho</string>

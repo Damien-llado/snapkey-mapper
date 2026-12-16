@@ -213,6 +213,8 @@
     <string name="share_help">Copia ciò che fa questa pressione come breve testo per un messaggio o un commento, oppure incolla una scorciatoia ricevuta.</string>
     <string name="buzz_title">Vibra quando rilevata</string>
     <string name="buzz_help">Una breve vibrazione quando questa pressione viene rilevata, prima delle sue azioni.</string>
+    <string name="unlock_title">Sblocca prima di aprire</string>
+    <string name="unlock_help">Con il telefono bloccato, lo schermo si accende e chiede di sbloccare, poi apre l\'app. Disattivato: l\'app si apre dietro la schermata di blocco.</string>
     <string name="share_copy">Copia questa scorciatoia</string>
     <string name="share_copied">Scorciatoia copiata: incollala in un messaggio o in un commento</string>
     <string name="share_paste">Incolla una scorciatoia</string>

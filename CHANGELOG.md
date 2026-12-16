@@ -2,6 +2,12 @@
 
 All notable changes to SnapKey Mapper are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- An app opened with the phone locked no longer opens out of sight behind the lock screen: the screen turns on and asks to unlock (fingerprint, face or PIN), then the app opens. Nothing opens if the unlock is cancelled. A switch on each press, "Unlock before opening", on by default, brings back the old behaviour when off. Links (a timer, a call) work as before.
+
 ## [1.0.17] - 2026-12-16
 
 ### Added

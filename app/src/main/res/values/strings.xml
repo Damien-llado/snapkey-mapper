@@ -214,6 +214,8 @@
     <string name="share_help">Copy what this press does as a short text for a message or a comment, or paste one you received.</string>
     <string name="buzz_title">Vibrate when caught</string>
     <string name="buzz_help">A short buzz when this press is caught, before its actions run.</string>
+    <string name="unlock_title">Unlock before opening</string>
+    <string name="unlock_help">With the phone locked, turns the screen on and asks to unlock, then opens the app. Off: the app opens behind the lock screen.</string>
     <string name="share_copy">Copy this shortcut</string>
     <string name="share_copied">Shortcut copied: paste it in a message or a comment</string>
     <string name="share_paste">Paste a shortcut</string>

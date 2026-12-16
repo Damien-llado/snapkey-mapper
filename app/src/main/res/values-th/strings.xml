@@ -213,6 +213,8 @@
     <string name="share_help">คัดลอกสิ่งที่การกดนี้ทำเป็นข้อความสั้น ๆ เพื่อวางในข้อความหรือคอมเมนต์ หรือวางทางลัดที่ได้รับมา</string>
     <string name="buzz_title">สั่นเมื่อจับได้</string>
     <string name="buzz_help">สั่นสั้น ๆ เมื่อจับการกดแบบนี้ได้ ก่อนการทำงานจะเริ่ม</string>
+    <string name="unlock_title">ปลดล็อกก่อนเปิด</string>
+    <string name="unlock_help">เมื่อโทรศัพท์ล็อกอยู่ หน้าจอจะเปิดและขอให้ปลดล็อก แล้วจึงเปิดแอป ปิด: แอปจะเปิดอยู่หลังหน้าจอล็อก</string>
     <string name="share_copy">คัดลอกทางลัดนี้</string>
     <string name="share_copied">คัดลอกทางลัดแล้ว: วางในข้อความหรือคอมเมนต์ได้เลย</string>
     <string name="share_paste">วางทางลัด</string>
