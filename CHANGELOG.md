@@ -2,6 +2,17 @@
 
 All notable changes to SnapKey Mapper are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.17] - 2026-12-16
+
+### Added
+
+- **Vibrate when caught**: a switch on each press (single, double, triple, long) for a short buzz as soon as the key is caught, before its actions run. Useful with the phone in a pocket. Off by default. Thanks to @juan-pascale ([#5](https://github.com/Damien-llado/snapkey-mapper/issues/5)).
+
+### Fixed
+
+- Setup: the "Pairing, please wait" notification no longer stays on screen once the setup is done: it goes away by itself.
+- Setup: a new try right after a failed one keeps the same key, instead of a new one that the connection could refuse ("ADB pairing is required"). A failed setup also shows its reason in the diagnostic.
+
 ## [1.0.16] - 2026-12-04
 
 ### Added
@@ -184,6 +195,7 @@ All notable changes to SnapKey Mapper are listed here, newest first. The format 
 
 - First public release.
 
+[1.0.17]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.17
 [1.0.16]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.16
 [1.0.15]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.15
 [1.0.14]: https://github.com/Damien-llado/snapkey-mapper/releases/tag/v1.0.14
