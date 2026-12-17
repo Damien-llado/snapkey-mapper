@@ -32,6 +32,7 @@ public class MainActivity extends Activity {
     private TextView heroState;
     private LinearLayout stepsBox;
     private android.widget.Switch buzzBox;
+    private android.widget.Switch unlockBox;
     private View addStep, addStepHelp;
     private View setupCard, heroCard, targetCard, gestureCard, shareCard, historyLink, finderLink;
     private TextView nativeWarning;
@@ -242,25 +243,40 @@ public class MainActivity extends Activity {
             refresh();
         }), 8);
         // a short buzz when this press is caught: on or off for each press, shown for the one selected above
-        LinearLayout buzzRow = new LinearLayout(this);
-        buzzRow.setGravity(Gravity.CENTER_VERTICAL);
-        LinearLayout buzzText = new LinearLayout(this);
-        buzzText.setOrientation(LinearLayout.VERTICAL);
-        buzzText.addView(Ui.text(this, getString(R.string.buzz_title), 15, Ui.ink));
-        Ui.add(buzzText, Ui.body(this, getString(R.string.buzz_help)), 2);
-        buzzRow.addView(buzzText, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
-        buzzBox = new android.widget.Switch(this);
-        android.content.res.ColorStateList on = new android.content.res.ColorStateList(
+        buzzBox = switchRow(card, R.string.buzz_title, R.string.buzz_help);
+        // an app pressed with the phone locked: ask to unlock first; on or off for each press, shown for the one selected above
+        unlockBox = switchRow(card, R.string.unlock_title, R.string.unlock_help);
+        targetCard = Ui.add(top, card, 14);
+    }
+
+    /** A setting of the press shown: its name and a line of help on the left, a switch on the right (the text toggles it too). */
+    private android.widget.Switch switchRow(LinearLayout card, int title, int help) {
+        LinearLayout row = new LinearLayout(this);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        LinearLayout text = new LinearLayout(this);
+        text.setOrientation(LinearLayout.VERTICAL);
+        text.addView(Ui.text(this, getString(title), 15, Ui.ink));
+        Ui.add(text, Ui.body(this, getString(help)), 2);
+        row.addView(text, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
+        android.widget.Switch sw = new android.widget.Switch(this);
+        android.content.res.ColorStateList tint = new android.content.res.ColorStateList(
                 new int[][]{{android.R.attr.state_checked}, {}}, new int[]{Ui.accent, 0xFFBDBDBD});
-        buzzBox.setThumbTintList(on);
-        buzzBox.setTrackTintList(on);
-        buzzBox.setContentDescription(getString(R.string.buzz_title));
+        sw.setThumbTintList(tint);
+        sw.setTrackTintList(tint);
+        sw.setContentDescription(getString(title));
         LinearLayout.LayoutParams sp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         sp.leftMargin = Ui.dp(this, 12);
-        buzzRow.addView(buzzBox, sp);
-        buzzText.setOnClickListener(v -> buzzBox.toggle());
-        Ui.add(card, buzzRow, 18);
-        targetCard = Ui.add(top, card, 14);
+        row.addView(sw, sp);
+        text.setOnClickListener(v -> sw.toggle());
+        Ui.add(card, row, 18);
+        return sw;
+    }
+
+    /** Shows the value of the press selected; showing another press is not a change, so the listener is set after. */
+    private static void bind(android.widget.Switch sw, boolean value, java.util.function.Consumer<Boolean> save) {
+        sw.setOnCheckedChangeListener(null);
+        sw.setChecked(value);
+        sw.setOnCheckedChangeListener((b, checked) -> save.accept(checked));
     }
 
     /** Copy what the press does as a text, or paste one. */
@@ -368,9 +384,8 @@ public class MainActivity extends Activity {
         for (View v : new View[]{heroCard, targetCard, gestureCard, shareCard, historyLink, finderLink, restartHelp, restartButton}) v.setVisibility(ready ? View.VISIBLE : View.GONE);
         nativeWarning.setVisibility(Prefs.gesture(this).equals("long") && Prefs.nativeLongPress(this) ? View.VISIBLE : View.GONE);
         String g = Prefs.gesture(this);
-        buzzBox.setOnCheckedChangeListener(null); // showing another press is not a change
-        buzzBox.setChecked(Prefs.buzz(this, g));
-        buzzBox.setOnCheckedChangeListener((b, checked) -> Prefs.buzz(this, g, checked));
+        bind(buzzBox, Prefs.buzz(this, g), checked -> Prefs.buzz(this, g, checked));
+        bind(unlockBox, Prefs.unlockFirst(this, g), checked -> Prefs.unlockFirst(this, g, checked));
         steps();
     }
 

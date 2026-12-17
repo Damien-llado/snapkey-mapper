@@ -213,6 +213,8 @@
     <string name="share_help">Salin apa yang dilakukan penekanan ini sebagai teks pendek untuk pesan atau komentar, atau tempel pintasan yang kamu terima.</string>
     <string name="buzz_title">Getar saat tertangkap</string>
     <string name="buzz_help">Getaran singkat saat tekanan ini tertangkap, sebelum aksinya berjalan.</string>
+    <string name="unlock_title">Buka kunci sebelum membuka</string>
+    <string name="unlock_help">Saat ponsel terkunci, layar menyala dan meminta buka kunci, lalu aplikasi terbuka. Mati: aplikasi terbuka di balik layar kunci.</string>
     <string name="share_copy">Salin pintasan ini</string>
     <string name="share_copied">Pintasan disalin: tempel di pesan atau komentar</string>
     <string name="share_paste">Tempel pintasan</string>

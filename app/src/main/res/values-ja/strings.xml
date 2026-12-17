@@ -213,6 +213,8 @@
     <string name="share_help">この操作の内容を短いテキストとしてコピーして、メッセージやコメントに貼り付けます。受け取ったショートカットを貼り付けることもできます。</string>
     <string name="buzz_title">検知時に振動</string>
     <string name="buzz_help">この押し方を検知したとき、アクションの前に短く振動します。</string>
+    <string name="unlock_title">開く前にロック解除</string>
+    <string name="unlock_help">ロック中は画面をオンにしてロック解除を求め、その後アプリを開きます。オフ：アプリはロック画面の裏で開きます。</string>
     <string name="share_copy">このショートカットをコピー</string>
     <string name="share_copied">ショートカットをコピーしました。メッセージやコメントに貼り付けてください</string>
     <string name="share_paste">ショートカットを貼り付け</string>

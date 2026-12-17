@@ -163,6 +163,9 @@ final class Prefs {
     /** A short buzz when this gesture is caught, before its actions run; each gesture has its own (off by default: nothing changes for those who did not ask). */
     static boolean buzz(Context c, String g) { return p(c).getBoolean("buzz_" + g, false); }
     static void buzz(Context c, String g, boolean on) { p(c).edit().putBoolean("buzz_" + g, on).apply(); }
+    /** An app of this gesture pressed with the phone locked: turn the screen on and ask to unlock first; each gesture has its own (on by default). */
+    static boolean unlockFirst(Context c, String g) { return p(c).getBoolean("unlock_" + g, true); }
+    static void unlockFirst(Context c, String g, boolean on) { p(c).edit().putBoolean("unlock_" + g, on).apply(); }
 
     /** Outcome of the last automatic setup, shown on the setup screen. */
     /** A setup check the user said is done although the phone says otherwise (kept: a wrong check must never block). */
@@ -186,11 +189,17 @@ final class Prefs {
     }
 
     /** Launches the app, or opens the link. */
-    static void run(Context c, Step s) {
+    static void run(Context c, Step s) { run(c, s, false); }
+
+    /** Runs a step; with unlock, an app pressed with the phone locked waits for the unlock instead of opening out of sight. */
+    static void run(Context c, Step s, boolean unlock) {
         if (s.app) {
             Intent i = c.getPackageManager().getLaunchIntentForPackage(s.value);
             if (i == null) throw new ActivityNotFoundException(s.value);
-            c.startActivity(i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            // pressed in a pocket or on a dark screen: the app would open behind the lock screen, out of sight
+            if (unlock && !(c instanceof android.app.Activity) && Actions.locked(c)) UnlockActivity.open(c, i);
+            else c.startActivity(i);
         } else {
             open(c, s.value);
         }
