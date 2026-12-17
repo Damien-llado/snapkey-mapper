@@ -25,6 +25,13 @@ public class UnlockActivity extends Activity {
         super.onCreate(b);
         setShowWhenLocked(true);
         setTurnScreenOn(true);
+        // invisible to the end: no dark status bar or navigation bar drawn while the lock screen asks to unlock
+        getWindow().setDecorFitsSystemWindows(false);
+        getWindow().setStatusBarColor(android.graphics.Color.TRANSPARENT);
+        getWindow().setNavigationBarColor(android.graphics.Color.TRANSPARENT);
+        android.view.WindowManager.LayoutParams lp = getWindow().getAttributes(); // and no black band around the camera
+        lp.layoutInDisplayCutoutMode = android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS;
+        getWindow().setAttributes(lp);
         @SuppressWarnings("deprecation") // the typed getParcelableExtra is Android 13+, the app starts at Android 11
         Intent target = getIntent().getParcelableExtra(TARGET);
         if (target == null) {
@@ -36,16 +43,39 @@ public class UnlockActivity extends Activity {
             open(target);
             return;
         }
+        started = android.os.SystemClock.uptimeMillis();
+        ask(km, target);
+    }
+
+    private long started;
+    private boolean asked;
+
+    /** Asks Android to unlock; the app opens once unlocked, nothing opens if the unlock is cancelled. */
+    private void ask(KeyguardManager km, Intent target) {
         km.requestDismissKeyguard(this, new KeyguardManager.KeyguardDismissCallback() {
             @Override
             public void onDismissSucceeded() { open(target); }
 
             @Override
-            public void onDismissCancelled() { finish(); }
+            public void onDismissCancelled() { again(km, target); }
 
             @Override
-            public void onDismissError() { finish(); }
+            public void onDismissError() { again(km, target); }
         });
+    }
+
+    /**
+     * The screen turning on can cancel the first request: ColorOS 17 resets the lock screen once the screen is on,
+     * about 0.2 s after the request (Find X9 Pro, 2026-12-17). Asked once more right away in that case; a cancel by the user
+     * comes later and closes this screen.
+     */
+    private void again(KeyguardManager km, Intent target) {
+        if (!asked && km.isKeyguardLocked() && android.os.SystemClock.uptimeMillis() - started < 1500) {
+            asked = true;
+            getWindow().getDecorView().post(() -> ask(km, target));
+        } else {
+            finish();
+        }
     }
 
     private void open(Intent target) {
