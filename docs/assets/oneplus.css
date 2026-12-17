@@ -40,3 +40,6 @@
 .use-3d { width: 84px; height: auto; display: block; }
 @media (max-width: 480px) { .uses li.u3d { grid-template-columns: 72px minmax(0, 1fr); } .use-3d { width: 72px; } }
 .uses:has(.u3d) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); }
+/* Short vertical de la chaîne YouTube (iframe youtube-nocookie, chargée à l'approche) */
+.video.short { position: relative; aspect-ratio: 9 / 16; width: min(100%, 320px); margin: 1.2rem auto 0; border-radius: 22px; overflow: hidden; background: #000; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.video.short > iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
