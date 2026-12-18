@@ -18,3 +18,4 @@ obsidian 2026-12-14
 home-assistant 2026-12-15
 signal 2026-12-16
 actions 2026-12-17
+claude 2026-12-18
