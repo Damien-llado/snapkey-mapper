@@ -57,6 +57,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Signal](https://remapsnapkey.com/shortcuts/signal/?ref=llms): How to open a Signal chat with the OPPO Snap Key?
 - [Phone actions](https://remapsnapkey.com/shortcuts/actions/?ref=llms): How to turn on the flashlight with the OPPO Snap Key?
 - [Claude](https://remapsnapkey.com/shortcuts/claude/?ref=llms): How to open Claude with the OPPO Snap Key?
+- [Spotify](https://remapsnapkey.com/shortcuts/spotify/?ref=llms): How to open Spotify with the OPPO Snap Key?
 
 Compatibility:
 
