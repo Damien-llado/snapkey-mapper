@@ -20,3 +20,4 @@ signal 2026-12-16
 actions 2026-12-17
 claude 2026-12-18
 spotify 2026-12-19
+recorder 2026-12-20
