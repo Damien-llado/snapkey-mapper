@@ -59,6 +59,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Claude](https://remapsnapkey.com/shortcuts/claude/?ref=llms): How to open Claude with the OPPO Snap Key?
 - [Spotify](https://remapsnapkey.com/shortcuts/spotify/?ref=llms): How to open Spotify with the OPPO Snap Key?
 - [Voice recorder](https://remapsnapkey.com/shortcuts/recorder/?ref=llms): How to open the voice recorder with the OPPO Snap Key?
+- [Waze](https://remapsnapkey.com/shortcuts/waze/?ref=llms): How to navigate home with Waze and the OPPO Snap Key?
 
 Compatibility:
 
