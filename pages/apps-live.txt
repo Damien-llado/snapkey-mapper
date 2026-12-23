@@ -23,3 +23,4 @@ spotify 2026-12-19
 recorder 2026-12-20
 waze 2026-12-21
 netflix 2026-12-22
+notion 2026-12-23
