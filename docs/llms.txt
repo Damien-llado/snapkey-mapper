@@ -62,6 +62,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Waze](https://remapsnapkey.com/shortcuts/waze/?ref=llms): How to navigate home with Waze and the OPPO Snap Key?
 - [Netflix](https://remapsnapkey.com/shortcuts/netflix/?ref=llms): How to open Netflix with the OPPO Snap Key?
 - [Notion](https://remapsnapkey.com/shortcuts/notion/?ref=llms): How to open a Notion page with the OPPO Snap Key?
+- [Todoist](https://remapsnapkey.com/shortcuts/todoist/?ref=llms): How to add a task to Todoist with the OPPO Snap Key?
 
 Compatibility:
 
