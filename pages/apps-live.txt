@@ -25,3 +25,4 @@ waze 2026-12-21
 netflix 2026-12-22
 notion 2026-12-23
 todoist 2026-12-24
+deezer 2026-12-25
