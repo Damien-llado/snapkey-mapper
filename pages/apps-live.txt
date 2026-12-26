@@ -26,3 +26,4 @@ netflix 2026-12-22
 notion 2026-12-23
 todoist 2026-12-24
 deezer 2026-12-25
+apple-music 2026-12-26
