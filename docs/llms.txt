@@ -65,6 +65,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Todoist](https://remapsnapkey.com/shortcuts/todoist/?ref=llms): How to add a task to Todoist with the OPPO Snap Key?
 - [Deezer](https://remapsnapkey.com/shortcuts/deezer/?ref=llms): How to open Deezer with the OPPO Snap Key?
 - [Apple Music](https://remapsnapkey.com/shortcuts/apple-music/?ref=llms): How to open Apple Music with the OPPO Snap Key?
+- [Google Docs](https://remapsnapkey.com/shortcuts/google-docs/?ref=llms): How to create a Google Doc with the OPPO Snap Key?
 
 Compatibility:
 
