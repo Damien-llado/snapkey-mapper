@@ -29,3 +29,4 @@ deezer 2026-12-25
 apple-music 2026-12-26
 google-docs 2026-12-27
 twitch 2026-12-28
+instagram 2026-12-29
