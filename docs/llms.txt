@@ -69,6 +69,7 @@ App guides, one page per app, with its library shortcuts, setup steps and FAQ (1
 - [Twitch](https://remapsnapkey.com/shortcuts/twitch/?ref=llms): How to open a Twitch stream with the OPPO Snap Key?
 - [Instagram](https://remapsnapkey.com/shortcuts/instagram/?ref=llms): How to message an Instagram account with the OPPO Snap Key?
 - [X](https://remapsnapkey.com/shortcuts/x/?ref=llms): How to write a post on X with the OPPO Snap Key?
+- [n8n](https://remapsnapkey.com/shortcuts/n8n/?ref=llms): How to run an n8n workflow with the OPPO Snap Key?
 
 Compatibility:
 
