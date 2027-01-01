@@ -1,0 +1,1099 @@
+{
+ "apps": {
+  "clock": {
+   "name": "Hodiny"
+  },
+  "camera": {
+   "name": "Fotoaparát"
+  },
+  "phone": {
+   "name": "Telefón"
+  },
+  "messages": {
+   "name": "Správy"
+  },
+  "email": {
+   "name": "E-mail"
+  },
+  "web": {
+   "name": "Web"
+  },
+  "calendar": {
+   "name": "Kalendár"
+  },
+  "contacts": {
+   "name": "Kontakty"
+  },
+  "settings": {
+   "name": "Nastavenia"
+  },
+  "assistant": {
+   "name": "Asistent"
+  },
+  "actions": {
+   "name": "Akcie telefónu"
+  },
+  "recorder": {
+   "name": "Záznamník"
+  }
+ },
+ "recipes": {
+  "clock-timer": {
+   "title": "Spustiť časovač",
+   "desc": "Okamžite spustí odpočítavanie bez otvorenia aplikácie Hodiny.",
+   "vars": {
+    "SECONDS": {
+     "label": "Trvanie v sekundách",
+     "where": "Minúty vynásob 60: 5 minút je 300, 1 hodina je 3600."
+    }
+   }
+  },
+  "clock-timer-label": {
+   "title": "Spustiť pomenovaný časovač",
+   "desc": "Spustí odpočítavanie s názvom, napríklad „Cestoviny“.",
+   "vars": {
+    "SECONDS": {
+     "label": "Trvanie v sekundách",
+     "where": "Minúty vynásob 60: 10 minút je 600."
+    },
+    "LABEL": {
+     "label": "Názov časovača",
+     "where": "Ľubovoľný krátky text."
+    }
+   }
+  },
+  "clock-alarm": {
+   "title": "Nastaviť budík",
+   "desc": "Vytvorí budík na čas, ktorý si vyberieš, bez otvorenia aplikácie Hodiny.",
+   "vars": {
+    "HOUR": {
+     "label": "Hodina (0 až 23)",
+     "where": "24-hodinový formát: 7 pre 7:00, 19 pre 19:00."
+    },
+    "MINUTES": {
+     "label": "Minúty (0 až 59)",
+     "where": "Iba minúty daného času."
+    }
+   }
+  },
+  "clock-alarm-label": {
+   "title": "Nastaviť pomenovaný budík",
+   "desc": "Vytvorí budík s názvom, napríklad „Posilňovňa“.",
+   "vars": {
+    "HOUR": {
+     "label": "Hodina (0 až 23)",
+     "where": "24-hodinový formát: 7 pre 7:00, 19 pre 19:00."
+    },
+    "MINUTES": {
+     "label": "Minúty (0 až 59)",
+     "where": "Iba minúty daného času."
+    },
+    "LABEL": {
+     "label": "Názov budíka",
+     "where": "Ľubovoľný krátky text."
+    }
+   }
+  },
+  "clock-show-alarms": {
+   "title": "Zobraziť budíky",
+   "desc": "Otvorí zoznam tvojich budíkov."
+  },
+  "clock-show-timers": {
+   "title": "Zobraziť časovače",
+   "desc": "Otvorí zoznam tvojich časovačov."
+  },
+  "camera-photo": {
+   "title": "Otvoriť fotoaparát v režime fotografie",
+   "desc": "Otvorí predvolenú aplikáciu fotoaparátu pripravenú na fotenie."
+  },
+  "camera-video": {
+   "title": "Otvoriť fotoaparát v režime videa",
+   "desc": "Otvorí predvolenú aplikáciu fotoaparátu pripravenú na natáčanie."
+  },
+  "phone-dial": {
+   "title": "Vytočiť číslo",
+   "desc": "Otvorí číselník so zadaným číslom. Tlačidlo volania stlačíš sám.",
+   "vars": {
+    "NUMBER": {
+     "label": "Telefónne číslo",
+     "where": "S predvoľbou krajiny, napríklad +421901234567."
+    }
+   }
+  },
+  "phone-open-dialer": {
+   "title": "Otvoriť číselník",
+   "desc": "Otvorí klávesnicu aplikácie Telefón."
+  },
+  "messages-compose": {
+   "title": "Napísať SMS",
+   "desc": "Otvorí tvoju aplikáciu správ s už vyplneným príjemcom a textom. Odoslanie stlačíš sám.",
+   "vars": {
+    "NUMBER": {
+     "label": "Telefónne číslo",
+     "where": "S predvoľbou krajiny, napríklad +421901234567."
+    },
+    "MESSAGE": {
+     "label": "Správa",
+     "where": "Text, ktorý sa má odoslať."
+    }
+   }
+  },
+  "email-compose": {
+   "title": "Napísať e-mail",
+   "desc": "Otvorí tvoju e-mailovú aplikáciu s už vyplnenou adresou, predmetom a textom. Odoslanie stlačíš sám.",
+   "vars": {
+    "ADDRESS": {
+     "label": "E-mailová adresa",
+     "where": "Osoba, ktorej píšeš."
+    },
+    "SUBJECT": {
+     "label": "Predmet",
+     "where": "Ľubovoľný krátky text."
+    },
+    "BODY": {
+     "label": "Správa",
+     "where": "Text e-mailu."
+    }
+   }
+  },
+  "web-open": {
+   "title": "Otvoriť webovú stránku",
+   "desc": "Otvorí ľubovoľnú webovú adresu v tvojom prehliadači (alebo v aplikácii, ktorá ju spracúva).",
+   "vars": {
+    "URL": {
+     "label": "Webová adresa",
+     "where": "Skopíruj ju z prehliadača, začína sa na https://."
+    }
+   }
+  },
+  "web-search": {
+   "title": "Hľadať na webe",
+   "desc": "Spustí vyhľadávanie na webe pre pevne daný text.",
+   "vars": {
+    "QUERY": {
+     "label": "Hľadaný text",
+     "where": "To, čo chceš vyhľadať."
+    }
+   }
+  },
+  "calendar-new-event": {
+   "title": "Vytvoriť udalosť",
+   "desc": "Otvorí tvoj kalendár s novou udalosťou a už vyplneným názvom.",
+   "vars": {
+    "TITLE": {
+     "label": "Názov udalosti",
+     "where": "Ľubovoľný krátky text."
+    }
+   }
+  },
+  "calendar-open": {
+   "title": "Otvoriť kalendár",
+   "desc": "Otvorí tvoj kalendár na dnešnom dni."
+  },
+  "contacts-new": {
+   "title": "Vytvoriť kontakt",
+   "desc": "Otvorí nový kontakt s už vyplneným menom a telefónnym číslom.",
+   "vars": {
+    "NAME": {
+     "label": "Meno",
+     "where": "Ľubovoľné meno."
+    },
+    "NUMBER": {
+     "label": "Telefónne číslo",
+     "where": "S predvoľbou krajiny, napríklad +421901234567."
+    }
+   }
+  },
+  "settings-wifi": {
+   "title": "Nastavenia Wi-Fi",
+   "desc": "Otvorí zoznam sietí Wi-Fi."
+  },
+  "settings-bluetooth": {
+   "title": "Nastavenia Bluetooth",
+   "desc": "Otvorí nastavenia Bluetooth."
+  },
+  "settings-airplane": {
+   "title": "Nastavenia režimu v lietadle",
+   "desc": "Otvorí nastavenia režimu v lietadle."
+  },
+  "settings-display": {
+   "title": "Nastavenia displeja",
+   "desc": "Otvorí jas, tmavý režim a časový limit obrazovky."
+  },
+  "settings-sound": {
+   "title": "Nastavenia zvuku",
+   "desc": "Otvorí nastavenia hlasitosti a zvonenia."
+  },
+  "settings-battery-saver": {
+   "title": "Nastavenia šetriča batérie",
+   "desc": "Otvorí nastavenia šetriča batérie."
+  },
+  "settings-location": {
+   "title": "Nastavenia polohy",
+   "desc": "Otvorí nastavenia polohy."
+  },
+  "settings-nfc": {
+   "title": "Nastavenia NFC",
+   "desc": "Otvorí nastavenia NFC."
+  },
+  "settings-data-usage": {
+   "title": "Nastavenia využitia dát",
+   "desc": "Otvorí obrazovku využitia mobilných dát."
+  },
+  "settings-accessibility": {
+   "title": "Nastavenia zjednodušenia ovládania",
+   "desc": "Otvorí nastavenia zjednodušenia ovládania."
+  },
+  "settings-language": {
+   "title": "Nastavenia jazyka",
+   "desc": "Otvorí nastavenia jazyka."
+  },
+  "settings-date": {
+   "title": "Nastavenia dátumu a času",
+   "desc": "Otvorí nastavenia dátumu a času."
+  },
+  "settings-apps": {
+   "title": "Všetky aplikácie",
+   "desc": "Otvorí zoznam nainštalovaných aplikácií."
+  },
+  "settings-developer": {
+   "title": "Možnosti pre vývojárov",
+   "desc": "Otvorí možnosti pre vývojárov (ak sú odomknuté)."
+  },
+  "google-maps-navigate-to-address": {
+   "title": "Navigovať na adresu",
+   "desc": "Spustí v Google Maps navigáciu autom s pokynmi na odbočenie z tvojej aktuálnej polohy na adresu alebo názov miesta.",
+   "note": "Navigácia sa spustí z tvojej aktuálnej polohy. Google Maps si pri prvom použití vyžiada prístup k polohe.",
+   "vars": {
+    "ADDRESS": {
+     "label": "Cieľová adresa alebo názov miesta",
+     "where": "Zadaj celú adresu s ulicou alebo názov známeho miesta, presne tak, ako by si ho hľadal v Google Maps."
+    }
+   }
+  },
+  "google-maps-navigate-walking": {
+   "title": "Ísť pešo na adresu",
+   "desc": "Spustí v Google Maps pešiu navigáciu z tvojej aktuálnej polohy na adresu alebo názov miesta.",
+   "note": "Spustí pešiu navigáciu z tvojej aktuálnej polohy.",
+   "vars": {
+    "ADDRESS": {
+     "label": "Cieľová adresa alebo názov miesta",
+     "where": "Zadaj celú adresu s ulicou alebo názov známeho miesta, presne tak, ako by si ho hľadal v Google Maps."
+    }
+   }
+  },
+  "google-maps-navigate-cycling": {
+   "title": "Ísť na bicykli na adresu",
+   "desc": "Spustí v Google Maps navigáciu na bicykli z tvojej aktuálnej polohy na adresu alebo názov miesta.",
+   "note": "Cyklistické trasy nie sú dostupné v každej krajine.",
+   "vars": {
+    "ADDRESS": {
+     "label": "Cieľová adresa alebo názov miesta",
+     "where": "Zadaj celú adresu s ulicou alebo názov známeho miesta, presne tak, ako by si ho hľadal v Google Maps."
+    }
+   }
+  },
+  "google-maps-search-nearby": {
+   "title": "Hľadať miesta v okolí",
+   "desc": "Otvorí Google Maps s výsledkami vyhľadávania, napríklad reštaurácií alebo lekární vo tvojom okolí.",
+   "note": "Otvorí Google Maps s výsledkami vyhľadávania.",
+   "vars": {
+    "SEARCH": {
+     "label": "Čo hľadať",
+     "where": "Zadaj typ miesta alebo názov, rovnaké slová, aké by si napísal do vyhľadávacieho poľa Google Maps."
+    }
+   }
+  },
+  "google-maps-transit-directions": {
+   "title": "Verejná doprava na miesto",
+   "desc": "Zobrazí v Google Maps spojenie verejnou dopravou do cieľa, počnúc tvojou aktuálnou polohou.",
+   "note": "Otvorí trasu v Google Maps alebo v prehliadači, ak ju aplikácia neprevezme.",
+   "vars": {
+    "DESTINATION": {
+     "label": "Cieľová adresa alebo názov miesta",
+     "where": "Zadaj adresu alebo názov miesta tak, ako by si ho hľadal v Google Maps."
+    }
+   }
+  },
+  "google-maps-street-view": {
+   "title": "Otvoriť Street View na súradniciach",
+   "desc": "Otvorí v Google Maps panorámu Street View najbližšiu k zadanej zemepisnej šírke a dĺžke.",
+   "note": "Ak v blízkosti tohto bodu nie je žiadna panoráma, Google Maps to oznámi.",
+   "vars": {
+    "LATITUDE": {
+     "label": "Zemepisná šírka",
+     "where": "V Google Maps dlho podrž miesto na mape: zemepisná šírka je prvé číslo zobrazené vo vyhľadávacom poli."
+    },
+    "LONGITUDE": {
+     "label": "Zemepisná dĺžka",
+     "where": "V Google Maps dlho podrž miesto na mape: zemepisná dĺžka je druhé číslo zobrazené vo vyhľadávacom poli."
+    }
+   }
+  },
+  "assistant-open": {
+   "title": "Otvoriť hlasového asistenta",
+   "desc": "Spustí predvoleného asistenta telefónu, rovnako ako systémové gesto."
+  },
+  "youtube-open-channel": {
+   "title": "Otvoriť kanál",
+   "desc": "Otvorí stránku kanála YouTube podľa jeho používateľského mena.",
+   "note": "Otvorí stránku kanála v aplikácii YouTube.",
+   "vars": {
+    "HANDLE": {
+     "label": "Používateľské meno kanála (bez @)",
+     "where": "Otvor kanál v YouTube: používateľské meno sa začína znakom @ pod názvom kanála; sem ho zadaj bez @."
+    }
+   }
+  },
+  "youtube-open-playlist": {
+   "title": "Otvoriť zoznam skladieb",
+   "desc": "Otvorí konkrétny zoznam skladieb na YouTube.",
+   "note": "Otvorí stránku zoznamu skladieb. Sám sa nezačne prehrávať.",
+   "vars": {
+    "PLAYLIST_ID": {
+     "label": "ID zoznamu skladieb",
+     "where": "Otvor stránku zoznamu skladieb a ťukni na Zdieľať > Kopírovať odkaz (alebo si prečítaj adresu v prehliadači); ID je časť odkazu za list=."
+    }
+   }
+  },
+  "youtube-open-video": {
+   "title": "Otvoriť video",
+   "desc": "Otvorí konkrétne video, napríklad obľúbený živý prenos alebo návod.",
+   "note": "Otvorí video v aplikácii YouTube.",
+   "vars": {
+    "VIDEO_ID": {
+     "label": "ID videa",
+     "where": "Otvor video, ťukni na Zdieľať > Kopírovať odkaz; ID je časť za v= (alebo za youtu.be/ v krátkom odkaze)."
+    }
+   }
+  },
+  "youtube-search": {
+   "title": "Hľadať na YouTube",
+   "desc": "Otvorí výsledky vyhľadávania na YouTube pre pevne daný výraz.",
+   "note": "Otvorí výsledky vyhľadávania.",
+   "vars": {
+    "QUERY": {
+     "label": "Hľadaný text",
+     "where": "Ľubovoľné slová, ktoré chceš vyhľadať."
+    }
+   }
+  },
+  "ytmusic-open-library": {
+   "title": "Otvoriť tvoju knižnicu",
+   "desc": "Otvorí kartu Knižnica v YouTube Music.",
+   "note": "Vyžaduje prihlásenú aplikáciu YouTube Music."
+  },
+  "ytmusic-search": {
+   "title": "Hľadať v YouTube Music",
+   "desc": "Otvorí výsledky vyhľadávania v YouTube Music pre pevne daný výraz.",
+   "note": "Otvorí výsledky vyhľadávania v YouTube Music.",
+   "vars": {
+    "QUERY": {
+     "label": "Hľadaný text",
+     "where": "Ľubovoľné slová, ktoré chceš vyhľadať."
+    }
+   }
+  },
+  "ytmusic-open-playlist": {
+   "title": "Otvoriť zoznam skladieb",
+   "desc": "Otvorí konkrétny zoznam skladieb alebo zoznam albumu v YouTube Music.",
+   "note": "Otvorí zoznam skladieb alebo album v YouTube Music.",
+   "vars": {
+    "PLAYLIST_ID": {
+     "label": "ID zoznamu skladieb",
+     "where": "Otvor zoznam skladieb v YouTube Music, ťukni na menu > Zdieľať > Kopírovať odkaz; ID je časť odkazu za list=."
+    }
+   }
+  },
+  "ytmusic-open-song": {
+   "title": "Otvoriť skladbu",
+   "desc": "Otvorí konkrétnu skladbu v prehrávači YouTube Music.",
+   "note": "Otvorí skladbu v YouTube Music.",
+   "vars": {
+    "VIDEO_ID": {
+     "label": "ID skladby",
+     "where": "Otvor skladbu, ťukni na menu > Zdieľať > Kopírovať odkaz; ID je časť odkazu za v=."
+    }
+   }
+  },
+  "gmail-compose": {
+   "title": "Napísať nový e-mail",
+   "desc": "Otvorí obrazovku písania v Gmaile s prázdnou správou.",
+   "note": "Nič sa neodošle, kým neťukneš na Odoslať."
+  },
+  "gmail-compose-to-person": {
+   "title": "Napísať e-mail niekomu",
+   "desc": "Otvorí obrazovku písania v Gmaile s vyplneným príjemcom.",
+   "note": "Nič sa neodošle, kým neťukneš na Odoslať.",
+   "vars": {
+    "EMAIL_ADDRESS": {
+     "label": "E-mailová adresa príjemcu",
+     "where": "Zadaj adresu osoby, ktorej píšeš najčastejšie."
+    }
+   }
+  },
+  "gmail-compose-with-subject": {
+   "title": "Napísať e-mail s predmetom a textom",
+   "desc": "Otvorí obrazovku písania v Gmaile s už vyplneným predmetom a textom.",
+   "note": "Nič sa neodošle, kým neťukneš na Odoslať.",
+   "vars": {
+    "SUBJECT": {
+     "label": "Predmet",
+     "where": "Zadaj predmet e-mailu."
+    },
+    "BODY": {
+     "label": "Text správy",
+     "where": "Zadaj text e-mailu."
+    }
+   }
+  },
+  "telegram-open-chat": {
+   "title": "Otvoriť chat podľa používateľského mena",
+   "desc": "Otvorí konverzáciu s verejným používateľom, skupinou, kanálom alebo botom na Telegrame.",
+   "note": "Funguje pre ľudí, skupiny, kanály a boty, ktoré majú verejné používateľské meno.",
+   "vars": {
+    "USERNAME": {
+     "label": "Používateľské meno na Telegrame",
+     "where": "Verejné meno bez @, zobrazené v profile pod položkou Používateľské meno."
+    }
+   }
+  },
+  "telegram-open-chat-with-draft": {
+   "title": "Otvoriť chat s napísanou správou",
+   "desc": "Otvorí verejný chat a vopred vyplní pole správy (nič sa neodošle, kým nestlačíš odoslanie).",
+   "note": "Text sa napíše do poľa správy; nič sa neodošle, kým nestlačíš odoslanie.",
+   "vars": {
+    "USERNAME": {
+     "label": "Používateľské meno na Telegrame",
+     "where": "Verejné meno bez @, zobrazené v profile pod položkou Používateľské meno."
+    },
+    "MESSAGE": {
+     "label": "Správa",
+     "where": "Tvoj text, tak ako by si ho napísal."
+    }
+   }
+  },
+  "telegram-open-chat-by-phone": {
+   "title": "Otvoriť chat podľa telefónneho čísla",
+   "desc": "Otvorí konverzáciu na Telegrame s osobou určenou jej telefónnym číslom.",
+   "note": "Funguje iba vtedy, ak má táto osoba Telegram a umožňuje, aby ju ľudia našli podľa čísla.",
+   "vars": {
+    "PHONE_NUMBER": {
+     "label": "Telefónne číslo",
+     "where": "Najprv predvoľba krajiny, iba číslice, napríklad 421901234567. Medzery a + sa ignorujú."
+    }
+   }
+  },
+  "telegram-join-invite": {
+   "title": "Pripojiť sa k súkromnej skupine cez pozývací odkaz",
+   "desc": "Otvorí výzvu na pripojenie k súkromnej skupine alebo kanálu na Telegrame podľa jej pozývacieho kódu.",
+   "note": "Otvorí pozvánku do súkromnej skupiny alebo kanála.",
+   "vars": {
+    "INVITE_HASH": {
+     "label": "Pozývací kód",
+     "where": "V pozývacom odkaze ako https://t.me/+AbCdEf123 skopíruj to, čo nasleduje za + (staršie odkazy: t.me/joinchat/KÓD)."
+    }
+   }
+  },
+  "telegram-story-composer": {
+   "title": "Otvoriť vytváranie príbehu",
+   "desc": "Otvorí fotoaparát alebo editor príbehov v Telegrame na zverejnenie nového príbehu.",
+   "note": "Otvorí obrazovku na vytvorenie príbehu."
+  },
+  "telegram-global-search": {
+   "title": "Otvoriť globálne vyhľadávanie",
+   "desc": "Otvorí obrazovku vyhľadávania v Telegrame naprieč všetkými chatmi a verejným obsahom.",
+   "note": "Otvorí obrazovku vyhľadávania."
+  },
+  "whatsapp-open-chat": {
+   "title": "Otvoriť chat",
+   "desc": "Otvorí konverzáciu na WhatsApp s daným telefónnym číslom.",
+   "note": "Otvorí konverzáciu s týmto číslom.",
+   "vars": {
+    "PHONE_NUMBER": {
+     "label": "Telefónne číslo",
+     "where": "Najprv predvoľba krajiny, iba číslice, napríklad 421901234567. Medzery a + sa ignorujú."
+    }
+   }
+  },
+  "whatsapp-open-chat-with-message": {
+   "title": "Otvoriť chat s pripravenou správou",
+   "desc": "Otvorí konverzáciu na WhatsApp s telefónnym číslom a vopred vyplní pole správy (nič sa neodošle, kým nestlačíš odoslanie).",
+   "note": "Text sa napíše do poľa správy; nič sa neodošle, kým nestlačíš odoslanie.",
+   "vars": {
+    "PHONE_NUMBER": {
+     "label": "Telefónne číslo",
+     "where": "Najprv predvoľba krajiny, iba číslice, napríklad 421901234567. Medzery a + sa ignorujú."
+    },
+    "MESSAGE": {
+     "label": "Správa",
+     "where": "Tvoj text, tak ako by si ho napísal."
+    }
+   }
+  },
+  "whatsapp-share-text": {
+   "title": "Poslať text kontaktu, ktorý vyberiem",
+   "desc": "Otvorí výber kontaktu vo WhatsApp s už napísanou správou, takže si sám vyberieš, kto ju dostane.",
+   "note": "WhatsApp ťa požiada, aby si vybral, kto text dostane.",
+   "vars": {
+    "MESSAGE": {
+     "label": "Správa",
+     "where": "Tvoj text, tak ako by si ho napísal."
+    }
+   }
+  },
+  "whatsapp-join-group": {
+   "title": "Pripojiť sa ku skupine alebo ju otvoriť cez pozývací odkaz",
+   "desc": "Otvorí skupinu WhatsApp podľa jej pozývacieho kódu (výzva na pripojenie, alebo skupinu, ak si už jej členom).",
+   "note": "Otvorí pozvánku do skupiny.",
+   "vars": {
+    "INVITE_CODE": {
+     "label": "Pozývací kód skupiny",
+     "where": "Časť za chat.whatsapp.com/ v pozývacom odkaze skupiny (v skupine: Informácie o skupine > Pozvať cez odkaz > Kopírovať odkaz)."
+    }
+   }
+  },
+  "signal-open-chat-by-phone": {
+   "title": "Otvoriť chat podľa telefónneho čísla",
+   "desc": "Otvorí konverzáciu v Signale s osobou určenou jej telefónnym číslom.",
+   "note": "Otvorí konverzáciu s týmto číslom, ak daná osoba používa Signal.",
+   "vars": {
+    "PHONE_NUMBER": {
+     "label": "Telefónne číslo",
+     "where": "Najprv predvoľba krajiny, iba číslice, napríklad 421901234567. Medzery a + sa ignorujú."
+    }
+   }
+  },
+  "signal-open-group-link": {
+   "title": "Pripojiť sa ku skupine alebo ju otvoriť cez odkaz na skupinu",
+   "desc": "Otvorí v Signale výzvu na pripojenie ku skupine podľa jej odkazu na skupinu.",
+   "note": "Otvorí pozvánku do skupiny v Signale.",
+   "vars": {
+    "GROUP_LINK_CODE": {
+     "label": "Kód odkazu na skupinu",
+     "where": "V Signale: otvor skupinu > ťukni na jej názov > Odkaz na skupinu > Zdieľať/Kopírovať; ponechaj iba dlhý text za # v https://signal.group/#..."
+    }
+   }
+  },
+  "obsidian-open-vault": {
+   "title": "Otvoriť môj trezor",
+   "desc": "Otvorí vybraný trezor Obsidianu (ak je už otvorený, prepne sa naň).",
+   "note": "Otvorí trezor na jeho poslednej obrazovke.",
+   "vars": {
+    "VAULT_NAME": {
+     "label": "Názov trezoru",
+     "where": "V Obsidiane otvor prepínač trezorov (ikona trezoru dole na bočnom paneli alebo zoznam trezorov) a skopíruj názov zobrazený pri tvojom trezore; je to aj názov jeho priečinka."
+    }
+   }
+  },
+  "obsidian-open-note": {
+   "title": "Otvoriť konkrétnu poznámku",
+   "desc": "Otvorí jednu presne určenú poznámku z trezora.",
+   "note": "Otvorí túto poznámku z trezora.",
+   "vars": {
+    "VAULT_NAME": {
+     "label": "Názov trezoru",
+     "where": "V Obsidiane otvor prepínač trezorov (ikona trezoru dole na bočnom paneli alebo zoznam trezorov) a skopíruj názov zobrazený pri tvojom trezore; je to aj názov jeho priečinka."
+    },
+    "NOTE_PATH": {
+     "label": "Názov alebo cesta poznámky",
+     "where": "Názov súboru poznámky alebo jej cesta od koreňa trezora; príponu .md môžeš vynechať."
+    }
+   }
+  },
+  "obsidian-daily-note": {
+   "title": "Otvoriť dnešnú dennú poznámku",
+   "desc": "Vytvorí alebo otvorí dnešnú dennú poznámku.",
+   "note": "Otvorí dnešnú dennú poznámku, alebo ju vytvorí.",
+   "vars": {
+    "VAULT_NAME": {
+     "label": "Názov trezoru",
+     "where": "V Obsidiane otvor prepínač trezorov (ikona trezoru dole na bočnom paneli alebo zoznam trezorov) a skopíruj názov zobrazený pri tvojom trezore; je to aj názov jeho priečinka."
+    }
+   }
+  },
+  "obsidian-new-note": {
+   "title": "Vytvoriť novú poznámku",
+   "desc": "Vytvorí novú poznámku so zadaným názvom (na predvolenom mieste trezora pre nové poznámky) a otvorí ju.",
+   "note": "Vytvorí poznámku, ak neexistuje. Obsidian musí mať prístup k trezoru.",
+   "vars": {
+    "VAULT_NAME": {
+     "label": "Názov trezoru",
+     "where": "V Obsidiane otvor prepínač trezorov (ikona trezoru dole na bočnom paneli alebo zoznam trezorov) a skopíruj názov zobrazený pri tvojom trezore; je to aj názov jeho priečinka."
+    },
+    "NOTE_NAME": {
+     "label": "Názov novej poznámky",
+     "where": "Zadaj názov, aký chceš; súbor sa vytvorí ako <názov>.md."
+    }
+   }
+  },
+  "obsidian-quick-capture-daily": {
+   "title": "Pridať riadok do dnešnej dennej poznámky",
+   "desc": "Pripojí zadaný text na koniec dnešnej dennej poznámky.",
+   "note": "Pridá text na koniec dnešnej dennej poznámky.",
+   "vars": {
+    "VAULT_NAME": {
+     "label": "Názov trezoru",
+     "where": "V Obsidiane otvor prepínač trezorov (ikona trezoru dole na bočnom paneli alebo zoznam trezorov) a skopíruj názov zobrazený pri tvojom trezore; je to aj názov jeho priečinka."
+    },
+    "TEXT_TO_ADD": {
+     "label": "Text na pripojenie",
+     "where": "Text, ktorý sa má pridať, tak ako by si ho napísal."
+    }
+   }
+  },
+  "obsidian-search": {
+   "title": "Hľadať v mojom trezore",
+   "desc": "Otvorí vyhľadávanie v trezore Obsidianu a spustí hľadanie.",
+   "note": "Otvorí vyhľadávanie s týmto textom.",
+   "vars": {
+    "VAULT_NAME": {
+     "label": "Názov trezoru",
+     "where": "V Obsidiane otvor prepínač trezorov (ikona trezoru dole na bočnom paneli alebo zoznam trezorov) a skopíruj názov zobrazený pri tvojom trezore; je to aj názov jeho priečinka."
+    },
+    "SEARCH_TEXT": {
+     "label": "Hľadaný text",
+     "where": "Zadaj slovo alebo frázu, ktorú chceš nájsť."
+    }
+   }
+  },
+  "homeassistant-open-dashboard": {
+   "title": "Otvoriť stránku ovládacieho panela",
+   "desc": "Otvorí vybrané zobrazenie ovládacieho panela Home Assistant v sprievodnej aplikácii.",
+   "note": "Otvorí ovládací panel alebo zobrazenie Home Assistant.",
+   "vars": {
+    "DASHBOARD_PATH": {
+     "label": "Cesta k ovládaciemu panelu",
+     "where": "Otvor stránku vo webovom rozhraní Home Assistant a skopíruj cestu za adresou a portom, bez prvého lomítka."
+    }
+   }
+  },
+  "spotify-open-playlist": {
+   "title": "Otvoriť zoznam skladieb",
+   "desc": "Otvorí zoznam skladieb v Spotify.",
+   "note": "Otvorí zoznam skladieb. Sám sa nezačne prehrávať.",
+   "vars": {
+    "PLAYLIST_ID": {
+     "label": "ID zoznamu skladieb",
+     "where": "V Spotify ťukni na tri bodky, potom na Zdieľať a potom na Kopírovať odkaz. ID je časť za /playlist/ a pred prípadným ?si=."
+    }
+   }
+  },
+  "spotify-open-artist": {
+   "title": "Otvoriť stránku interpreta",
+   "desc": "Otvorí stránku interpreta v Spotify.",
+   "note": "Otvorí stránku interpreta.",
+   "vars": {
+    "ARTIST_ID": {
+     "label": "ID interpreta",
+     "where": "V Spotify ťukni na tri bodky, potom na Zdieľať a potom na Kopírovať odkaz. ID je časť za /artist/ a pred prípadným ?si=."
+    }
+   }
+  },
+  "spotify-open-album": {
+   "title": "Otvoriť album",
+   "desc": "Otvorí album v Spotify.",
+   "note": "Otvorí album.",
+   "vars": {
+    "ALBUM_ID": {
+     "label": "ID albumu",
+     "where": "V Spotify ťukni na tri bodky, potom na Zdieľať a potom na Kopírovať odkaz. ID je časť za /album/ a pred prípadným ?si=."
+    }
+   }
+  },
+  "spotify-open-track": {
+   "title": "Otvoriť skladbu",
+   "desc": "Otvorí skladbu v Spotify.",
+   "note": "Otvorí skladbu.",
+   "vars": {
+    "TRACK_ID": {
+     "label": "ID skladby",
+     "where": "V Spotify ťukni na tri bodky, potom na Zdieľať a potom na Kopírovať odkaz. ID je časť za /track/ a pred prípadným ?si=."
+    }
+   }
+  },
+  "spotify-search": {
+   "title": "Hľadať v Spotify",
+   "desc": "Otvorí výsledky vyhľadávania v Spotify pre pevne daný výraz.",
+   "note": "Otvorí výsledky vyhľadávania.",
+   "vars": {
+    "QUERY": {
+     "label": "Hľadaný text",
+     "where": "Ľubovoľné slová, ktoré chceš vyhľadať, napríklad meno interpreta."
+    }
+   }
+  },
+  "deezer-open-playlist": {
+   "title": "Otvoriť zoznam skladieb",
+   "desc": "Otvorí zoznam skladieb v Deezeri.",
+   "note": "Otvorí zoznam skladieb.",
+   "vars": {
+    "PLAYLIST_ID": {
+     "label": "ID zoznamu skladieb",
+     "where": "Otvor zoznam skladieb na deezer.com v prehliadači. ID je číslo na konci adresy."
+    }
+   }
+  },
+  "deezer-open-artist": {
+   "title": "Otvoriť stránku interpreta",
+   "desc": "Otvorí stránku interpreta v Deezeri.",
+   "note": "Otvorí stránku interpreta.",
+   "vars": {
+    "ARTIST_ID": {
+     "label": "ID interpreta",
+     "where": "Otvor interpreta na deezer.com v prehliadači. ID je číslo na konci adresy."
+    }
+   }
+  },
+  "deezer-open-album": {
+   "title": "Otvoriť album",
+   "desc": "Otvorí album v Deezeri.",
+   "note": "Otvorí album.",
+   "vars": {
+    "ALBUM_ID": {
+     "label": "ID albumu",
+     "where": "Otvor album na deezer.com v prehliadači. ID je číslo na konci adresy."
+    }
+   }
+  },
+  "deezer-open-track": {
+   "title": "Otvoriť skladbu",
+   "desc": "Otvorí skladbu v Deezeri.",
+   "note": "Otvorí skladbu.",
+   "vars": {
+    "TRACK_ID": {
+     "label": "ID skladby",
+     "where": "Otvor skladbu na deezer.com v prehliadači. ID je číslo na konci adresy."
+    }
+   }
+  },
+  "deezer-search": {
+   "title": "Hľadať v Deezeri",
+   "desc": "Otvorí výsledky vyhľadávania v Deezeri pre pevne daný výraz.",
+   "note": "Otvorí výsledky vyhľadávania.",
+   "vars": {
+    "QUERY": {
+     "label": "Hľadaný text",
+     "where": "Ľubovoľné slová, ktoré chceš vyhľadať, napríklad meno interpreta."
+    }
+   }
+  },
+  "apple-music-open-link": {
+   "title": "Otvoriť stránku Apple Music",
+   "desc": "Otvorí album, zoznam skladieb alebo interpreta z jeho odkazu v Apple Music.",
+   "note": "Otvorí sa v aplikácii Apple Music, ak jej telefón dovolí odkaz spracovať, inak v prehliadači.",
+   "vars": {
+    "LINK": {
+     "label": "Odkaz Apple Music",
+     "where": "Otvor stránku na music.apple.com, klikni na Viac, potom na Kopírovať odkaz a vlož celú adresu."
+    }
+   }
+  },
+  "waze-navigate-home": {
+   "title": "Navigovať domov",
+   "desc": "Spustí navigáciu na adresu Domov uloženú vo Waze.",
+   "note": "Vyžaduje adresu Domov uloženú vo Waze."
+  },
+  "waze-navigate-work": {
+   "title": "Navigovať do práce",
+   "desc": "Spustí navigáciu na adresu Práca uloženú vo Waze.",
+   "note": "Vyžaduje adresu Práca uloženú vo Waze."
+  },
+  "waze-navigate-to-address": {
+   "title": "Navigovať na adresu",
+   "desc": "Spustí navigáciu na pevnú adresu alebo miesto.",
+   "note": "Pridaj mesto, aby nedošlo k zámene.",
+   "vars": {
+    "ADDRESS": {
+     "label": "Adresa alebo miesto",
+     "where": "Adresa s ulicou alebo názov miesta spolu s mestom, ako by si ho zadal vo Waze."
+    }
+   }
+  },
+  "waze-navigate-to-coordinates": {
+   "title": "Navigovať na súradnice",
+   "desc": "Spustí navigáciu na bod určený zemepisnou šírkou a dĺžkou.",
+   "vars": {
+    "LATITUDE": {
+     "label": "Zemepisná šírka",
+     "where": "V Google Maps dlho podrž miesto: prvé číslo vo vyhľadávacom poli."
+    },
+    "LONGITUDE": {
+     "label": "Zemepisná dĺžka",
+     "where": "V Google Maps dlho podrž miesto: druhé číslo vo vyhľadávacom poli."
+    }
+   }
+  },
+  "waze-search-place": {
+   "title": "Hľadať miesto vo Waze",
+   "desc": "Zobrazí miesto alebo adresu vo Waze bez spustenia navigácie.",
+   "vars": {
+    "SEARCH": {
+     "label": "Miesto alebo adresa",
+     "where": "Slová, ktoré by si napísal do vyhľadávacieho poľa Waze."
+    }
+   }
+  },
+  "netflix-open-title": {
+   "title": "Otvoriť film alebo seriál",
+   "desc": "Otvorí stránku filmu alebo seriálu na Netflixe.",
+   "note": "Otvorí stránku titulu. Sám sa nezačne prehrávať.",
+   "vars": {
+    "TITLE_ID": {
+     "label": "ID titulu",
+     "where": "Na netflix.com otvor titul. ID je číslo za /title/ v adrese."
+    }
+   }
+  },
+  "netflix-open-my-list": {
+   "title": "Otvoriť Môj zoznam",
+   "desc": "Otvorí tvoj zoznam na Netflixe."
+  },
+  "notion-open-page": {
+   "title": "Otvoriť stránku",
+   "desc": "Otvorí konkrétnu stránku v Notione.",
+   "note": "Otvorí stránku v aplikácii Notion.",
+   "vars": {
+    "PAGE_ADDRESS": {
+     "label": "Adresa stránky",
+     "where": "V Notione otvor stránku, ťukni na tri bodky a potom na Kopírovať odkaz. Ponechaj iba to, čo nasleduje za https://www.notion.so/."
+    }
+   }
+  },
+  "claude-code-new-session": {
+   "title": "Nová relácia Claude Code",
+   "desc": "Spustí reláciu Claude Code s napísaným tvojím zadaním.",
+   "note": "Nič sa neodošle, kým to neodošleš.",
+   "vars": {
+    "PROMPT": {
+     "label": "Zadanie",
+     "where": "Pokyn, ktorý sa má vopred vyplniť. Iba sa napíše: odosielaš ho stále ty."
+    }
+   }
+  },
+  "claude-code-sessions": {
+   "title": "Otvoriť relácie Claude Code",
+   "desc": "Otvorí zoznam tvojich relácií Claude Code."
+  },
+  "claude-new-chat": {
+   "title": "Nový chat",
+   "desc": "Otvorí Claude s novým chatom."
+  },
+  "docs-new-document": {
+   "title": "Nový dokument",
+   "desc": "Vytvorí prázdny dokument Google Docs.",
+   "note": "Otvorí sa v prehliadači alebo v aplikácii Dokumenty, podľa tvojho telefónu."
+  },
+  "n8n-trigger-webhook": {
+   "title": "Spustiť pracovný postup (webhook)",
+   "desc": "Zavolá webhook pracovného postupu n8n.",
+   "note": "Pracovný postup musí byť aktívny a prijímať GET. Odkaz sa otvorí v prehliadači.",
+   "vars": {
+    "N8N_HOST": {
+     "label": "Adresa servera n8n",
+     "where": "Adresa tvojho servera n8n, pred /webhook/ v produkčnej URL."
+    },
+    "WEBHOOK_PATH": {
+     "label": "Cesta webhooku",
+     "where": "V pracovnom postupe otvor uzol Webhook a skopíruj jeho pole Path."
+    }
+   }
+  },
+  "todoist-add-task": {
+   "title": "Pridať úlohu",
+   "desc": "Otvorí novú úlohu v Todoiste s napísaným tvojím textom.",
+   "vars": {
+    "TASK_TEXT": {
+     "label": "Text úlohy",
+     "where": "Zadaj úlohu tak, ako by si ju zadal v Todoiste."
+    }
+   }
+  },
+  "todoist-add-task-today": {
+   "title": "Pridať úlohu s termínom dnes",
+   "desc": "To isté, s dnešným dátumom ako termínom.",
+   "vars": {
+    "TASK_TEXT": {
+     "label": "Text úlohy",
+     "where": "Zadaj úlohu tak, ako by si ju zadal v Todoiste."
+    }
+   }
+  },
+  "todoist-open-today": {
+   "title": "Otvoriť Dnes",
+   "desc": "Otvorí zobrazenie Dnes."
+  },
+  "todoist-open-inbox": {
+   "title": "Otvoriť Doručené",
+   "desc": "Otvorí Doručené."
+  },
+  "todoist-open-upcoming": {
+   "title": "Otvoriť Nadchádzajúce",
+   "desc": "Otvorí zobrazenie Nadchádzajúce."
+  },
+  "todoist-search": {
+   "title": "Hľadať úlohy",
+   "desc": "Vyhľadá v tvojich úlohách pevne dané slovo.",
+   "vars": {
+    "SEARCH_TEXT": {
+     "label": "Hľadaný text",
+     "where": "Slovo, ktoré chceš nájsť vo svojich úlohách."
+    }
+   }
+  },
+  "twitch-open-channel": {
+   "title": "Otvoriť živý kanál",
+   "desc": "Otvorí živé vysielanie kanála.",
+   "note": "Ak streamer práve nevysiela, zobrazí stránku kanála offline.",
+   "vars": {
+    "CHANNEL_NAME": {
+     "label": "Názov kanála",
+     "where": "Posledná časť adresy kanála, twitch.tv/nazov."
+    }
+   }
+  },
+  "twitch-open-channel-videos": {
+   "title": "Otvoriť videá kanála",
+   "desc": "Otvorí aktivitu a videá kanála.",
+   "vars": {
+    "CHANNEL_NAME": {
+     "label": "Názov kanála",
+     "where": "Posledná časť adresy kanála, twitch.tv/nazov."
+    }
+   }
+  },
+  "twitch-open-following": {
+   "title": "Otvoriť Sledované",
+   "desc": "Otvorí kartu Sledované."
+  },
+  "twitch-open-game": {
+   "title": "Otvoriť kategóriu hry",
+   "desc": "Otvorí stránku hry alebo kategórie.",
+   "vars": {
+    "GAME_NAME": {
+     "label": "Názov hry",
+     "where": "Názov kategórie, ako je zobrazený na karte Prehliadať."
+    }
+   }
+  },
+  "twitch-open-app": {
+   "title": "Otvoriť Twitch",
+   "desc": "Otvorí aplikáciu Twitch."
+  },
+  "twitch-search": {
+   "title": "Hľadať na Twitchi",
+   "desc": "Otvorí výsledky vyhľadávania na Twitchi pre pevne daný výraz.",
+   "vars": {
+    "QUERY": {
+     "label": "Hľadaný text",
+     "where": "Kanál, hra alebo téma."
+    }
+   }
+  },
+  "instagram-send-dm": {
+   "title": "Napísať účtu",
+   "desc": "Otvorí konverzáciu v priamych správach s účtom na Instagrame.",
+   "note": "Otvorí konverzáciu. Nič sa neodošle.",
+   "vars": {
+    "USERNAME": {
+     "label": "Používateľské meno na Instagrame",
+     "where": "Meno pod profilovou fotkou, bez @."
+    }
+   }
+  },
+  "x-compose-post": {
+   "title": "Napísať príspevok",
+   "desc": "Otvorí X s napísaným tvojím príspevkom, pripraveným na odoslanie.",
+   "note": "Nič sa nezverejní, kým nestlačíš Zverejniť.",
+   "vars": {
+    "TEXT": {
+     "label": "Text príspevku",
+     "where": "Tvoj text, tak ako by si ho napísal."
+    }
+   }
+  },
+  "x-share-link": {
+   "title": "Zverejniť odkaz",
+   "desc": "Otvorí X s napísaným odkazom a textom.",
+   "note": "Nič sa nezverejní, kým nestlačíš Zverejniť.",
+   "vars": {
+    "URL": {
+     "label": "Webová adresa",
+     "where": "Celá adresa na zdieľanie, začínajúca sa na https://."
+    },
+    "TEXT": {
+     "label": "Text príspevku",
+     "where": "Tvoj text, tak ako by si ho napísal."
+    }
+   }
+  },
+  "x-open-profile": {
+   "title": "Otvoriť profil",
+   "desc": "Otvorí účet na X.",
+   "vars": {
+    "USERNAME": {
+     "label": "Používateľské meno na X",
+     "where": "@meno účtu, bez @."
+    }
+   }
+  },
+  "actions-torch": {
+   "title": "Baterka zapnúť alebo vypnúť",
+   "desc": "Zapne baterku, alebo ju vypne, ak je zapnutá. Nič sa neotvorí."
+  },
+  "actions-ringer": {
+   "title": "Zvonenie, vibrovanie, tichý režim",
+   "desc": "Každé stlačenie prepne na ďalší režim: zvonenie, vibrovanie, potom tichý režim. Tichý režim potrebuje prístup udelený ďalšou skratkou; bez neho sa z vibrovania vráti na zvonenie."
+  },
+  "actions-silent-access": {
+   "title": "Povoliť tichý režim",
+   "desc": "Otvorí zoznam prístupu k režimu Nerušiť: zapni SnapKey Mapper, aby skratka „Zvonenie, vibrovanie, tichý režim“ mohla prepnúť aj na tichý režim. Stačí raz."
+  },
+  "actions-play-pause": {
+   "title": "Prehrať alebo pozastaviť",
+   "desc": "Prehrá alebo pozastaví to, čo sa práve prehráva: Spotify, YouTube Music, podcast."
+  },
+  "actions-next": {
+   "title": "Ďalšia skladba",
+   "desc": "Preskočí na ďalšiu skladbu toho, čo sa práve prehráva."
+  },
+  "actions-previous": {
+   "title": "Predchádzajúca skladba",
+   "desc": "Vráti sa na predchádzajúcu skladbu toho, čo sa práve prehráva."
+  },
+  "recorder-open": {
+   "title": "Otvoriť záznamník",
+   "desc": "Otvorí záznamník telefónu pripravený na hlasovú poznámku."
+  },
+  "actions-ring-vibrate": {
+   "title": "Zvonenie alebo vibrovanie",
+   "desc": "Každé stlačenie prepína medzi zvonením a vibrovaním, nikdy nie tichým režimom."
+  },
+  "actions-ring": {
+   "title": "Zapnúť zvuk",
+   "desc": "Prepne telefón na zvonenie bez ohľadu na to, v akom režime bol."
+  },
+  "actions-vibrate": {
+   "title": "Vibrovanie",
+   "desc": "Prepne telefón na vibrovanie bez ohľadu na to, v akom režime bol."
+  },
+  "actions-silent": {
+   "title": "Tichý režim",
+   "desc": "Prepne telefón na tichý režim bez ohľadu na to, v akom režime bol. Potrebuje prístup udelený skratkou „Povoliť tichý režim“."
+  },
+  "actions-silent-for": {
+   "title": "Tichý režim na určitý čas",
+   "desc": "Teraz tichý režim a po uplynutí času späť do režimu, ktorý si mal: na poradu, na film. Potrebuje prístup udelený skratkou „Povoliť tichý režim“. Ak Android obmedzuje využitie batérie aplikáciou, zvuk sa môže vrátiť o niečo neskôr.",
+   "vars": {
+    "MINUTES": {
+     "label": "Minúty",
+     "where": "Ako dlho zostane telefón v tichom režime, od 1 do 1440 (jeden deň)."
+    }
+   }
+  },
+  "actions-unlocked-only": {
+   "title": "Iba keď je odomknutý",
+   "desc": "Daj ju ako prvú a potom pridaj svoje akcie: vykonajú sa iba vtedy, keď je telefón odomknutý a obrazovka zapnutá. Už žiadna baterka zapnutá vo vrecku. Samotná nič nerobí."
+  }
+ }
+}

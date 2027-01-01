@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SnapKey Mapper</string>
+    <string name="state_setup">Nastavenie: hotových %1$d z %2$d krokov</string>
+    <string name="toast_cannot_open">Nedá sa otvoriť: %1$s</string>
+    <string name="toast_cannot_read">Denník sa nedá čítať: %1$s</string>
+    <string name="toast_failed">Zlyhalo: %1$s</string>
+    <string name="notif_count">SnapKey Mapper počúva: zistených stlačení: %1$d</string>
+    <string name="setup_not_granted">Neudelené: %1$s</string>
+    <string name="state_listening">Počúva: stlač tlačidlo</string>
+    <string name="state_ready">Pripravené</string>
+    <string name="state_choose">Vyber, čo má tlačidlo otvárať</string>
+    <string name="btn_start">Spustiť počúvanie</string>
+    <string name="btn_stop">Zastaviť počúvanie</string>
+    <string name="perm_title">Povolenia</string>
+    <string name="perm_sub">Tri prepínače, iba raz. Samotné tlačidlo už nič iné nepotrebuje.</string>
+    <string name="perm_auto_btn">Otvoriť Bezdrôtové ladenie</string>
+    <string name="perm_auto_help">Pripoj sa k svojej Wi-Fi, ťukni na tlačidlo, potom v časti Možnosti pre vývojárov zapni Bezdrôtové ladenie, ťukni na „Spárovať zariadenie pomocou párovacieho kódu“ a zadaj 6 číslic do upozornenia. V ColorOS najprv zapni „Disable system optimisation“.</string>
+    <string name="perm_log">Čítanie denníka</string>
+    <string name="perm_overlay">Zobrazenie cez iné aplikácie</string>
+    <string name="perm_battery">Batéria bez obmedzení</string>
+    <string name="perm_allow">Povoliť</string>
+    <string name="perm_granted">Udelené</string>
+    <string name="perm_needed">Potrebné</string>
+    <string name="perm_coloros">V ColorOS nastav v nastaveniach aplikácie aj Využitie batérie na „Bez obmedzení“ a uzamkni aplikáciu medzi nedávnymi aplikáciami.</string>
+    <string name="perm_app_settings">Otvoriť nastavenia aplikácie</string>
+    <string name="perm_by_hand">Z počítača, cez adb:</string>
+    <string name="perm_copy">Kopírovať príkaz</string>
+    <string name="toast_copied">Príkaz skopírovaný</string>
+    <string name="perm_by_hand_or">Alebo ručne:</string>
+    <string name="target_title">Čo toto stlačenie otvorí</string>
+    <string name="target_link">Odkaz</string>
+    <string name="target_app">Aplikácia</string>
+    <string name="target_link_help">Webová adresa, hlboký odkaz alebo odkaz intent:</string>
+    <string name="app_choose">Vybrať aplikáciu</string>
+    <string name="app_none">Nie je vybraná žiadna aplikácia</string>
+    <string name="dlg_choose_app">Vybrať aplikáciu</string>
+    <string name="target_test">Otestovať spustenie</string>
+    <string name="target_clear">Odstrániť</string>
+    <string name="listen_restart_help">Skratky predtým fungovali, ale prestali? Ťukni na toto tlačidlo.</string>
+    <string name="listen_restart">Reštartovať počúvanie</string>
+    <string name="native_long_used">ColorOS už používa dlhé stlačenie Snap Key na vlastnú akciu. Ak tu niečo vyberieš, spustí sa oboje: najprv v nastaveniach telefónu nastav akciu tlačidla na Žiadna.</string>
+    <string name="gesture_title">Gesto</string>
+    <string name="gesture_help">Každé stlačenie môže otvoriť niečo iné: vyber jedno a potom nižšie urči, čo otvorí. Keď niečo otvárajú dve alebo tri stlačenia, kratšia séria chvíľu počká, aby sa dali rozlíšiť.</string>
+    <string name="gesture_single">Jedno</string>
+    <string name="gesture_double">Dvojité</string>
+    <string name="gesture_triple">Trojité</string>
+    <string name="gesture_long">Dlhé</string>
+    <string name="finder_title">Iný telefón? Nájdi svoje tlačidlo</string>
+    <string name="finder_help">Tlačidlo Find X9 je už známe. Na inom telefóne: spusti záznam, stlač bočné tlačidlo 2- alebo 3-krát, zastav záznam a potom ťukni na riadok, ktorý sa objaví pri každom stlačení. Záznam môže obsahovať osobné údaje z iných aplikácií: pred zdieľaním ho skontroluj.</string>
+    <string name="capture_start">Spustiť záznam</string>
+    <string name="capture_stop">Zastaviť záznam</string>
+    <string name="finder_all">Zobraziť všetky riadky</string>
+    <string name="finder_save">Uložiť záznam do súboru</string>
+    <string name="finder_pattern">Vzor na rozpoznanie (časť riadka, bez čísel, ktoré sa menia)</string>
+    <string name="toast_pattern_saved">Vzor uložený, môžeš spustiť počúvanie</string>
+    <string name="finder_tap_hint">👆 Ťukni na riadok, ktorý sa objaví pri každom stlačení</string>
+    <string name="toast_no_lines">Žiadny riadok: zaškrtni „Zobraziť všetky riadky“ alebo skontroluj povolenie</string>
+    <string name="toast_saved">Záznam uložený</string>
+    <string name="toast_choose_pattern">Najprv vyber vzor (menu › Iný telefón)</string>
+    <string name="notif_listening_title">SnapKey Mapper počúva</string>
+    <string name="notif_listening_text">Stlačením bočného tlačidla otvoríš svoj cieľ</string>
+    <string name="notif_stopped_title">SnapKey Mapper je zastavený</string>
+    <string name="notif_stopped_text">Ťuknutím sem reštartuješ počúvanie</string>
+    <string name="diag_blocked">Spustenie zablokoval Android</string>
+    <string name="diag_requested">Spustenie vyžiadané</string>
+    <string name="channel_listen">Počúvanie bočného tlačidla</string>
+    <string name="setup_waiting_title">Nastavenie: čaká sa na obrazovku párovania</string>
+    <string name="setup_waiting_text">V časti Možnosti pre vývojárov zapni Bezdrôtové ladenie a ťukni na „Spárovať zariadenie pomocou párovacieho kódu“</string>
+    <string name="setup_pairing">Párovanie…</string>
+    <string name="setup_wait">Počkaj, prosím</string>
+    <string name="setup_code_title">Sem zadaj párovací kód</string>
+    <string name="setup_code_text">Stiahni upozornenie nadol a opíš 6 číslic, ktoré zobrazuje Android</string>
+    <string name="setup_fail_connect">Nepodarilo sa pripojiť k bezdrôtovému ladeniu</string>
+    <string name="setup_refused">ColorOS to odmietol: prepni telefón do angličtiny, zapni „Disable system optimisation“ (vyhľadávanie v Nastaveniach) a skús to znova</string>
+    <string name="setup_notif_title">Nastavenie SnapKey Mapper</string>
+    <string name="setup_channel">Nastavenie</string>
+    <string name="setup_enter_code">Zadať kód</string>
+    <string name="setup_code_label">6-miestny kód</string>
+    <string name="setup_done">Čítanie denníka je nastavené. Bezdrôtové ladenie môžeš vypnúť.</string>
+    <string name="err_invalid_intent">Neplatný odkaz intent</string>
+    <string name="setup_fail_pair">Párovanie zlyhalo. Znova ťukni na tlačidlo nastavenia v aplikácii, potom na „Spárovať zariadenie pomocou párovacieho kódu“ a zadaj nový kód. Ak to zlyhá znova, vypni a znova zapni Bezdrôtové ladenie.</string>
+    <string name="lang_title">Jazyk</string>
+    <string name="library_open">Prehliadať knižnicu skratiek</string>
+    <string name="library_title">Knižnica skratiek</string>
+    <string name="library_intro">Hotové skratky zoradené podľa aplikácií. Vyber jednu, vyplň svoje hodnoty, otestuj ju a potom ju použi pre Snap Key.</string>
+    <string name="library_search">Hľadať aplikáciu alebo akciu</string>
+    <string name="library_count">Skratky: %1$d</string>
+    <string name="library_not_installed">Nenainštalované</string>
+    <string name="library_empty">Nič nezodpovedá tvojmu hľadaniu.</string>
+    <string name="recipe_fields">Tvoje hodnoty</string>
+    <string name="recipe_link">Výsledný odkaz</string>
+    <string name="recipe_use">Použiť túto skratku</string>
+    <string name="recipe_fill_all">Najprv vyplň všetky polia.</string>
+    <string name="recipe_saved">Uložené ako tvoj cieľ.</string>
+    <string name="recipe_missing">Nič sa neotvorilo. Je aplikácia nainštalovaná?</string>
+    <string name="recipe_source">Oficiálna dokumentácia</string>
+    <string name="menu">Menu</string>
+    <string name="menu_help">Pomoc a webová stránka</string>
+    <string name="help_url">https://remapsnapkey.com/</string>
+    <string name="setup_title">Nastavenie</string>
+    <string name="setup_intro">Štyri kroky, iba raz. Každý sa po dokončení sám zaškrtne.</string>
+    <string name="setup_continue">Pokračovať v nastavení</string>
+    <string name="setup_other_way">Iný spôsob: z počítača</string>
+    <string name="setup_open_setting">Otvoriť nastavenie</string>
+    <string name="setup_native_title">Vypnutá vlastná akcia Snap Key v telefóne</string>
+    <string name="setup_open_phone_settings">Otvoriť nastavenia telefónu</string>
+    <string name="setup_native_done">Hotovo: Snap Key sám od seba nič nerobí</string>
+    <string name="finder_intro">Na OPPO (Snap Key) a OnePlus (Plus Key) je tlačidlo už známe: tu netreba nič robiť. Na inom telefóne sa aplikácia musí naučiť, ktorý riadok Android zapíše do svojho denníka, keď stlačíš svoje tlačidlo.</string>
+    <string name="finder_privacy">Záznam môže obsahovať osobné údaje z iných aplikácií: pred zdieľaním súbor skontroluj.</string>
+    <string name="finder_need_log">Najprv je potrebné čítanie denníka: dokonči krok 1 nastavenia.</string>
+    <string name="app_search">Hľadať aplikáciu</string>
+    <string name="target_link_enter">Zadať odkaz</string>
+    <string name="target_none">Zatiaľ nič nie je vybrané</string>
+    <string-array name="steps_log_auto">
+        <item>Pripoj telefón k svojej Wi-Fi.</item>
+        <item>Ak sú Možnosti pre vývojárov skryté: Nastavenia › Informácie o zariadení › Verzia, ťukni 7-krát na číslo zostavy.</item>
+        <item>V časti Možnosti pre vývojárov zapni „Disable system optimisation“ (ColorOS).</item>
+        <item>Ťukni nižšie na „Nastaviť čítanie denníka automaticky“.</item>
+        <item>Zapni Bezdrôtové ladenie a potom ťukni na „Spárovať zariadenie pomocou párovacieho kódu“.</item>
+        <item>Stiahni upozornenia nadol a zadaj 6 číslic do upozornenia SnapKey Mapper.</item>
+    </string-array>
+    <string-array name="steps_log_computer">
+        <item>Do počítača nainštaluj Android platform-tools (adb).</item>
+        <item>V časti Možnosti pre vývojárov zapni Ladenie cez USB a „Disable system optimisation“ (ColorOS), potom pripoj telefón káblom.</item>
+        <item>Spusti nižšie uvedený príkaz v počítači.</item>
+    </string-array>
+    <string-array name="steps_overlay">
+        <item>Ťukni na „Otvoriť nastavenie“ a zapni prepínač.</item>
+        <item>Ak je prepínač sivý alebo Android hlási, že prístup je zamietnutý: ťukni na „Otvoriť nastavenia aplikácie“, potom vpravo hore na ⋮ › „Povoliť obmedzené nastavenia“ a vráť sa sem.</item>
+    </string-array>
+    <string-array name="steps_battery">
+        <item>Ťukni na „Povoliť“ a potvrď.</item>
+        <item>V ColorOS otvor aj nastavenia aplikácie › Využitie batérie › „Bez obmedzení“ a uzamkni aplikáciu medzi nedávnymi aplikáciami.</item>
+    </string-array>
+    <string-array name="steps_native">
+        <item>Otvor nastavenia telefónu a vyhľadaj „Snap Key“.</item>
+        <item>Nastav ho na žiadnu akciu, aby telefón zároveň nespúšťal vlastnú akciu.</item>
+        <item>Zaškrtni políčko nižšie.</item>
+    </string-array>
+    <string-array name="steps_finder">
+        <item>Ťukni na „Spustiť záznam“.</item>
+        <item>Stlač svoje tlačidlo 3-krát, s odstupom niekoľkých sekúnd.</item>
+        <item>Ťukni na „Zastaviť záznam“.</item>
+        <item>V zozname nižšie ťukni na riadok, ktorý sa objavil pri každom stlačení: stane sa vzorom.</item>
+        <item>Vráť sa na hlavnú obrazovku, spusti počúvanie a stlačením tlačidla to over.</item>
+    </string-array>
+    <string name="recipe_help">Na tvojom telefóne to nefunguje? V počítači sa opýtaj Claude Code s doplnkom SnapKey Mapper: nájde odkaz, ktorý funguje, a otestuje ho na tvojom telefóne pripojenom káblom USB alebo cez bezdrôtové ladenie.</string>
+    <string name="setup_progress">Krok %1$d z %2$d</string>
+    <string name="wiz_wifi_title">Pripojiť sa k Wi-Fi</string>
+    <string name="wiz_wifi_text">Aplikácia si sama udelí povolenie na čítanie denníka cez bezdrôtové ladenie telefónu, ktoré funguje iba cez Wi-Fi. Pripoj telefón a potom sa sem vráť.</string>
+    <string name="wiz_wifi_btn">Otvoriť Wi-Fi</string>
+    <string name="wiz_dev_title">Zapnúť Možnosti pre vývojárov</string>
+    <string name="wiz_dev_text">Ťukni na tlačidlo a potom 7-krát ťukni na číslo zostavy (v ColorOS: Verzia). Android oznámi, že si vývojár. Vráť sa sem.</string>
+    <string name="wiz_dev_btn">Otvoriť Informácie o telefóne</string>
+    <string name="wiz_pair_title">Spárovať aplikáciu s telefónom</string>
+    <string name="wiz_pair_text">1. Ťukni na tlačidlo: otvorí sa Bezdrôtové ladenie (ak sa namiesto toho otvorí zoznam Možnosti pre vývojárov, ťukni na text „Bezdrôtové ladenie“, nie na prepínač).\n2. Zapni ho a povoľ svoju sieť.\n3. Ťukni na „Spárovať zariadenie pomocou párovacieho kódu“.\n4. Zobrazí sa upozornenie SnapKey Mapper: ťuknutím na jeho šípku ho rozbaľ, ťukni na „Zadať kód“ a zadaj 6 číslic. To je všetko, zvyšok urobí aplikácia.</string>
+    <string name="wiz_sysopt_title">Najprv jeden skrytý prepínač ColorOS</string>
+    <string name="wiz_sysopt_text">ColorOS blokuje povolenie, kým nie je zapnutý skrytý prepínač, a ten sa zobrazí iba vtedy, keď je telefón v angličtine.\n1. Prepni telefón do angličtiny (Jazyk a región).\n2. V Nastaveniach vyhľadaj „Disable“ a zapni „Disable system optimisation“ alebo „Disable permission monitoring“ (Turn on anyway).\n3. Vráť sa sem. Po nastavení si môžeš vrátiť svoj jazyk.</string>
+    <string name="wiz_sysopt_btn">Otvoriť Jazyk a región</string>
+    <string name="wiz_sysopt_btn2">Otvoriť Nastavenia</string>
+    <string name="wiz_sysopt_done">Hotovo, pokračovať</string>
+    <string name="wiz_last">Posledný pokus: %1$s</string>
+    <string name="wiz_computer_text">Verzia lite nemá prístup k sieti, preto sa povolenie udeľuje z počítača, iba raz: zapni Ladenie cez USB v časti Možnosti pre vývojárov, pripoj telefón káblom a spusti tento príkaz.</string>
+    <string name="wiz_overlay_text">Umožní tlačidlu otvoriť tvoj cieľ aj vtedy, keď je obrazovka vypnutá alebo je v popredí iná aplikácia. Ťukni na tlačidlo, potom v zozname na SnapKey Mapper a zapni prepínač.</string>
+    <string name="wiz_restricted">Prepínač je sivý alebo sa zobrazuje „prístup zamietnutý“? Android ho blokuje pri aplikáciách nainštalovaných mimo Obchodu Play: otvor nastavenia aplikácie, ťukni vpravo hore na ⋮, potom na „Povoliť obmedzené nastavenia“ a vráť sa.</string>
+    <string name="wiz_battery_text">Aby Android nezastavil aplikáciu na pozadí. Ťukni na tlačidlo a potvrď. V ColorOS aplikáciu aj uzamkni medzi nedávnymi aplikáciami.</string>
+    <string name="wiz_native_text">Aby telefón zároveň nespúšťal vlastnú akciu Snap Key: v nastaveniach telefónu vyhľadaj „Snap Key“ a nastav ho na žiadnu akciu.</string>
+    <string name="wiz_done_title">Všetko je nastavené</string>
+    <string name="wiz_done_text">Všetko je nastavené. Tlačidlo teraz počúva samo. Bezdrôtové ladenie môžeš vypnúť. Vyber, čo má tlačidlo otvárať.</string>
+    <string name="wiz_done_btn">Pokračovať</string>
+    <string name="home_setup_title">Nastaviť SnapKey Mapper</string>
+    <string name="home_setup_text">Niekoľko krokov, iba raz. Aplikácia ti každé nastavenie sama otvorí a skontroluje.</string>
+    <string name="wiz_skip">Už hotové, pokračovať</string>
+    <string name="wiz_notif_title">Zapnúť upozornenia</string>
+    <string name="wiz_notif_text">Párovací kód sa zadáva do upozornenia aplikácie. Zapni jej upozornenia a potom sa sem vráť.</string>
+    <string name="wiz_notif_btn">Otvoriť upozornenia</string>
+    <string name="menu_diag">Kopírovať diagnostiku</string>
+    <string name="menu_support">Podporiť projekt</string>
+    <string name="diag_copied">Diagnostika skopírovaná: vlož ju do issue na GitHube</string>
+    <string name="report_entry">Na mojom telefóne to nefunguje?</string>
+    <string name="report_find">Nájsť svoje tlačidlo sám</string>
+    <string name="report_find_text">Tvoj telefón pri stlačení tlačidla zapisuje niečo iné. Zaznamenaj to a vyber riadok: aplikácia sa naučí tvoje tlačidlo.</string>
+    <string name="report_fix">Nechaj to opraviť nás</string>
+    <string name="report_fix_text">Otvorí issue na GitHube (bezplatný účet) s modelom tvojho telefónu, jeho systémom a diagnostikou, nikdy nie s tým, čo tlačidlo otvára. Pred odoslaním si ho prečítaš.</string>
+    <string name="report_share">Zdieľaj svoje tlačidlo, aby fungovalo všetkým</string>
+    <string name="report_share_text">Otvorí issue na GitHube iba s modelom tvojho telefónu a týmto vzorom, nikdy nie so zvyškom záznamu.</string>
+    <string name="report_copied">Nenašiel sa prehliadač: text skopírovaný, vlož ho do issue na GitHube</string>
+    <string name="report_quick_text">Predtým to fungovalo? Najprv reštartuj počúvanie: jedno ťuknutie vyrieši väčšinu prípadov a netreba nič nahlasovať.</string>
+    <string name="report_reset_text">Vzor tlačidla bol zmenený (%1$s). Na OPPO a OnePlus je správny pôvodný vzor.</string>
+    <string name="report_reset">Obnoviť pôvodný vzor</string>
+    <string name="report_restarted">Počúvanie reštartované: vyskúšaj tlačidlo.</string>
+    <string name="report_fix_first">Po reštarte počúvania to stále nefunguje?</string>
+    <string name="finder_replace_title">Nahradiť vzor?</string>
+    <string name="finder_replace_text">Aktuálny vzor: %1$s\nNový: %2$s\n\nAk tlačidlo predtým fungovalo, ponechaj aktuálny.</string>
+    <string name="finder_replace">Nahradiť</string>
+    <string name="tile_on">Zapnuté</string>
+    <string name="tile_off">Vypnuté</string>
+    <string name="state_paused">Počúvanie je vypnuté</string>
+    <string name="history_title">Nedávne stlačenia</string>
+    <string name="history_intro">Posledných 20 stlačení, uložených iba v tomto telefóne.</string>
+    <string name="history_empty">Zatiaľ žiadne stlačenie.</string>
+    <string name="history_clear">Vymazať zoznam</string>
+    <string name="channel_failed">Zlyhané akcie</string>
+    <string name="fail_title">Akcia zlyhala</string>
+    <string name="fail_app_missing">Aplikácia nie je nainštalovaná</string>
+    <string name="fail_no_handler">Tento odkaz neotvorí žiadna aplikácia</string>
+    <string name="fail_denied">Android odmietol otvoriť</string>
+    <string name="fail_other">Niečo sa pokazilo (%1$s)</string>
+    <string name="fail_no_flash">Tento telefón nemá baterku</string>
+    <string name="fail_dnd">Tichý režim potrebuje prístup k režimu Nerušiť: ťuknutím ho udelíš</string>
+    <string name="share_title">Zdieľať skratku</string>
+    <string name="share_help">Skopíruj, čo toto stlačenie robí, ako krátky text do správy alebo komentára, alebo vlož skratku, ktorú si dostal.</string>
+    <string name="buzz_title">Vibrovať pri rozpoznaní</string>
+    <string name="buzz_help">Krátke zavibrovanie, keď sa toto stlačenie rozpozná, skôr než sa spustia jeho akcie.</string>
+    <string name="unlock_title">Pred otvorením odomknúť</string>
+    <string name="unlock_help">Pri zamknutom telefóne zapne obrazovku a požiada o odomknutie, potom otvorí aplikáciu. Vypnuté: aplikácia sa otvorí za uzamknutou obrazovkou.</string>
+    <string name="share_copy">Kopírovať túto skratku</string>
+    <string name="share_copied">Skratka skopírovaná: vlož ju do správy alebo komentára</string>
+    <string name="share_paste">Vložiť skratku</string>
+    <string name="share_paste_help">Sem vlož text skratky.</string>
+    <string name="share_invalid">Toto nie je skratka SnapKey Mapper.</string>
+    <string name="share_newer">Táto skratka pochádza z novšej verzie aplikácie. Aktualizuj aplikáciu a skús to znova.</string>
+    <string name="share_confirm">Nahradiť akcie stlačenia %1$s týmito:</string>
+    <string name="share_trust">Ponechaj si iba skratky od niekoho, komu dôveruješ.</string>
+    <string name="share_use">Použiť</string>
+    <string name="share_nothing">Toto stlačenie zatiaľ nič nerobí: najprv niečo vyber.</string>
+    <string name="step_add">Potom vykonať ďalšiu akciu</string>
+    <string name="step_add_help">Vstavané akcie (baterka, režim zvonenia, hudba) môžu nasledovať za sebou, najviac 3 po sebe. Otvorenie aplikácie alebo odkazu sériu ukončí.</string>
+    <string name="step_remove">Odstrániť túto akciu</string>
+    <string name="timed_title">Tichý režim do %1$s</string>
+    <string name="timed_text">Ťuknutím zvuk hneď znova zapneš</string>
+    <string name="skip_locked">Telefón je zamknutý: nič sa nevykonalo</string>
+    <string name="import_title">Pridať na moje tlačidlo</string>
+</resources>
